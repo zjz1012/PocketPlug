@@ -132,8 +132,12 @@ object Lang {
         return out.toString()
     }
 
-    /** A slot that is itself a short UI word ("on", "Handhelds") uses that word's line. */
-    private fun term(s: String): String = if (s.length <= 24) exact[s] ?: s else s
+    /** A slot that is itself a short UI word ("on", "Handhelds", "Colour") uses that word's line. */
+    private fun term(s: String): String {
+        if (s.length > 40) return s
+        exact[s]?.let { return it }
+        return s
+    }
 
     private fun match(text: String, at: Int, parts: List<Piece>, k: Int, caps: MutableList<String>): Boolean {
         if (k == parts.size) return at == text.length
@@ -154,6 +158,8 @@ object Lang {
     private fun slotOk(token: String, frag: String): Boolean = when (token) {
         "n", "m", "a", "b", "p" -> frag.all { it.isDigit() }
         "ver" -> frag.all { it.isDigit() || it == '.' }
+        // OS / firmware labels ("V3.50 (1987)", "RISC OS 3.11", "v1.3")
+        "next" -> frag.isNotEmpty() && !frag.contains(" (tap for ")
         else -> true
     }
 

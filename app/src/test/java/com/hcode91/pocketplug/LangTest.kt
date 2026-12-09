@@ -20,6 +20,12 @@ class LangTest {
             ui		Added {n} games.	已添加 {n} 个游戏。
             ui		{n} already in your library.	其中 {n} 个库里已经有了。
             ui		Plug & play.\n\nYou need dumps.	即插即用。\n\n需要转储。
+            ui		Disks...	磁盘…
+            ui		Colour	彩色
+            ui		Monitor: {name}...	显示器：{name}…
+            ui		as sold	出厂配置
+            ui		Memory: {sold} (as sold)	内存：{sold}（出厂配置）
+            ui		Copied {n} files to the card	已复制 {n} 个文件到卡上
         """.trimIndent())
     }
 
@@ -48,4 +54,13 @@ class LangTest {
         Lang.tr("Added 2 games.\n1 already in your library."))
 
     @Test fun countHeading() = assertEquals("可以游玩  ·  4", Lang.tr("Ready to play  ·  4"))
+
+    @Test fun disksMenu() = assertEquals("磁盘…", Lang.tr("Disks..."))
+
+    @Test fun monitorSlotUsesTerm() = assertEquals("显示器：彩色…", Lang.tr("Monitor: Colour..."))
+
+    @Test fun memoryAsSold() = assertEquals("内存：1 MB（出厂配置）", Lang.tr("Memory: 1 MB (as sold)"))
+
+    @Test fun copiedFiles() = assertEquals("已复制 3 个文件到卡上", Lang.tr("Copied 3 files to the card"))
 }
+

@@ -206,3 +206,225 @@ ui		Power off and on: memory is cleared	关机再开机：内存已清空
 ui		Hard disk saved	硬盘已保存
 ui		Nothing to save yet	还没有可保存的内容
 ui		Hard disk loaded; the machine restarted	硬盘已加载，机器已重启
+ui		★  Favourite	★ 已收藏
+ui		☆  Favourite	☆ 收藏
+ui		Close	关闭
+ui		Sign in	登录
+ui		User name	用户名
+ui		Password	密码
+ui		RetroAchievements	RetroAchievements
+ui		Sign in with your retroachievements.org account. Achievements are softcore: save states and the rest stay on. Only the sign-in token is kept on the phone.	使用你的 retroachievements.org 账号登录。成就为 softcore：即时存档等功能仍可用。手机上只保存登录令牌。
+ui		No game recognised yet: boot a disk.	尚未识别到游戏：请先引导一张磁盘。
+ui		Softcore: unlocks count on your softcore score.	Softcore：解锁计入 softcore 分数。
+ui		No game recognised yet: boot a disk.\n\nSoftcore: unlocks count on your softcore score.	尚未识别到游戏：请先引导一张磁盘。\n\nSoftcore：解锁计入 softcore 分数。
+ui		RetroAchievements: signed in as {name}	RetroAchievements：已登录为 {name}
+ui		RetroAchievements: {msg}	RetroAchievements：{msg}
+ui		RetroAchievements: {name}	RetroAchievements：{name}
+ui		{name}: {n} of {m} achievements, {p} points (softcore)	{name}：{n} / {m} 项成就，{p} 分（softcore）
+ui		⭐  {name} mastered (softcore)	⭐  {name} 已通关（softcore）
+ui		🏆  {name}  ·  {n} XP\n{msg}	🏆  {name}  ·  {n} XP\n{msg}
+ui		🏆  {name}  ·  {n} points\n{msg}	🏆  {name}  ·  {n} 分\n{msg}
+ui		Unlocked {name}	解锁于 {name}
+ui		Achievements: {a} / {b}, {n} XP	成就：{a} / {b}，{n} XP
+ui		This machine isn't supported by the core	核心尚不支持这台机器
+ui		Hard disk: {name}	硬盘：{name}
+ui		Inserted {name}	已插入 {name}
+ui		{name} is in drive B	{name} 在 B 驱动器
+ui		Loading {name}	正在加载 {name}
+ui		{name} in drive {drive}	{name} 在驱动器 {drive}
+ui		Load a game or program (.atr .xex .car .rom .cas)...	加载游戏或程序（.atr .xex .car .rom .cas）…
+ui		Load {name}	加载 {name}
+ui		Swap the disk in drive 1 (no restart)...	更换驱动器 1 中的磁盘（不重启）…
+ui		Remove the cartridge (restarts)	取出卡带（会重启）
+ui		Eject drive 1	弹出驱动器 1
+ui		Delete a file from the list...	从列表删除文件…
+ui		Delete which file?	删除哪个文件？
+ui		Disks & cartridges	磁盘与卡带
+ui		Disks & cartridges...	磁盘与卡带…
+ui		Colour	彩色
+ui		Colour (RGB card)	彩色（RGB 卡）
+ui		Colour monitor	彩色显示器
+ui		Colour TV	彩色电视
+ui		Black & white TV	黑白电视
+ui		Amber	琥珀色
+ui		Green	绿色
+ui		White	白色
+ui		Monitor	显示器
+ui		Monitor: {name}...	显示器：{name}…
+ui		Load a disk (.dsk .do .po .nib .woz)...	加载磁盘（.dsk .do .po .nib .woz）…
+ui		Boot {name}	引导 {name}
+ui		Put a disk in drive 2...	把磁盘放入驱动器 2…
+ui		Swap: put a listed disk in drive 1 or 2...	更换：把列表中的磁盘放入驱动器 1 或 2…
+ui		Which disk?	哪张磁盘？
+ui		Drive 1	驱动器 1
+ui		Drive 2	驱动器 2
+ui		Eject the disks	弹出磁盘
+ui		Delete a disk from the list...	从列表删除磁盘…
+ui		Delete which disk? (its saved changes go too)	删除哪张磁盘？（已保存的改动也会没）
+ui		Disks	磁盘
+ui		Disks...	磁盘…
+ui		Starting {name}	正在启动 {name}
+ui		Load a disc or tape ({formats})...	加载磁盘或磁带（{formats}）…
+ui		Put a disc in drive 1 (no restart)...	把磁盘放入驱动器 1（不重启）…
+ui		Eject the discs	弹出磁盘
+ui		Discs & tapes	磁盘与磁带
+ui		Discs & tapes...	磁盘与磁带…
+ui		{name}: loading from tape (CHAIN""), it takes a few minutes	{name}：正在从磁带加载（CHAIN""），需要几分钟
+ui		Starting {name} (SHIFT+BREAK)	正在启动 {name}（SHIFT+BREAK）
+ui		Insert a floppy image (.adf)...	插入软盘镜像（.adf）…
+ui		Insert a floppy image (.imd / .img)...	插入软盘镜像（.imd / .img）…
+ui		Insert {name}	插入 {name}
+ui		Eject the floppy	弹出软盘
+ui		Copy a file into HostFS...	复制文件到 HostFS…
+ui		Delete a floppy from the list...	从列表删除软盘…
+ui		Delete which floppy?	删除哪张软盘？
+ui		Disks & files	磁盘与文件
+ui		Disks & files...	磁盘与文件…
+ui		Add games or files (.prc, .pdb, .zip)...	添加游戏或文件（.prc、.pdb、.zip）…
+ui		Erase the card	清空卡
+ui		SD card	SD 卡
+ui		SD card...	SD 卡…
+ui		Erase the SD card? Everything on it is lost.	清空 SD 卡？卡上内容将全部丢失。
+ui		Erase	清空
+ui		Nothing to add	没有可添加的内容
+ui		Copied {n} file to the card	已复制 {n} 个文件到卡上
+ui		Copied {n} files to the card	已复制 {n} 个文件到卡上
+ui		Add a program (.bin)...	添加程序（.bin）…
+ui		Programs (.bin)...	程序（.bin）…
+ui		Run: {name}	运行：{name}
+ui		Delete a program from the list...	从列表删除程序…
+ui		Delete which program?	删除哪个程序？
+ui		Programs	程序
+ui		{name} loaded and started	{name} 已加载并启动
+ui		Add a ColecoVision cartridge (.col .rom .bin)...	添加 ColecoVision 卡带（.col .rom .bin）…
+ui		Add a disk (.dsk) or cartridge (.col .rom .bin)...	添加磁盘（.dsk）或卡带（.col .rom .bin）…
+ui		Disk: {name}	磁盘：{name}
+ui		Cartridge: {name}	卡带：{name}
+ui		Eject the disk	弹出磁盘
+ui		Pull the cartridge out (back to the computer)	拔出卡带（回到电脑）
+ui		{name} is in the disk drive	{name} 已在磁盘驱动器中
+ui		{name} is in the disk drive; restarting	{name} 已在磁盘驱动器中；正在重启
+ui		Add disk images (.dsk) or programs (.bin)...	添加磁盘镜像（.dsk）或程序（.bin）…
+ui		Program: {name} (load at 0 and run)	程序：{name}（从 0 加载并运行）
+ui		Kill the Bit (Dean McDaniel, 1975)	Kill the Bit（Dean McDaniel，1975）
+ui		A lit bit runs along A15-A8. Flip the switch under it (then back) to kill it; a wrong switch adds a bit	一个亮着的位会沿 A15–A8 跑。拨动它下面的开关（再拨回）可消灭它；拨错会多出一个位
+ui		Boot from drive A	从驱动器 A 引导
+ui		Eject {drive}: {name}	弹出 {drive}：{name}
+ui		Terminal codes: VT100 (tap for ADM-3A)	终端码：VT100（点此改 ADM-3A）
+ui		Terminal codes: ADM-3A (tap for VT100)	终端码：ADM-3A（点此改 VT100）
+ui		Disks & programs	磁盘与程序
+ui		Drive A and boot it	驱动器 A 并引导
+ui		Drive A	驱动器 A
+ui		Drive B	驱动器 B
+ui		Booting disks needs the disk boot loader PROM: import the al8800bt (Turnkey) ROMs too	引导磁盘需要磁盘引导 PROM：请一并导入 al8800bt（Turnkey）ROM
+ui		{name} is running from 0000	{name} 正从 0000 运行
+ui		Drive A: insert {name}	驱动器 A：插入 {name}
+ui		Drive A: eject {name}	驱动器 A：弹出 {name}
+ui		Eject {name}	弹出 {name}
+ui		Drive B: insert {name}	驱动器 B：插入 {name}
+ui		Drive B: eject {name}	驱动器 B：弹出 {name}
+ui		Hard disk: save a copy...	硬盘：保存一份副本…
+ui		Hard disk: load a saved copy...	硬盘：加载已保存的副本…
+ui		Hard disk: erase (start over)	硬盘：清空（重新开始）
+ui		Erase the hard disk? Everything installed on it is lost and the machine restarts.	清空硬盘？已安装内容将全部丢失，机器会重启。
+ui		Copied into HostFS: click the HostFS icon on the icon bar	已复制到 HostFS：请点图标栏上的 HostFS 图标
+ui		{name} isn't in your ROM folder any more - rescan it	{name} 已不在 ROM 文件夹里——请重新扫描
+ui		Start {title} from the machine list to fetch its files	请从机器列表启动 {title} 以获取其文件
+ui		Monitor: colour (tap for black and white)	显示器：彩色（点此改黑白）
+ui		Monitor: black and white (tap for colour)	显示器：黑白（点此改彩色）
+ui		Host port: loopback plug (tap for nothing)	主机口：环回插头（点此改无）
+ui		Host port: nothing (tap for a loopback plug)	主机口：无（点此改环回插头）
+ui		Power-on mode: 40 columns (tap for 80, restarts)	上电模式：40 列（点此改 80，会重启）
+ui		Power-on mode: 80 columns (tap for 40, restarts)	上电模式：80 列（点此改 40，会重启）
+ui		Interlace: on, 400 lines (tap for off, restarts)	隔行：开，400 行（点此关闭，会重启）
+ui		Interlace: off, 200 lines (tap for on, restarts)	隔行：关，200 行（点此打开，会重启）
+ui		Terminal ROMs: {name} (tap for {next}, restarts)	终端 ROM：{name}（点此改 {next}，会重启）
+ui		Firmware: {name} (tap for {next}, restarts)	固件：{name}（点此改 {next}，会重启）
+ui		Cartridges...	卡带…
+ui		BASIC 3.1 (tap for 3.0, restarts)	BASIC 3.1（点此改 3.0，会重启）
+ui		BASIC 3.0 (tap for 3.1, restarts)	BASIC 3.0（点此改 3.1，会重启）
+ui		Pad presses: the cursor keys	手柄按键：光标键
+ui		Pad presses: Z X : /	手柄按键：Z X : /
+ui		Memory: 4 MB (upgraded)	内存：4 MB（已升级）
+ui		Memory: {sold} (as sold)	内存：{sold}（出厂配置）
+ui		as sold	出厂配置
+ui		{sold}, as sold: the computer restarted	{sold}，出厂配置：电脑已重启
+ui		4 MB: the computer restarted	4 MB：电脑已重启
+ui		Operating system	操作系统
+ui		Operating system: {name}...	操作系统：{name}…
+ui		{name}: the computer restarted	{name}：电脑已重启
+ui		BASIC cartridge: plugged in	BASIC 卡带：已插入
+ui		BASIC cartridge: not plugged in	BASIC 卡带：未插入
+ui		BASIC removed; the computer restarted	已拔出 BASIC；电脑已重启
+ui		BASIC plugged in (a free stand-in for the real cartridge); the computer restarted	已插入 BASIC（真实卡带的免费替代）；电脑已重启
+ui		Looking through folders: {n} files	正在浏览文件夹：{n} 个文件
+ui		Checking {a} of {n}: {name}	正在检查 {a} / {n}：{name}
+ui		Setting up {a} of {n}: {title} - {name}	正在设置 {a} / {n}：{title} - {name}
+ui		Moving {a} of {n}: {name}	正在移动 {a} / {n}：{name}
+ui		can't open	打不开
+ui		can't open {name}	打不开 {name}
+ui		can't write {name}	写不了 {name}
+ui		can't make {name}	建不了 {name}
+ui		{title}: {name} ({msg})	{title}：{name}（{msg}）
+ui		{name} is gone	{name} 不见了
+ui		{name} (already in Duplicates)	{name}（已在 Duplicates）
+ui		{name}: {msg}	{name}：{msg}
+ui		Disc images	光盘镜像
+ui		Copying file…	正在复制文件…
+ui		Could not open the selected file	打不开所选文件
+ui		Extracting {name}…	正在解压 {name}…
+ui		Added {n}…	已添加 {n} 个…
+ui		A saved MEGA link is damaged: add it again	保存的 MEGA 链接已损坏：请重新添加
+ui		{name}: {a} of {b} MB	{name}：{a} / {b} MB
+ui		{name}…	{name}…
+ui		{name} can't be opened any more (was it moved or deleted?)	再也打不开 {name}（是不是被移走或删除了？）
+ui		{name} wasn't in the cloud files any more	云端文件里已经没有 {name}
+ui		This cloud game's entry is damaged: add it again	这条云端游戏记录已损坏：请重新添加
+ui		Connecting to {title}…	正在连接 {title}…
+ui		That isn't a MEGA file or folder link (with its key)	这不是带密钥的 MEGA 文件或文件夹链接
+ui		The link's key is incomplete	链接的密钥不完整
+ui		The folder link's key is incomplete	文件夹链接的密钥不完整
+ui		MEGA says this file isn't available	MEGA 说这个文件不可用
+ui		{name} is too big to hold in memory	{name} 太大，放不进内存
+ui		{name}: the download stopped early	{name}：下载提前中断
+ui		MEGA is busy, try again in a moment	MEGA 正忙，稍后再试
+ui		MEGA rejected the request	MEGA 拒绝了请求
+ui		That file or folder isn't on MEGA any more	那个文件或文件夹已不在 MEGA 上
+ui		That link needs a password or isn't shared	该链接需要密码，或未公开分享
+ui		That MEGA account is blocked	该 MEGA 账号已被封禁
+ui		MEGA's download quota is used up for now	MEGA 下载配额暂时用完了
+ui		MEGA is temporarily unavailable	MEGA 暂时不可用
+ui		MEGA error {msg}	MEGA 错误 {msg}
+ui		None of {title}'s files are in that folder.	{title} 的文件都不在那个文件夹里。
+ui		None of {title}'s files are in {name}.	{title} 的文件都不在 {name} 里。
+ui		\nThe checksum doesn't match MAME's for: {list}. It may be a different dump.	\n这些文件的校验和 MAME 不一致：{list}。可能是另一份转储。
+ui		The checksum doesn't match MAME's for: {list}. It may be a different dump.	这些文件的校验和 MAME 不一致：{list}。可能是另一份转储。
+ui		Added {n} game. They stay in the cloud (☁ in the list) and are fetched when you start one.	已添加 {n} 个游戏。它们留在云端（列表里有 ☁），开始时再取。
+ui		Added {n} games. They stay in the cloud (☁ in the list) and are fetched when you start one.	已添加 {n} 个游戏。它们留在云端（列表里有 ☁），开始时再取。
+ui		{name}  ({size})	{name}  （{size}）
+ui		▶  {name}   (unknown dump)	▶  {name}   （未知转储）
+ui		☁  {name}	☁  {name}
+ui		☁  {name}   (unknown dump)	☁  {name}   （未知转储）
+ui		   (unknown dump)	   （未知转储）
+ui		Not identified (staying put):	未识别（留在原地）：
+ui		... and {n} more	… 还有 {n} 个
+ui		  ★ PocketPlug	  ★ PocketPlug
+ui		  (with {name})	  （与 {name} 一起）
+ui		  = {title}	  = {title}
+ui		V3.50 (1987)	V3.50（1987）
+ui		V3.41 (1985)	V3.41（1985）
+ui		V2.07 (1985)	V2.07（1985）
+ui		v1.3	v1.3
+ui		v1.2	v1.2
+ui		v1.1	v1.1
+ui		Arthur 0.30	Arthur 0.30
+ui		Arthur 1.20	Arthur 1.20
+ui		RISC OS 2.00	RISC OS 2.00
+ui		RISC OS 2.01	RISC OS 2.01
+ui		RISC OS 3.00	RISC OS 3.00
+ui		RISC OS 3.10	RISC OS 3.10
+ui		RISC OS 3.11	RISC OS 3.11
+ui		512 KB	512 KB
+ui		1 MB	1 MB
+ui		2 MB	2 MB
+ui		4 MB	4 MB
