@@ -428,3 +428,602 @@ ui		512 KB	512 KB
 ui		1 MB	1 MB
 ui		2 MB	2 MB
 ui		4 MB	4 MB
+
+# Machines.kt title / subtitle / setup / incomplete
+machine		Retro Dance Mat	复古跳舞毯（110 首歌 Super StepMania + 9 合 1 小游戏）（PAL）
+machine		110 song Super StepMania + 9-in-1 games	110首歌曲的Super StepMania + 9合1游戏
+machine		1292 Advanced Programmable Video System	Radofin 1292 / 1392 高级可编程视频系统
+machine		Radofin, 1976 - cartridge console (VC 4000 compatible)	拉多芬，1976年——卡带式游戏机（兼容VC 4000）
+machine		1392 Advanced Programmable Video System	Radofin 1292 / 1392 高级可编程视频系统
+machine		Radofin - the 1292 with a built-in power supply; shares its games	Radofin——1292型号，内置电源；游戏可共享
+machine		VC 4000	VC 4000 系列：Interton VC 4000 及其兼容机（Grundig、Palson、Koerting、Acetronic、Audio Sonic、Fountain、Hanimex、Lansay、Prinztronic、Voltmace、Videomaster、Rowtron、Teleng、SOE、ITMC、TRQ）
+machine		Interton, 1978 - the German cartridge console the family is named after; plays the same cartridges (MAME set: vc4000)	1978 Interton-以该系列命名的德国卡带主机; 播放相同的卡带 （MAME 套件：vc4000)
+machine		Super Play Computer 4000	VC 4000 系列：Interton VC 4000 及其兼容机（Grundig、Palson、Koerting、Acetronic、Audio Sonic、Fountain、Hanimex、Lansay、Prinztronic、Voltmace、Videomaster、Rowtron、Teleng、SOE、ITMC、TRQ）
+machine		Grundig, 1979 - VC 4000 compatible (MAME set: spc4000)	Grundig，1979 - 兼容 VC 4000（MAME 套件：spc4000）
+machine		CX 3000 Tele Computer	VC 4000 系列：Interton VC 4000 及其兼容机（Grundig、Palson、Koerting、Acetronic、Audio Sonic、Fountain、Hanimex、Lansay、Prinztronic、Voltmace、Videomaster、Rowtron、Teleng、SOE、ITMC、TRQ）
+machine		Palson, 1979 - VC 4000 compatible (MAME set: cx3000tc)	Palson，1979 - 兼容 VC 4000（MAME 套件：cx3000tc）
+machine		TVC-4000	VC 4000 系列：Interton VC 4000 及其兼容机（Grundig、Palson、Koerting、Acetronic、Audio Sonic、Fountain、Hanimex、Lansay、Prinztronic、Voltmace、Videomaster、Rowtron、Teleng、SOE、ITMC、TRQ）
+machine		Koerting, 1979 - VC 4000 compatible (MAME set: tvc4000)	Koerting，1979 - 兼容 VC 4000（MAME 套件：tvc4000）
+machine		MPU-1000	VC 4000 系列：Interton VC 4000 及其兼容机（Grundig、Palson、Koerting、Acetronic、Audio Sonic、Fountain、Hanimex、Lansay、Prinztronic、Voltmace、Videomaster、Rowtron、Teleng、SOE、ITMC、TRQ）
+machine		Acetronic, 1979 - 1292 compatible (MAME set: mpu1000)	Acetronic，1979 - 兼容 1292（MAME 套件：mpu1000）
+machine		MPU-2000	VC 4000 系列：Interton VC 4000 及其兼容机（Grundig、Palson、Koerting、Acetronic、Audio Sonic、Fountain、Hanimex、Lansay、Prinztronic、Voltmace、Videomaster、Rowtron、Teleng、SOE、ITMC、TRQ）
+machine		Acetronic, 1979 - 1292 compatible (MAME set: mpu2000)	Acetronic，1979 - 兼容 1292（MAME 套件：mpu2000）
+machine		PP-1292 Advanced Programmable Video System	VC 4000 系列：Interton VC 4000 及其兼容机（Grundig、Palson、Koerting、Acetronic、Audio Sonic、Fountain、Hanimex、Lansay、Prinztronic、Voltmace、Videomaster、Rowtron、Teleng、SOE、ITMC、TRQ）
+machine		Audio Sonic, 1978 - 1292 compatible (MAME set: pp1292)	Audio Sonic，1978 - 兼容 1292（MAME 套件：pp1292）
+machine		PP-1392 Advanced Programmable Video System	VC 4000 系列：Interton VC 4000 及其兼容机（Grundig、Palson、Koerting、Acetronic、Audio Sonic、Fountain、Hanimex、Lansay、Prinztronic、Voltmace、Videomaster、Rowtron、Teleng、SOE、ITMC、TRQ）
+machine		Audio Sonic, 1978 - 1292 compatible (MAME set: pp1392)	Audio Sonic，1978 - 兼容 1292（MAME 套件：pp1392）
+machine		1392 (New Zealand)	VC 4000 系列：Interton VC 4000 及其兼容机（Grundig、Palson、Koerting、Acetronic、Audio Sonic、Fountain、Hanimex、Lansay、Prinztronic、Voltmace、Videomaster、Rowtron、Teleng、SOE、ITMC、TRQ）
+machine		Fountain, 1979 - 1292 compatible (MAME set: f1392)	Fountain，1979 - 兼容 1292（MAME 套件：f1392）
+machine		Force 2	VC 4000 系列：Interton VC 4000 及其兼容机（Grundig、Palson、Koerting、Acetronic、Audio Sonic、Fountain、Hanimex、Lansay、Prinztronic、Voltmace、Videomaster、Rowtron、Teleng、SOE、ITMC、TRQ）
+machine		Fountain, 1979 - 1292 compatible (MAME set: fforce2)	Fountain，1979 - 兼容 1292（MAME 套件：fforce2）
+machine		HMG 1292	VC 4000 系列：Interton VC 4000 及其兼容机（Grundig、Palson、Koerting、Acetronic、Audio Sonic、Fountain、Hanimex、Lansay、Prinztronic、Voltmace、Videomaster、Rowtron、Teleng、SOE、ITMC、TRQ）
+machine		Hanimex, 1979 - 1292 compatible (MAME set: hmg1292)	Hanimex，1979 - 兼容 1292（MAME 套件：hmg1292）
+machine		HMG 1392	VC 4000 系列：Interton VC 4000 及其兼容机（Grundig、Palson、Koerting、Acetronic、Audio Sonic、Fountain、Hanimex、Lansay、Prinztronic、Voltmace、Videomaster、Rowtron、Teleng、SOE、ITMC、TRQ）
+machine		Hanimex, 1979 - 1292 compatible (MAME set: hmg1392)	Hanimex，1979 - 兼容 1292（MAME 套件：hmg1392）
+machine		1392 (France)	VC 4000 系列：Interton VC 4000 及其兼容机（Grundig、Palson、Koerting、Acetronic、Audio Sonic、Fountain、Hanimex、Lansay、Prinztronic、Voltmace、Videomaster、Rowtron、Teleng、SOE、ITMC、TRQ）
+machine		Lansay, 1979 - 1292 compatible (MAME set: lnsy1392)	Lansay，1979 - 兼容 1292（MAME 套件：lnsy1392）
+machine		VC 6000	VC 4000 系列：Interton VC 4000 及其兼容机（Grundig、Palson、Koerting、Acetronic、Audio Sonic、Fountain、Hanimex、Lansay、Prinztronic、Voltmace、Videomaster、Rowtron、Teleng、SOE、ITMC、TRQ）
+machine		Prinztronic, 1979 - 1292 compatible (MAME set: vc6000)	Prinztronic，1979 - 兼容 1292（MAME 套件：vc6000）
+machine		Database	VC 4000 系列：Interton VC 4000 及其兼容机（Grundig、Palson、Koerting、Acetronic、Audio Sonic、Fountain、Hanimex、Lansay、Prinztronic、Voltmace、Videomaster、Rowtron、Teleng、SOE、ITMC、TRQ）
+machine		Voltmace, 1979 - VC 4000 compatible (MAME set: database)	Voltmace，1979 - 兼容 VC 4000（MAME 套件：database）
+machine		Database Games-Computer	VC 4000 系列：Interton VC 4000 及其兼容机（Grundig、Palson、Koerting、Acetronic、Audio Sonic、Fountain、Hanimex、Lansay、Prinztronic、Voltmace、Videomaster、Rowtron、Teleng、SOE、ITMC、TRQ）
+machine		Videomaster, 1979 - VC 4000 compatible (MAME set: vmdtbase)	Videomaster，1979 - 兼容 VC 4000（MAME 套件：vmdtbase）
+machine		Television Computer System	VC 4000 系列：Interton VC 4000 及其兼容机（Grundig、Palson、Koerting、Acetronic、Audio Sonic、Fountain、Hanimex、Lansay、Prinztronic、Voltmace、Videomaster、Rowtron、Teleng、SOE、ITMC、TRQ）
+machine		Rowtron, 1979 - VC 4000 compatible (MAME set: rwtrntcs)	Rowtron，1979 - 兼容 VC 4000（MAME 套件：rwtrntcs）
+machine		Television Computer System (Teleng)	VC 4000 系列：Interton VC 4000 及其兼容机（Grundig、Palson、Koerting、Acetronic、Audio Sonic、Fountain、Hanimex、Lansay、Prinztronic、Voltmace、Videomaster、Rowtron、Teleng、SOE、ITMC、TRQ）
+machine		Teleng, 1979 - VC 4000 compatible (MAME set: telngtcs)	Teleng，1979 - 兼容 VC 4000（MAME 套件：telngtcs）
+machine		Jeu Video TV Karvan	VC 4000 系列：Interton VC 4000 及其兼容机（Grundig、Palson、Koerting、Acetronic、Audio Sonic、Fountain、Hanimex、Lansay、Prinztronic、Voltmace、Videomaster、Rowtron、Teleng、SOE、ITMC、TRQ）
+machine		SOE, 1979 - VC 4000 compatible (MAME set: krvnjvtv)	SOE，1979 - 兼容 VC 4000（MAME 套件：krvnjvtv）
+machine		OC-2000	VC 4000 系列：Interton VC 4000 及其兼容机（Grundig、Palson、Koerting、Acetronic、Audio Sonic、Fountain、Hanimex、Lansay、Prinztronic、Voltmace、Videomaster、Rowtron、Teleng、SOE、ITMC、TRQ）
+machine		SOE, 1979 - VC 4000 compatible (MAME set: oc2000)	SOE，1979 - 兼容 VC 4000（MAME 套件：oc2000）
+machine		MPT-05	VC 4000 系列：Interton VC 4000 及其兼容机（Grundig、Palson、Koerting、Acetronic、Audio Sonic、Fountain、Hanimex、Lansay、Prinztronic、Voltmace、Videomaster、Rowtron、Teleng、SOE、ITMC、TRQ）
+machine		ITMC, 1980 - VC 4000 compatible (MAME set: mpt05)	ITMC，1980 - 兼容 VC 4000（MAME 套件：mpt05）
+machine		Video Computer H-21	VC 4000 系列：Interton VC 4000 及其兼容机（Grundig、Palson、Koerting、Acetronic、Audio Sonic、Fountain、Hanimex、Lansay、Prinztronic、Voltmace、Videomaster、Rowtron、Teleng、SOE、ITMC、TRQ）
+machine		TRQ, 1982 - VC 4000 compatible (MAME set: h21)	TRQ，1982 - 兼容 VC 4000（MAME 套件：h21）
+machine		Egg Pet - Generation 1	电子宠物蛋 - 第一代（1996 钥匙扣虚拟宠物）
+machine		1996 keychain virtual pet (MAME set: tama). Lives in real time.	1996钥匙扣虚拟宠物 （MAME 套件：tama)。实时发生。
+machine		Egg Pet - Angel	电子宠物蛋 - 天使（1997 天使虚拟宠物）
+machine		1997 angel virtual pet (MAME set: tamaang). Shake it to help it. Lives in real time.	1997年天使虚拟宠物（MAME 套件：tamaang）。摇一摇，让它好起来。实时发生。
+machine		168-in-1 Game Phone Case	168 合 1 游戏手机壳
+machine		Phone case with a built-in NES-style console and colour screen (MAME set: 168pcase)	内置红白机风格主机及彩屏的手机壳（MAME 套件：168款游戏）
+machine		36-in-1 Classic Games Phone Case	36 合 1 经典游戏手机壳
+machine		Black handheld-style phone case with 36 NES classics and a colour screen (MAME set: 36pcase)	黑色掌机手机壳，配36 NES classics和彩色屏幕 （MAME 套件：36pcase)
+machine		240-in-1 Mini Arcade	240 合 1 迷你街机（掌上机柜）
+machine		Palm-sized upright arcade cabinet with joystick and sampled-music games (MAME set: 240in1ar)	手掌大小的立式街机橱柜，带操纵杆和采样音乐游戏 （MAME 套件：240in1ar)
+machine		Academy Chess Computer	Mephisto Academy 象棋电脑（Hegener + Glaser）
+machine		1989 magnetic-sensor chess computer with a 2-line LCD and a red LED in every square. Import the academy zip and MAME's hd44780 zip (the LCD's character ROM). (Hegener + Glaser Mephisto Academy; MAME set: academy)	1989年款磁传感器国际象棋电脑，配备两行液晶显示屏，且每个棋格均设有红色发光二极管。导入学院的zip文件以及MAME的hd44780 zip文件（即LCD的字符ROM）。（赫格纳·格拉瑟·梅菲斯特学院；MAME数据集：学院）
+machine		Accord Chess Computer	Novag Accord 象棋电脑
+machine		1987 press-sensory chess computer: press a piece's square to lift it and its new square to put it down; LEDs beside the ranks and files show its moves (Novag Accord; MAME set: accord)	1987年按键感应式国际象棋电脑：按下棋子所在的格子即可将其提起，再按目标格子即可放下；行与列旁的LED灯会显示其走法（Novag Accord；MAME条目：accord）
+machine		Auto Response Board V2	ARB V2 Sargon 4.0（AVE Auto Response Board 重建）
+machine		2012 rebuild of the 1980 wooden magnetic chess board, with Sargon 4.0 built in. The computer's moves light the squares; keys 0-6, W and B set up games, and RESET works while HALT is held (AVE ARB V2; MAME set: arbv2)	2012重建1980木制磁性棋盘，内置Sargon 4.0。计算机的移动照亮了正方形; 键0-6，W和B设置游戏，并在暂停时重置工作 (AVE ARB V2; MAME 套件：arbv2)
+machine		Voice Chess Challenger	（Advanced）Voice Chess Challenger（Fidelity，1979 / 1980）
+machine		1979 talking chess computer: key your moves in (from square, to square, EN) and it speaks its replies and shows them on the LEDs. The board has no sensors: move the pieces yourself. LV sets the level, RE resets (Fidelity Voice Chess Challenger; MAME set: vcc)	1979会说话的国际象棋计算机: 输入您的动作 (从正方形到正方形，EN)，然后说出其答复并在led上显示它们。该板没有传感器: 移动件自己。LV设置等级，重新重置 (富达语音象棋挑战者; MAME设置: vcc)
+machine		Advanced Voice Chess Challenger	（Advanced）Voice Chess Challenger（Fidelity，1979 / 1980）
+machine		1980 stronger talking chess computer on the same board: key moves in (from, to, EN); it speaks its moves and shows them on the LEDs. Move the pieces yourself. Import the avcc zip and MAME's vcc zip (shared program and speech ROMs) (Fidelity Advanced Voice Chess Challenger; MAME set: avcc)	1980年，同一款棋盘上出现了功能更强大的语音国际象棋电脑：输入关键走法（起点、终点、英语表示）；它能语音播报自己的走法，并在LED灯上显示。自己移动棋子。导入avcc压缩包和MAME的vcc压缩包（共享程序及语音ROM）（Fidelity Advanced Voice Chess Challenger；MAME集合：avcc）
+machine		Basketball (Bambino)	Basketball（Bambino，1979）
+machine		1979 red VFD basketball game: the arrows move the ball carrier, LOW / MEDIUM / HIGH dribble and SHOOT shoots. Switches set the skill level and one or two teams (Bambino Basketball - Dribble Away; MAME set: bambball)	1979年红色VFD篮球游戏：方向键控制持球者移动，LOW/ MEDIUM/ HIGH为运球，SHOOT为投篮。开关用于设置技能等级以及一至两支队伍（Bambino Basketball - Dribble Away；MAME设置：bambball）
+machine		Kick The Goal Soccer	Kick The Goal Soccer（Bambino，1979）
+machine		1979 one-on-one VFD football: steer the ball-carrier past the defenders and shoot past the goalkeeper, who a second player can work from the far end (Bambino Kick The Goal Soccer; MAME set: bmsoccer)	1979一对一的VFD足球: 将运球者引导过防守者并射门越过守门员，守门员可以从远端工作 (Bambino踢足球; MAME 套件：bmsoccer)
+machine		Safari Hunt	Safari（Bambino，1981）
+machine		1981 VFD shooting game: drive the jeep across the plain and fire at the lions, elephants and crocodiles that wander past (Bambino Safari; MAME set: bmsafari)	1981 VFD射击游戏: 驾驶吉普车穿越平原，向流浪过去的狮子，大象和鳄鱼开火 (Bambino Safari; MAME 套件：bmsafari)
+machine		Knock-Out Boxing	Knock-Em Out Boxing（Bambino，1979）
+machine		1979 two-boxer VFD game: each side has HIGH / MEDIUM / LOW punches and NORMAL / BACK / DUCKING positions; play the computer or a friend (Bambino Knock-Em Out Boxing; MAME set: bmboxing)	1979年双框式VFD街机：双方各拥有高/中/低拳击以及普通/后退/俯身三种姿势；可与电脑或好友对战（Bambino Knock-Em Out Boxing；MAME配置：bmboxing）
+machine		Backyard Baseball & Soccer	Backyard Baseball & Soccer（2005）
+machine		2005 plug-and-play pad with two kids' sports games: the D-pad moves, X picks in the menus, B goes back, A and Y are the action buttons, PAUSE opens the menu. Settings are kept in the pad's EEPROM (save state to keep them) (MAME set: backybbs)	2005年款即插即用手柄，内置两款儿童体育游戏：方向键控制移动，X键用于菜单选择，B键返回，A键和Y键为动作按钮，PAUSE键打开菜单。设置保存在手柄的EEPROM中（需保存状态以保留设置）（MAME设置：backybbs）
+machine		boots to the title, but starting a game isn't worked out yet	可启动到标题，但开始游戏尚未搞定
+machine		Fire Crisis (Blue Dragon)	Fire Crisis（Blue Dragon）（万代，2007）
+machine		2007 shadow camera game on the same unit as Naruto: drag the two glove spots around the camera window and they show up as cursors over the title. Boots through the warnings to the title screen; how the title wants you to start isn't worked out yet (Bandai Let's! TV Play Kage Hatsudou Taikan! Blue Dragon: Kiwamero! Fire Crisis!; MAME set: ban_bldj)	在与火影忍者相同的单元上2007阴影相机游戏: 拖动相机窗口周围的两个手套点，它们显示为标题上的光标。通过警告引导到标题屏幕; 标题希望您如何开始还没有解决 (Bandai Let&#39;s!电视剧Kage Hatsudou Taikan!蓝龙: Kiwamero!火灾危机!; MAME设置: ban_bldj)
+machine		Miracle Parade	Miracle Parade（万代，2007）
+machine		2007 rhythm game on a unit with three round keys: blue and green pick in the menus, yellow decides, and in the parade you tap the matching key as the notes come round. Name entry, the character pick and the songs play (Bandai Let's! TV Play Disney Characters: Oto! Iro! Ton-Ton! Miracle Parade; MAME set: ban_dn1j)	2007节奏游戏在一个单位有三个圆键: 蓝色和绿色选择在菜单中，黄色决定，并在游行中你点击匹配的键作为音符来轮。姓名输入，角色选择和歌曲播放 (万代Let&#39;s!电视剧迪士尼角色: Oto! Iro! Ton-Ton!奇迹游行; MAME 套件：ban_dn1j)
+machine		Gekiwaza Shuutoku (Gekiranger)	激技修得（万代，2007）
+machine		2007 camera martial-arts game: hold both hands over Start to begin, then copy the moves with your hands in the camera window (Bandai Let's! TV Play Gekiwaza Shuutoku Gekiranger: Super Gekiranger e no Michi; MAME set: ban_gkrj)	2007年摄像头武术游戏：双手置于“开始”按钮上方即可启动，随后在摄像头画面中用手模仿招式（万代Let&#39;s! TV Play拳法修得Gekiranger：通往超级Gekiranger之路；MAME 套件：ban_gkrj）
+machine		Daikaijuu Battle (Ultra)	大怪兽大作战（万代，2007）
+machine		2007 camera monster-fighting game: hold both hands over Start to begin, then steer and strike with your hands in the camera window (Bandai Let's! TV Play Taikan Daikaijuu Battle: Ayatsure! Ultra Daikaijuu!; MAME set: ban_um2j)	2007年摄像头怪兽对战游戏：双手按住“开始”键即可开始，随后在摄像头画面中用手进行转向和攻击（万代《Let&#39;s! TV Play挑战大怪兽战斗：来吧！超大怪兽！》；MAME版：ban_um2j）
+machine		Survival Fight (Ryuki)	Survival Fight（万代，2002）
+machine		2002 first-person fighting TV game on a Mega Drive chip: â¶ moves through the menus and fighters, OK picks, â attacks in battle (the second key is the other move). Story fights play (Bandai Kamen Rider Ryuki: Survival Fight; MAME set: banmrid)	2002 Mega Drive芯片上的第一人称格斗电视游戏: â ¶ 在菜单和战斗机中移动，好选择，在战斗中进行 â.  攻击 (第二个关键是另一个动作)。故事战斗游戏 (万代假面骑士Ryuki: 生存战斗; MAME 套件：banmrid)
+machine		Bread Hero Laptop	面包超人学习电脑（万代，2018）
+machine		Children's learning laptop with a kana keyboard and mouse: games, drawing, music, maths, English and Japanese lessons. Drag on the screen to move the pointer and tap it to click (or hold the mouse button); the coloured keys open the menus, the kana keys type, ãã deletes and the cursor keys move the pointer. (Bandai Anpanman PC, orange; MAME set: bananlap)	带有假名键盘和鼠标的儿童学习笔记本电脑: 游戏，绘画，音乐，数学，英语和日语课程。在屏幕上拖动以移动指针，轻触即可单击（或按住鼠标按钮）；彩色按键用于打开菜单，假名按键用于输入，退格键用于删除，光标按键用于移动指针。(Bandai Anpanman PC，橙色; MAME 套件：bananlap)
+machine		Bread Hero Colour Laptop Smart	面包超人彩色学习电脑 Smart（万代，2018）
+machine		Children's learning laptop with a kana keyboard and mouse: games, drawing, music, maths and lessons. Drag on the screen to move the pointer and tap it to click (or hold the mouse button); the coloured keys open the menus, the kana keys type, ãã deletes and the cursor keys move the pointer. (Bandai Anpanman Color PC Smart; MAME set: bananlapa)	带假名键盘和鼠标的儿童学习笔记本电脑：包含游戏、绘画、音乐、数学及课程内容。在屏幕上拖动以移动指针，轻触即可单击（或按住鼠标按钮）；彩色按键用于打开菜单，假名按键用于输入，退格键用于删除，光标按键用于移动指针。（万代面包超人彩色电脑智能机；MAME 套件：bananlapa）
+machine		Wonderful Dream Laptop	奇妙梦想学习电脑（万代）
+machine		Children's learning laptop with a kana keyboard and mouse, with film characters: games, drawing, music, maths, English and Japanese. Drag on the screen to move the pointer and tap it to click (or hold the mouse button); the coloured keys open the menus, the kana keys type, ãã deletes and the cursor keys move the pointer. (Bandai Disney Wonderful Dream PC; MAME set: bandslap)	儿童学习笔记本电脑，配有假名键盘和鼠标，内置影视角色：包含游戏、绘画、音乐、数学、英语和日语等内容。在屏幕上拖动以移动指针，轻触即可单击（或按住鼠标按钮）；彩色按键用于打开菜单，假名按键用于输入，退格键用于删除，光标按键用于移动指针。（万代迪士尼美妙梦境PC版；MAME 套件：bandslap）
+machine		Wonderful Sweet Laptop	奇妙甜蜜学习电脑（万代）
+machine		Children's learning laptop with a kana keyboard and mouse, with princess characters: games, drawing, music and lessons. Drag on the screen to move the pointer and tap it to click (or hold the mouse button); the coloured keys open the menus, the kana keys type, ãã deletes and the cursor keys move the pointer. (Bandai Disney Wonderful Sweet PC; MAME set: bandplap)	带有假名键盘和鼠标的儿童学习笔记本电脑，带有公主角色: 游戏，绘画，音乐和课程。在屏幕上拖动以移动指针，轻触即可单击（或按住鼠标按钮）；彩色按键用于打开菜单，假名按键用于输入，退格键用于删除，光标按键用于移动指针。(万代迪士尼奇妙的Sweet PC; MAME 套件：bandplap)
+machine		Robot Cat Learning Laptop	机器猫学习电脑（万代）
+machine		Children's learning laptop with a kana keyboard and mouse: games, drawing, music and lessons. Drag on the screen to move the pointer and tap it to click (or hold the mouse button); the coloured keys open the menus, the kana keys type, ãã deletes and the cursor keys move the pointer. (Bandai Doraemon learning PC; MAME set: bandolap)	带有假名键盘和鼠标的儿童学习笔记本电脑: 游戏，绘画，音乐和课程。在屏幕上拖动以移动指针，轻触即可单击（或按住鼠标按钮）；彩色按键用于打开菜单，假名按键用于输入，退格键用于删除，光标按键用于移动指针。说明: Bandai哆啦a梦学习PC; MAME设置: bandolap
+machine		Naruto Ninja Taikan	火影忍者体感（万代，2006）
+machine		2006 camera game: stand in front of the unit and throw ninja moves with the glove. Hold a glove over a button to pick it, punch in battle. Menus, story and battles work with sound; the live camera picture behind the action is blank (Bandai Let's! TV Play Naruto Ninja Taikan: Dattebayo!; MAME set: ban_naru)	2006年相机游戏：站在设备前，戴上手套做出忍者动作。将手套悬停在按钮上方即可拾取，战斗时点击使用。菜单、剧情和战斗均带有音效；动作背后的实时摄像头画面为空白（万代Let&#39;s! TV Play火影忍者忍术大乱斗：就是我！；MAME设置：ban_naru）
+machine		Onmyou Taisenki	阴阳大战记（万代，2005）
+machine		2005 camera sword game: the camera tracks the sticker on the toy sword. swing it top to bottom in the camera window to strike, hold â§ (the drive raised to the unit) for the battle menu, and O picks (Bandai Let's! TV Play Touin Ougi Onmyou Taisenki; MAME set: ban_omt)	2005年摄像头剑游戏：摄像头追踪玩具剑上的贴纸。在摄像头画面中上下摆动以进行攻击，按住â§（将驱动器举至机台）调出战斗菜单，按下O键则选择（万代Let&#39;s! TV Play Touin Ougi Onmyou Taisenki；MAME 套件：ban_omt）
+machine		Punch Battle (One Piece)	Punch Battle（万代，2004）
+machine		2004 boxing game: the camera follows the reflective stickers on two gloves. O starts and skips; drag the gloves in the camera window and tap or flick one to punch. (Bandai Let's! TV Play Taikan Kakutou One Piece Punch Battle; MAME set: ban_onep)	2004拳击游戏: 相机跟随两只手套上的反光贴纸。O开始和跳过; 在相机窗口中拖动手套，然后点击或轻拂一个以打孔。(Bandai Let&#39;s!电视剧《太kan Kakutou》一拳大战; MAME 套件：ban_onep)
+machine		Ongeki Battle (Kamen Rider Hibiki)	音击大作战（万代，2005）
+machine		2005 drumming fight: beat the two taiko heads and the rims with the sticks. Hit the heads for strikes and the rims for side hits; the battles and rapid-fire specials play (Bandai Let's! TV Play Ongeki Battle! Kamen Rider Hibiki; MAME set: ban_ordj)	2005打鼓: 用棍子敲打两个太鼓头和轮辋。击中头部进行打击，击中边缘进行侧面打击; 战斗和速射特别节目 (万代让我们!电视剧Ongeki战斗!假面骑士Hibiki; MAME 套件：ban_ordj)
+machine		Issho ni Henshin! (Yes! PreCure 5)	一起变身！（万代，2007）
+machine		2007 action game played with your hands in front of the camera: the two stickers are your hands: together they steer the pointer (hold it on a button to pick), and in battle you strike left, right, up or both ways as the enemies come, then bring them back to the middle. The camera is mirrored (Bandai Yes! PreCure 5: Issho ni Henshin! Metamorphose!; MAME set: ban_pr2j)	2007年的一款动作游戏，玩家需在摄像头前用手操作：两个贴纸代表你的双手；合在一起控制光标（按住某个按钮即可选中），战斗时则根据敌人的来袭方向向左、向右、向上或同时向两个方向挥击，随后将手放回中间。相机是镜像的（万代Yes! 光之美少女5：一起变身！变形！；MAME 套件：ban_pr2j）
+machine		Tamagotchi School Senshuken	拓麻歌子学校选手权（万代，2006）
+machine		2006 plug-in TV game of school contests: the arrows move through the menus, the big yellow button picks (Bandai Let's! TV Play Tamagotchi; MAME set: ban_tam2)	2006年插卡式电视游戏机校际竞赛：用方向键在菜单中移动，按大黄色按钮进行选择（万代Let&#39;s! TV Play Tamagotchi；MAME 套件：ban_tam2）
+machine		Narikiri Fight (Ultraman)	Narikiri Fight（万代，2006）
+machine		2006 camera fighting game: strike the poses and fire the beam with your arms. Hold a hand over a button to pick it, and in battle move your hands the way the arrows show (Bandai Let's! TV Play Narikiri Fight Ultraman; MAME set: ban_ult)	2006相机格斗游戏: 打击的姿势和火梁与你的手臂。将一只手放在按钮上进行选择，然后在战斗中以箭头显示的方式移动您的手 (Bandai Let&#39;s!电视剧Narikiri Fight Ultraman; MAME 套件：ban_ult)
+machine		Mission Start (Boukenger)	Mission Start（轰轰战队）（万代，2006）
+machine		2006 run-and-shoot adventure: step on the floor mat's left and right pads to aim and to choose, and pull the toy gun's trigger to shoot and to pick. Story missions and free play (Bandai Let's! TV Play Narikiri Taikan Boukenger: Hashire! Ute! Mission Start!!; MAME set: ban_bkgj)	2006奔跑射击冒险: 踩在地板垫的左右垫上进行瞄准和选择，然后拉动玩具枪的扳机进行射击和选择。故事任务和免费游戏 (万代Let&#39;s!电视剧Narikiri Taikan Boukenger: Hashire! Ute!任务开始!!; MAME设置: ban_bkgj)
+machine		Pocket FC 300-in-1	BittBoy Mini FC 300 合 1
+machine		2017 pocket handheld with 300 8-bit games on a menu of ten a page (left / right pages, START plays) (BittBoy Mini FC 300 in 1; MAME set: bittboy)	2017款掌上游戏机，内置300款8位游戏，每页显示10款（左右页切换，按START键开始游戏）（BittBoy Mini FC 300合1；MAME 套件：bittboy）
+machine		Peanut Handheld 339-in-1	保宝龙 339 合 1 掌机
+machine		Blue-and-white handheld with 339 8-bit games sorted into six categories (shooting, action, fighting, sport, puzzle, roles); START opens a category and plays (BaoBaoLong Handheld Game Console 339-in-1; MAME set: bl339)	蓝白配色掌机，内置339款8位游戏，分为六大类（射击、动作、格斗、体育、益智、角色扮演）；按下START键可打开某一类别并开始游玩（宝宝龙掌机339合1；MAME 套件：bl339）
+machine		Kids' TV Kitchen	Bistro Kids（世嘉玩具，2001）
+machine		2001 Japanese plug-into-the-TV cooking game: the chef walks you through recipes; the blue key moves along the menus and the red key picks (Sega Toys Bistro Kids: Boku mo Watashi mo Kok-san!; MAME set: bistro)	2001日本插入式电视烹饪游戏: 厨师带您浏览食谱; 蓝色键沿着菜单移动，红色键选择 (Sega Toys Bistro Kids: Boku mo Watashi mo kok-san!; MAME 套件：小酒馆)
+machine		Keroro Dotabata Daikessen	军曹大骚动大决战（万代，2006）
+machine		2006 Japanese party game on a floor mat: step on the red and green pads to move left and right through the menus, O to pick, X to cancel, then race through the mini-games (Bandai Let's! TV Play Keroro Gunsou Dai Panic! Dotabata Daikessen de Arimasu; MAME set: ban_krrj)	在地板垫上2006日本派对游戏: 踩在红色和绿色的垫子上，在菜单中左右移动，O选择，X取消，然后在迷你游戏中进行比赛 (Bandai Let&#39;s!电视剧Keroro Gunsou Dai恐慌!Dotabata Daikessen de Arimasu; MAME 套件：ban_krrj)
+machine		Zunou Family Mattore	头脑家族 Mattore（万代，2006）
+machine		2006 Japanese brain-and-body training mat for one or two players: step on the blue, yellow, red and green panels to answer and pick, SELECT to choose. Tap the panels here (Bandai Let's! TV Play Nou to Karada o Kitaeru Taikan Zunou Family Mattore; MAME set: ban_krkk)	2006年日本出品的脑力与体能训练垫，适合一至两名玩家：踩踏蓝色、黄色、红色和绿色面板进行答题并选择，按“SELECT”键确认。点击此处的面板（万代Let&#39;s! TV Play Nou to Karada o Kitaeru Taikan Zunou Family Mattore；MAME 套件：ban_krkk）
+machine		Backgammon Challenger	Backgammon Challenger（Fidelity，1979）
+machine		1979 backgammon computer: you key in your moves (FROM, TO, EN) and it shows its dice and moves on the LEDs (FROM / DBL / TO). Drag the checkers yourself, as on the real board; long-press the frame to set them up again (Fidelity Backgammon Challenger; MAME set: backgamc)	1979年西洋双陆棋电脑：你输入自己的走法（起点、终点、是否加倍），它就会在LED上显示它的掷骰结果和走法（起点／加倍／终点）。像在真实棋盘上一样，亲自拖动棋子；长按边框即可重新摆盘（Fidelity Backgammon Challenger；MAME机型：backgamc）
+machine		AVR-Max Chess Computer	Elektor AVR-Max / AVR-Max-Schachzwerg / ATM18 迷你象棋电脑（2009）
+machine		2009 magazine build: micro-Max chess on an ATmega88 with a 4-digit LED display. Key your move (e.g. E5 B2 E5 D4 for e2-e4) and press GO twice; FN 1 new game, FN 2 level. The board on screen is only for moving the pieces yourself (Elektor AVR-Max; MAME set: avrmax)	2009杂志建立: micro-max国际象棋在ATmega88与4位LED显示。键入您的移动 (例如E5 B2 E5 D4 e2-e4)，然后按GO两次; FN 1新游戏，FN 2级别。屏幕上的板仅用于自己移动碎片 (Elektor avr-max; MAME 套件：avrmax)
+machine		AVR-Max-Schachzwerg	Elektor AVR-Max / AVR-Max-Schachzwerg / ATM18 迷你象棋电脑（2009）
+machine		German edition of the AVR-Max: the same micro-Max chess on an ATmega88 with a 4-digit LED display, German display text (Elektor AVR-Max-Schachzwerg; MAME set: avrmaxg)	德语版的avr-max: 在带有4位LED显示屏的ATmega88上的相同micro-max国际象棋，德语显示文本 (Elektor avr-max-schachzwerg; MAME 套件：avrmaxg)
+machine		ATM18 Mini Chess Computer	Elektor AVR-Max / AVR-Max-Schachzwerg / ATM18 迷你象棋电脑（2009）
+machine		2009 magazine build: micro-Max chess on the ATM18 board with a 4 x 20 LCD. Key your move and press GO twice; FN for setup. Import the atm18mcc zip and MAME's hd44780u zip (the LCD's character ROM) (Elektor ATM18 Mini Chess Computer; MAME set: atm18mcc)	2009年杂志刊登的制作方案：在ATM18开发板上使用4×20液晶显示屏实现Micro-Max国际象棋。输入你的指令，然后按两次“GO”键；按FN键进行设置。导入atm18mcc压缩包和MAME的hd44780u压缩包（用于LCD的字符ROM）（Elektor ATM18迷你国际象棋电脑；MAME配置：atm18mcc）
+machine		Amsterdam Chess Computer	Mephisto Amsterdam 象棋电脑（Hegener + Glaser，1985）
+machine		1985 world microcomputer champion program on a 68000, in the modular magnetic board with a 4-digit LCD module and the 18-key keypad module. Moves show on the LCD (e.g. E7E5) and with the square LEDs; press both RES keys together to reset (Hegener + Glaser Mephisto Amsterdam; MAME set: amsterd)	1985年世界微型计算机冠军程序，运行于68000处理器上，采用模块化磁板设计，配备4位LCD显示模块和18键键盘模块。液晶显示屏上会显示移动指令（例如E7E5），同时方形LED灯也会亮起；同时按下两个RES键即可复位（Hegener Glaser Mephisto Amsterdam；MAME配置：amsterd）
+machine		Blitz and Problem Module	Mephisto 闪电与解题模块（Hegener + Glaser，1985；2025 更新）
+machine		1985 chess program module in the modular magnetic board with the 4-digit LCD module: blitz games and problem solving (mate in N, set up positions with the piece keys). Moves show on the LCD and with the square LEDs; both RES keys together reset (Hegener + Glaser Mephisto Blitz- und ProblemlÃ¶sungs-Modul, set 1; MAME set: bup)	带有4位LCD模块的模块化磁性板中的1985国际象棋程序模块: 闪电战游戏和问题解决 (N中的mate，用棋子键设置位置)。移动显示在LCD和方形led上; 两个RES键一起重置 (Hegener Glaser Mephisto Blitz- und problemlã ¶ sungs-modul，set 1; MAME 套件：bup)
+machine		Blitz and Problem Module (set 2)	Mephisto 闪电与解题模块（Hegener + Glaser，1985；2025 更新）
+machine		Second release of the 1985 blitz and problem module in the modular magnetic board with the 4-digit LCD module: blitz games and problem solving (mate in N, set up positions with the piece keys). Moves show on the LCD and with the square LEDs; both RES keys together reset (Hegener + Glaser Mephisto Blitz- und ProblemlÃ¶sungs-Modul, set 2; MAME set: bupa; the first ROM comes from the bup zip)	带有4位LCD模块的模块化磁性板中的1985闪电战和问题模块的第二个版本: 闪电战游戏和问题解决 (N中的mate，用棋子键设置位置)。移动显示在LCD上并带有方形led; 两个RES键一起重置 (Hegener Glaser Mephisto Blitz- und problemlã ¶ sungs-modul，set 2; MAME 套件：bupa; 第一个ROM来自bup zip)
+machine		Blitz and Problem Module (set 3)	Mephisto 闪电与解题模块（Hegener + Glaser，1985；2025 更新）
+machine		Third release of the 1985 blitz and problem module in the modular magnetic board with the 4-digit LCD module: blitz games and problem solving (mate in N, set up positions with the piece keys). Moves show on the LCD and with the square LEDs; both RES keys together reset (Hegener + Glaser Mephisto Blitz- und ProblemlÃ¶sungs-Modul, set 3; MAME set: bupb)	1985年模块化磁性棋盘中，配备4位LCD模块的快棋与残局模块第三版：包含快棋对弈与残局求解（如“N步杀”），并可通过棋子按键设置特定局面。移动动作同时显示在液晶屏上和方形LED灯上；两个RES键同时按下可复位（Hegener Glaser Mephisto Blitz- und Problemlösungs-Modul，第3套；MAME 套件：bupb）
+machine		Blitz and Problem Module (prototype)	Mephisto 闪电与解题模块（Hegener + Glaser，1985；2025 更新）
+machine		January 1985 prototype of the blitz and problem module on slower hardware with a beeper, in the modular magnetic board with the 4-digit LCD module: blitz games and problem solving (mate in N, set up positions with the piece keys). Moves show on the LCD and with the square LEDs; both RES keys together reset (Hegener + Glaser Mephisto Blitz- und ProblemlÃ¶sungs-Modul prototype; MAME set: bupp; the first ROM comes from the bup zip)	1985年1月，在配备蜂鸣器的较慢硬件上，基于模块化磁板及4位LCD模块的“快棋”与残局模块原型：支持快棋对弈与残局求解（通过棋子按键设置指定步数的将死局面）。液晶显示屏和方形LED灯上都会显示走法；同时按下两个“RES”键即可复位（Hegener Glaser Mephisto Blitz- und Problemlösungs-Modul原型机；MAME数据集：bupp；首个ROM文件来自bup压缩包）
+machine		Blitz and Problem Module (2025 update)	Mephisto 闪电与解题模块（Hegener + Glaser，1985；2025 更新）
+machine		2025 free update of the blitz and problem module by one of its original team, with new features, in the modular magnetic board with the 4-digit LCD module: blitz games and problem solving (mate in N, set up positions with the piece keys). Moves show on the LCD and with the square LEDs; both RES keys together reset (Lars Hjorth's Mephisto Blitz- und ProblemlÃ¶sungs-Modul v25.2; MAME set: bup25)	2025免费更新闪电战和问题模块由其原始团队之一，具有新功能，在模块化磁性板与4位LCD模块: 闪电战游戏和解决问题 (在N中配对，用棋子键设置位置)。移动显示在LCD和方形led上; 两个RES键一起重置 (Lars Hjorth的墨菲斯托闪电战问题v25.2; MAME 套件：bup25)
+machine		Beluga Chess Computer	Novag Beluga
+machine		1990 button-board chess computer with rank and file LEDs and a small LCD for the moves; David Kittinger's program (Novag Beluga; MAME set: beluga)	1990按钮板国际象棋计算机，带有等级和文件led以及用于移动的小型LCD; David Kittinger的程序 (Novag Beluga; MAME 套件：beluga)
+machine		Berlin 68000 Chess Computer	Mephisto Berlin 68000 / Berlin Professional 68020（Hegener + Glaser）
+machine		1992 wooden button-board chess computer with an LED in every square and a 2-line LCD, Richard Lang's program on a 68000. Import the berl16 zip and MAME's hd44780 zip (the LCD's character ROM) (Hegener + Glaser Mephisto Berlin 68000 v0.03; MAME set: berl16)	1992年款木制棋盘式国际象棋电脑，每个格子都配有一个LED灯，显示屏为两行LCD，运行的是理查德·朗开发的68000处理器程序。导入berl16压缩包和MAME的hd44780压缩包（即LCD字符ROM）（Hegener Glaser Mephisto Berlin 68000 v0.03；MAME集合：berl16）
+machine		Berlin 68000 Chess Computer (v0.02)	Mephisto Berlin 68000 / Berlin Professional 68020（Hegener + Glaser）
+machine		The earlier program version. Import the berl16a zip, the berl16 zip (the shared even ROM) and MAME's hd44780 zip (Hegener + Glaser Mephisto Berlin 68000 v0.02; MAME set: berl16a)	较早的程序版本。导入berl16a zip文件、berl16 zip文件（共享的even ROM）以及MAME的hd44780 zip文件（Hegener Glaser Mephisto Berlin 68000 v0.02；MAME集合：berl16a）
+machine		Berlin Professional Chess Computer	Mephisto Berlin 68000 / Berlin Professional 68020（Hegener + Glaser）
+machine		1994 Berlin with the stronger Genius engine on a 68020 at 24 MHz. Import the berlinp zip and MAME's hd44780 zip (Hegener + Glaser Mephisto Berlin Professional 68020; MAME set: berlinp)	在24 MHz的68020上使用更强大的Genius引擎1994柏林。导入berlinp zip和MAME的hd44780 zip (Hegener Glaser Mephisto柏林专业68020; MAME 套件：berlinp)
+machine		Berlin Professional Chess Computer (London)	Mephisto Berlin 68000 / Berlin Professional 68020（Hegener + Glaser）
+machine		The Berlin Professional with Richard Lang's London upgrade. Import the berlinpl zip and MAME's hd44780 zip (Mephisto Berlin Professional 68020, London upgrade; MAME set: berlinpl)	柏林专业与理查德·朗的伦敦升级。导入berlinpl zip和MAME的hd44780 zip (Mephisto柏林专业68020，伦敦升级; MAME设置: berlinpl)
+machine		Almeria 32 Bit Chess Module	Mephisto Almeria 16 位 / 32 位象棋模块（Hegener + Glaser）
+machine		1988 world microcomputer chess champion program on a 68020, in the plug-in display module on a wooden magnetic-sensor board with an LED in every square. Import the alm32 zip and MAME's hd44780 zip (the LCD's character ROM). (Hegener + Glaser Mephisto Almeria 32 Bit; MAME set: alm32)	1988年世界微型计算机国际象棋冠军程序运行于68020处理器上，显示模块为可插拔式，安装在一块木质磁敏板上，每个格子均配有LED指示灯。导入alm32压缩包和MAME的hd44780压缩包（即LCD的字符ROM）。（Hegener Glaser Mephisto Almeria 32位；MAME数据集：alm32）
+machine		Almeria 16 Bit Chess Module	Mephisto Almeria 16 位 / 32 位象棋模块（Hegener + Glaser）
+machine		1988 world microcomputer chess champion program on a 68000, in the plug-in display module on a wooden magnetic-sensor board with an LED in every square. Import the alm16 zip and MAME's hd44780 zip (the LCD's character ROM). (Hegener + Glaser Mephisto Almeria 16 Bit (v0.13); MAME set: alm16)	1988年世界微型计算机国际象棋冠军程序运行于68000处理器上，显示模块为可插拔式，安装在一块木质磁传感器板上，每个格子均配有LED指示灯。导入alm16压缩包和MAME的hd44780压缩包（即LCD的字符ROM）。（Hegener Glaser Mephisto Almeria 16位（v0.13）；MAME数据集：alm16）
+machine		Almeria 16 Bit (v0.121) Chess Module	Mephisto Almeria 16 位 / 32 位象棋模块（Hegener + Glaser）
+machine		1988 world microcomputer chess champion program on a 68000, in the plug-in display module on a wooden magnetic-sensor board with an LED in every square. Import the alm16a zip and MAME's hd44780 zip (the LCD's character ROM). (Hegener + Glaser Mephisto Almeria 16 Bit (v0.121); MAME set: alm16a)	1988年世界微型计算机国际象棋冠军程序运行于68000处理器上，显示模块为可插拔式，安装在一块木质磁传感器板上，每个格子均配有LED指示灯。导入alm16a zip和MAME的hd44780 zip (LCD的字符ROM)。(Hegener Glaser Mephisto Almeria 16位 (v0.121); MAME 套件：alm16a)
+machine		40 Bonus Games in 1	40 Bonus Games in 1（AtGames，片上 Firecore Mega Drive）
+machine		Mega Drive-style plug & play with 40 small games (Air Hockey, Black Sheep, Chess, Space Hunter...). START picks a game in the menu; RESET goes back to it. The console's own extended graphics mode (256 colours, 6-bit tiles) is emulated, so all 40 games show their screens (MAME shows 17) (AtGames / Firecore; MAME set: atgame40)	Mega Drive风格即插即用40个小游戏 (空气曲棍球，黑羊，国际象棋，太空猎人...)。开始在菜单中选择一个游戏; 重置返回到它。模拟了主机自己的扩展图形模式 (256种颜色，6位图块)，因此所有40个游戏都显示其屏幕 (MAME显示17) (AtGames/frecore; MAME设置: atgame40)
+machine		20 Master System & Game Gear Classics	20 SEGA Master System & Game Gear 经典合集（AtGames 即插即用）
+machine		Plug & play TV pad with 20 Master System and Game Gear games (Sonic Chaos, Alex Kidd, Columns, Fantasy Zone...). Pick a game in the menu with A; RESET goes back to the menu. Game Gear games fill the TV picture (AtGames; MAME set: atgsms, which doesn't run in MAME)	即插即用电视游戏机，内置20款Master System和Game Gear经典游戏（如《Sonic Chaos》、《Alex Kidd》、《Columns》、《Fantasy Zone》等）。用A键在菜单中选择一款游戏；按RESET可返回菜单。Game Gear游戏会充满整个电视画面（AtGames；MAME集合：atgsms，但无法在MAME中运行）
+machine		stops at "Unit Initialization Failure": its Windows CE system is encrypted in the update package, so there's no OS yet	停在 "Unit Initialization Failure"：升级包中的 Windows CE 已加密，尚无系统
+machine		Gizmondo	Gizmondo（Tiger Telematics 2005 掌机）
+machine		2005 handheld running Windows CE. For now the emulator boots the real bootloader to its start-up screen: the Windows CE system in the official update package is encrypted, so it stops at "Unit Initialization Failure". A raw flash dump from a console would be needed to go further; to play games, use Gizmondo games instead (Tiger Telematics; MAME set: gizmondo, which doesn't run in MAME)	2005年款运行Windows CE的掌上电脑。目前，模拟器会启动真实的引导程序并显示其启动画面：官方更新包中的Windows CE系统已加密，因此会在“设备初始化失败”处停止。要进一步分析，需要从主机获取一份原始闪存转储；若要玩游戏，请改用Gizmondo游戏（Tiger Telematics出品；MAME数据集：gizmondo，但该数据集无法在MAME中运行）。
+machine		Zodiac handheld	Tapwave Zodiac（2003 Palm OS 掌机）
+machine		Full hardware emulation of the 2003 Palm OS game handheld: it runs the system ROM from the maker's official 1.1 update (zodiac_1.1_update.prc, or the zip it came in). Palm OS runs with touch (tap the screen), the analog stick, buttons and sound, and its memory is kept between visits. Games go on the SD card from the menu (SD card: .prc files or a game's zip); the card appears about ten seconds after the handheld starts (Tapwave; MC9328MX1 + ATI Imageon W4200)	2003 Palm OS游戏掌上电脑的全硬件仿真: 它从制造商的官方1.1更新 (zodiac_1.1_update.prc，或它进来的zip) 运行系统ROM。Palm OS通过触摸 (点击屏幕)，模拟棒，按钮和声音运行，并且在访问之间保留其内存。游戏从菜单 (sd卡: .prc文件或游戏的zip) 进入sd卡; 在掌上电脑启动后约十秒钟出现卡 (Tapwave; MC9328MX1 ATI Imageon W4200)
+machine		HyperScan	Mattel HyperScan（2006 光盘主机）
+machine		Mattel's 2006 CD console with an RFID card scanner. Import the console's BIOS zip (hyperscan.bin and spg290.bin), then add a game disc as a .zip of its .cue and .bin (or a lone .bin or .iso). The console boots its BIOS, loads the game from the CD at the real drive's speed (loading screens take a while) and plays streamed sound; scanning cards isn't supported yet (MAME set: hyprscan)	美泰的2006 CD主机与rfid卡扫描仪。导入主机的BIOS zip (hyperscan.bin和spg290.bin)，然后添加游戏光盘作为.其.的压缩包。提示和。bin (或一个lone .bin或.iso)。主机启动其BIOS，以真实驱动器的速度从CD加载游戏 (加载屏幕需要一段时间) 并播放流声音; 尚不支持扫描卡 （MAME 套件：hyprscan)
+machine		plays only the first screens: no video pictures, menu music or saving yet	只能玩到前几屏：尚无视频画面、菜单音乐或存档
+machine		Life Sim TV Game	Bratz Life（MGA，2007 即插即用）
+machine		2007 plug & play life-sim on the same chip as the HyperScan (Bratz Life; MAME set: bratzlfe, which doesn't run in MAME). The chip's own boot ROM was never dumped, so its one job, copying the loader from flash, is done for it. The disc's middle picks; the silver keys are MENU, TIPS, DEL and OK. The game's video clips show black (their MPEG-4 decoder isn't emulated), the clips' own sound should play, the menu music is silent, and progress isn't saved	2007年推出的即插即用生活模拟游戏，与HyperScan同用一块芯片（Bratz Life；MAME 套件中的bratzlfe项目，在MAME中无法运行）。该芯片自身的引导ROM从未被转储过，因此它唯一的一项任务——从闪存中复制引导加载程序——也就自动完成了。光盘中间的按键；银色按键分别是菜单、提示、删除和好。游戏的视频片段显示为黑色（因为未模拟其MPEG-4解码器），片段自带的声音应能正常播放，但菜单音乐无声，且进度无法保存。
+machine		Playdia	万代 Playdia（1994 光盘主机）
+machine		Bandai's 1994 CD console for animated, interactive stories and quizzes. No BIOS is needed: add a disc as a .zip of its .cue and .bin files. The disc plays as its video and sound stream, and follows its choices: B picks, the D-pad moves between options, A is the other answer (choices wait about ten seconds, then take the disc's default)	万代于1994年推出的CD主机，用于播放动画、互动故事及问答游戏。无需BIOS：将磁盘添加为 .其.的压缩包。提示和。二进制文件。光盘会按其视频和音频流播放，并遵循玩家的选择：B键用于选择，方向键可在选项间切换，A键为另一答案（选项会等待约十秒钟，之后将采用光盘的默认设置）。
+machine		Game Wave	ZAPiT Game Wave（2005 DVD 主机）
+machine		ZAPiT's 2005 DVD player and family game console. No BIOS is needed: add a game disc as its .iso (or a .zip holding one). The game's own scripts run directly, with its DVD video, stills, sounds and on-screen graphics. Up to six players each have a coloured remote: tap a colour above the remote to play as that player	ZAPiT的2005 DVD播放器和家庭游戏机。不需要BIOS: 添加游戏光盘作为其。iso (或.zip持有一个)。游戏自己的脚本直接运行，带有DVD视频，剧照，声音和屏幕上的图形。最多六名玩家每人都有一个彩色遥控器: 点击遥控器上方的颜色以扮演该玩家
+machine		Gizmondo games	Gizmondo 游戏（无系统软件）
+machine		Plays Gizmondo games straight from their files, without the console's system software: the emulator answers the game's Windows CE and OpenGL ES calls itself. Add a game as a .zip of its SD card files (the .exe and its data folder). Play is the Play button, Stop backs out; saving isn't supported yet (Tiger Telematics)	直接从他们的文件播放Gizmondo游戏，没有主机的系统软件: 模拟器回答游戏的Windows CE和OpenGL ES调用本身。将游戏添加为.其sd卡文件 (.exe及其数据文件夹) 的zip。Play是播放按钮，Stop退出; 尚不支持保存 (Tiger远程信息处理)
+machine		Arcade Genius	Arcade Genius（Millennium 2000 摄像头掌机，GeneralPlus GPL32600）
+machine		Camera handheld with a menu of games in Action, Puzzle, Relax, Simulation, Sport and Table rooms (Airborne, Balloon Boy, Flag Match...). Pick with the D-pad and A; B goes back. The games and menus run with their sound effects; the camera (DC, DV) isn't emulated and nothing is saved (Millennium 2000; MAME set: arcadege, which doesn't run in MAME)	掌机相机，内置动作、益智、休闲、模拟、体育和桌游等游戏分类（如《空降》《气球男孩》《旗帜对决》等）。用方向键和A键进行选择；B键返回。游戏和菜单均带有音效运行；摄像头（DC、DV）未被模拟，且无法保存任何内容（Millennium 2000；MAME配置：arcadege，该配置在MAME中无法运行）
+machine		Professional Arcade	Bally Professional Arcade / Home Library Computer / Computer System（Astrocade）
+machine		1978 console with four built-in programs: pick one with the keypad number, then follow the screen (= is GO). The hand controller's knob turns (drag round its ring) and pushes as a stick; add cartridges of up to 8 KB (Bally Professional Arcade; MAME set: astrocde)	1978年款游戏机，内置四个程序：用键盘上的数字选择一个，然后按照屏幕提示操作（按下“=”键即开始）。手柄上的旋钮可旋转（沿环形滑动）并像摇杆一样推拉；可插入容量高达8 KB的卡带（Bally Professional Arcade；MAME项目：astrocde）
+machine		Home Library Computer	Bally Professional Arcade / Home Library Computer / Computer System（Astrocade）
+machine		1977 first release of the same console, with Gunfight, Checkmate, Calculator and Scribbling built in; shares the cartridge library (Bally Home Library Computer; MAME set: astrocdl)	1977同一个主机的第一个版本，内置枪战、将军、计算器和涂鸦; 共享卡带库 (Bally家庭图书馆计算机; MAME 套件：astrocdl)
+machine		Computer System (white)	Bally Professional Arcade / Home Library Computer / Computer System（Astrocade）
+machine		The white-cased Bally Computer System, the same console with the four built-in programs; shares the cartridge library (Bally Computer System; MAME set: astrocdw)	白色外壳的Bally计算机系统，具有四个内置程序的同一主机; 共享卡带库 (Bally计算机系统; MAME设置: astrocdw)
+machine		Bridge Companion	Bridge Companion（Unicard，1985）
+machine		1985 bridge-playing console for the TV: plug in a bridge cartridge (bidding, defence, club and master play) and bid with the suit keys (Unicard BBC Bridge Companion; MAME set: bbcbc)	1985年电视桥牌游戏机：插入桥牌卡带（叫牌、防守、俱乐部赛及大师赛），并通过花色按键进行叫牌（Unicard BBC Bridge Companion；MAME 套件：bbcbc）
+machine		Picture-book console	Advanced Pico BEENA（世嘉玩具，2005）
+machine		2005 educational console for the TV: a storyware book sits in the lid and the pen points at its pages or at the drawing tablet, with a pad and a big red button at each side. Import the BIOS zip, then add a game cartridge dump (Sega Toys Advanced Pico BEENA; MAME set: beena). Speech and sound effects play; the MIDI music isn't emulated yet	2005年面向电视的教育游戏机：盖子内嵌一本“故事书”，手写笔可指向书页或绘图板，两侧各配有一块触控板和一个大红色按钮。导入BIOS zip文件，然后添加游戏卡带转储文件（Sega Toys Advanced Pico BEENA；MAME模拟器集：beena）。语音和音效正在播放；MIDI音乐尚未模拟
+machine		MP1000 TV Game	APF M-1000 / MP1000
+machine		1978 console with Rocket Patrol built in and two joystick-and-keypad controllers. Import the console's BIOS zip to play Rocket Patrol, then add cartridge dumps (APF M-1000 / MP1000; MAME set: apfm1000)	内置火箭巡逻和两个操纵杆和键盘控制器的1978主机。导入主机的BIOS zip以播放Rocket Patrol，然后添加卡带转储 (APF M-1000 / MP1000; MAME设置: apfm1000)
+machine		Mini Arcade Console 10-in-1	迷你街机主机 10 合 1（Fizz Creations）
+machine		Palm-sized arcade handheld with 10 games on a colour screen: pick one with the arrows and START, then play with the arrows, A and B (Fizz Creations; MAME set: arcade10)	掌上大小的街机掌上电脑，在彩色屏幕上有10个游戏: 用箭头选择一个并开始，然后玩箭头，a和B (Fizz创作; MAME设置: arcade10)
+machine		Arcade 3D 15-in-1	Millennium Arcade 3D 15 合 1
+machine		TV console with 15 games built in: shooters, puzzles, sports and racing. Press START at the title, then pick a game with the d-pad and A (Millennium Arcade 3D; MAME set: arcade3d)	内置15款游戏的电视游戏机：包括射击、益智、体育和赛车类游戏。在标题画面按下“开始”键，然后用方向键和A键选择一款游戏（Millennium Arcade 3D；MAME模拟器：arcade3d）
+machine		Alphie Electronic Robot	Alphie 机器人（Playskool，1978）
+machine		1978 robot toy: slide the question and answer arms to a picture on its card, pick an activity (questions, lunar landing, robot land, tunes) and press its button; the chest LEDs and beeps answer (Playskool Alphie; MAME set: alphie)	1978年机器人玩具：将问答臂滑动至卡片上的图案，选择一项活动（问题、登月、机器人登陆、音乐），然后按下按钮；胸部的LED灯和提示音会给出答案（Playskool Alphie；MAME 套件：alphie）
+machine		Talking Bear Puppet	Bingo Bear 会说话的玩偶（Hasbro / Tiger，1986）
+machine		1986 talking hand puppet with speech: open and close his mouth to make him talk, scratch his neck when he asks, hug him (Hasbro / Tiger Bingo Bear; MAME set: bbear)	1986会说话的手偶: 张开和闭上嘴让他说话，当他问时挠他的脖子，拥抱他 (孩之宝/老虎宾果熊; MAME 套件：bbear)
+machine		Burger Chef VFD Game	汉堡时间（万代，1983）
+machine		1983 tall tabletop with a colour VFD: walk the burger parts down to the plates and stay away from the chasing food (Bandai Burger Time; MAME set: bbtime)	1983带有彩色VFD的高桌面: 将汉堡部件走到盘子上，远离追逐食物 (Bandai burger Time; MAME 套件：bbtime)
+machine		Ice Block Penguin VFD Game	企鹅先生（万代，1983）
+machine		1983 colour-VFD tabletop: push ice blocks to crush the enemies chasing you round the maze (Bandai Pengo, licensed from Sega; MAME set: bpengo)	1983年彩色VFD桌面版：推动冰块，击碎在迷宫中追击你的敌人（万代Pengo，授权自世嘉；MAME 套件：bpengo）
+machine		Plumber Tom VFD Game	Frisky Tom（万代，1981）
+machine		1981 wide tabletop with a colour VFD: fix the pipes to bring water to the shower, climbing the ladders with the stick; the ATTACK : START key starts and attacks, the slide turns the sound off (Bandai Frisky Tom; MAME set: bfriskyt)	1981年款宽桌面，带彩色VFD显示屏：固定管道以向淋浴器供水，手持手杖攀爬梯子；“攻击”：START键用于开始游戏并发起攻击，滑块用于静音（万代Frisky Tom；MAME 套件：bfriskyt）
+machine		Monster Battle VFD Game	奥特曼怪兽大作战（万代，1983）
+machine		1983 wide tabletop with a colour VFD: move left and right along the city and strike the giant monsters before they wreck it (Bandai Ultraman Monster Battle; MAME set: bultrman)	带有彩色VFD的1983宽桌面: 沿着城市左右移动，并在巨型怪物破坏之前将其击中 (Bandai Ultraman Monster Battle; MAME 套件：bultrman)
+machine		Beam Galaxy VFD Game	银河侵略者（万代，1981）
+machine		1981 tall tabletop with a colour VFD: the alien formation dives at you; move left / right and FIRE (which also starts a game); the slide sets skill 1 or 2 (Bandai Galaxian, sold in the US as Moon Alien; MAME set: bgalaxn)	1981带有彩色VFD的高桌面: 外星人编队向您扑来; 向左/向右移动并开火 (这也开始了游戏); 幻灯片设置了技能1或2 (Bandai Galaxian，在美国作为月球外星人出售; MAME 套件：bgalaxn)
+machine		Gun Duel VFD Game	Gunfighter（万代，1980）
+machine		1980 wide tabletop with a colour VFD: two gunfighters face off across the desert, each moving up and down behind the cacti and firing; the PLAYERS slide sets Auto 1-3 against the machine or Manual for two (Bandai Gunfighter; MAME set: bgunf)	1980年宽屏台面，配有彩色VFD显示屏：两名枪手在沙漠彼岸对峙，各自在仙人掌后上下移动并开火；玩家可将自动档位1-3切换至机器端，或选择双人手动模式（万代《Gunfighter》；MAME 套件：bgunf）
+machine		Building Climber VFD Game	疯狂攀登者（万代，1982）
+machine		1982 tall tabletop with a colour VFD: climb the skyscraper with a lever for each hand, dodging falling objects (Bandai Crazy Climber; MAME set: bcclimbr)	1982年，高台式街机，配备彩色VFD显示屏：双手各握一个操纵杆攀爬摩天大楼，躲避坠落物（万代《疯狂攀登者》；MAME 套件：bcclimbr）
+machine		Dorayaki Catch VFD Game	哪里都是铜锣烧哆啦 A 梦（万代，1983）
+machine		1983 wide tabletop with a colour VFD: catch the pancakes for the robot cat (Bandai Dokodemo Dorayaki Doraemon; MAME set: bdoramon)	带有彩色VFD的1983宽桌面: 抓住机器猫的煎饼 (Bandai Dokodemo Dorayaki Doraemon; MAME 套件：bdoramon)
+machine		Electronic Sea Battle Game	Electronic Battleship 4750A / 4750B（Milton Bradley，1977 / 1978）
+machine		1977 two-player board game: hide your fleet on the peg grid, then call shots by letter and number; the console tells hit or miss and the lamp flashes for a hit. This first model's sounds came from a discrete circuit that isn't emulated, so it is silent: the lamp shows hits (Milton Bradley Electronic Battleship 4750A; MAME set: bship)	1977的两人棋盘游戏: 将您的舰队隐藏在peg网格上，然后按字母和数字进行呼叫; 主机告诉命中或未命中，并且灯闪烁以命中。第一个模型的声音来自未模拟的离散电路，因此它是无声的: 灯显示命中 (Milton Bradley电子战舰4750A; MAME 套件：bship)
+machine		Electronic Sea Battle Game (2nd model)	Electronic Battleship 4750A / 4750B（Milton Bradley，1977 / 1978）
+machine		1978 second model of the sea battle board game, with an SN76477 sound chip; that chip isn't emulated, so it is silent and the lamp shows hits (Milton Bradley Electronic Battleship 4750B; MAME set: bshipb). Import the bship zip as well: it holds the shared micro PLA	1978第二个海上战斗棋盘游戏模型，带有SN76477声音芯片; 该芯片未模拟，因此它是无声的，并且灯显示命中 (Milton Bradley电子战舰4750B; MAME 套件：bshipb)。还导入bship zip: 它拥有共享的micro PLA
+machine		Electronic Sea Battle Game (COP420 model)	Electronic Battleship 4750G（Milton Bradley，1982）
+machine		1982 single-chip model of the sea battle board game, with its sounds (a 3-bit DAC) and the hit lamp (Milton Bradley Electronic Battleship 4750G; MAME set: bshipg)	1982的海上战斗棋盘游戏的单芯片模型，其声音 (3位DAC) 和命中灯 (Milton Bradley电子战舰4750G; MAME设置: bshipg)
+machine		Programmable Tank	Big Trak（Milton Bradley，1979）
+machine		1979 programmable six-wheel tank: key in up to 16 steps (moves, turns, fire, hold), press GO and watch it drive them on the floor above the keypad (Milton Bradley Big Trak; MAME set: bigtrak)	1979可编程六轮坦克: 键入多达16个步骤 (移动，转弯，开火，保持)，按GO并手表它在键盘上方的地板上驱动它们 (Milton Bradley Big Trak; MAME 套件：bigtrak)
+machine		Programmable Buggy	System Control Car: Cheetah（万代，1979）
+machine		1979 programmable toy car: key in up to 24 moves (a direction with a time 1-4), switch to RUN and press GO; the lights show its motors (Bandai System Control Car: Cheetah; MAME set: bcheetah)	1979可编程玩具车: 输入最多24个动作 (时间为1-4的方向)，切换到RUN并按GO; 灯光显示其电动机 (Bandai系统控制汽车: Cheetah; MAME 套件：bcheetah)
+machine		Amaze-A-Tron Maze Game	Amaze-A-Tron（Coleco，1978）
+machine		1978 hidden-maze board game: press GAME SELECT to pick a game, GAME START, then press the numbered squares to move; the LEDs show whose turn it is (Coleco Amaze-A-Tron; MAME set: amaztron)	1978隐藏-迷宫棋盘游戏: 按游戏选择选择游戏，游戏开始，然后按编号的方块移动; Led显示轮到谁了 (Coleco amaze-a-Tron; MAME设置: amaztron)
+machine		Arcade Mania Mini Arcade	Arcade Mania（Milton Bradley，1983）
+machine		1983 board game's electronic "machine": press an orange button to switch it on, then a game button (Run Amuk, Sneak Attack, Alien Raiders, Rattler) and play with the others on the 9 lights (Milton Bradley Electronic Arcade Mania; MAME set: arcmania)	1983棋盘游戏的电子 “机器”: 按一个橙色按钮将其打开，然后按一个游戏按钮 (Run Amuk，Sneak Attack，Alien Raiders，Rattler)，然后在9个灯光下与其他人一起玩 (Milton Bradley电子街机躁狂症; MAME 套件：arcmania)
+machine		Arrange Ball	Arrange Ball（Tandy，1980）
+machine		1980 LED puzzle: SHOT sends a ball round the arc into the numbered grid, STOP halts it; line the lit lamps up to the pattern for the level. SLOW / FAST sets the speed (Tandy Arrange Ball; MAME set: arrball)	1980 LED拼图: SHOT将弧线周围的球送入编号的网格，STOP将其停止; 将点亮的灯排列到关卡的图案。慢/快设置速度 (Tandy排列球; MAME设置: arrball)
+machine		Brick Blaster	Blast It（Entex，1980）
+machine		1980 LED breakout: slide the paddle with the arrow keys and fire the ball up into three rows of bricks; the side switch picks AM or PRO (Entex Blast It; MAME set: blastit)	1980 LED突破: 用箭头键滑动桨，将球向上发射成三排砖块; 侧面开关选择AM或PRO (Entex爆炸; MAME 套件：blastit)
+machine		Bank Shot	Bank Shot（Parker Brothers，1980）
+machine		1980 electronic pool on a 70-LED table: SELECT picks the game, BALL UP / BALL OVER place the balls, AIM and ANGLE line up the shot, CUE UP / SHOOT takes it (Parker Brothers Bank Shot: Electronic Pool; MAME set: bankshot)	在70位领导的桌子上1980电子台球: 选择选择游戏，球向上/球上方放置球，瞄准和角度对准镜头，提示向上/拍摄 (Parker Brothers Bank shot: 电子台球; MAME设置: bankshot)
+machine		1984 fishing advisor on two LCDs: set the season, water temperature, depth, time of day, structure, cover, clarity and wind, then COMPUTE for the lure and spot to try. Also a clock with an alarm (made by Nintendo for Telko; MAME set: bassmate)	在两个lcd上1984钓鱼顾问: 设置季节，水温，深度，一天中的时间，结构，覆盖，清晰度和风，然后计算诱饵和斑点尝试。还有一个带闹钟的时钟 (由任天堂为Telko制造; MAME 套件：bassmate)
+machine		Pet Rescue	Pet Rescue（2005 电视游戏）
+machine		2005 TV game: find lost pets around the house and garden, wash, feed and play with them. Stick moves, A picks up and uses things (Mattel "I Love Pets - Pet Rescue"; MAME set: barbpet)	2005电视游戏: 在房子和花园周围找到丢失的宠物，洗，喂，和他们一起玩。棍子移动，捡起并使用东西 (美泰 “我爱宠物-宠物救援”; MAME 套件：barbpet)
+machine		Strap-on motion-gear fighting game: punch, jab, guard and kick your way through a city of villains. The pads send the band's moves over its radio link (Thinkway Interactive M.A.G.; MAME set: batvgc)	带上运动齿轮格斗游戏: 打孔，刺戳，警卫和踢你的方式通过一个城市的恶棍。pads通过其无线电链路发送乐队的动作 (Thinkway Interactive m.a.G.; MAME 套件：batvgc)
+machine		TV Games Baseball	电视游戏棒球（传感器球棒）
+machine		Baseball with a sensor bat: set up the match with the pad (START picks), then swing to hit. A is a full swing, B a medium one (DaiDaiXing; MAME set: bb6578)	带感应球棒的棒球: 用垫 (开始选择) 设置比赛，然后挥杆击球。A是如火如荼，B是中号一 (大大兴; MAME 套件：bb6578)
+machine		Astro Command Tabletop	Astro Command 桌上机（Epoch，1982）
+machine		1982 VFD shooter: fight off the invaders with MISSILE and BOMB, steer with the joystick; SELECT picks the game, START begins (Epoch Astro Command; MAME set: astrocmd)	1982 VFD射击游戏: 用导弹和炸弹击落入侵者，用操纵杆操纵; 选择选择游戏，开始 (Epoch Astro命令; MAME设置: astrocmd)
+machine		Ataka Asteroidov LCD Game	Ataka asteroidov（Elektronika IM-53，1992）
+machine		1992 LCD game in the Game & Watch style: guard the planet from the four corners. The cross pad's up / down work the left cannons, B and A the right ones; GAME A, GAME B start. Import the atakaast zip and MAME's gnw_mmouse zip, which holds the same program (Elektronika IM-53; MAME set: atakaast)	游戏和手表风格的1992 LCD游戏: 从四个角落守卫地球。十字垫的上/下工作左大炮，B和A右大炮; 游戏A，游戏B开始。导入atakaast zip和MAME的gnw_mmouse zip，其中包含相同的程序 (Elektronika IM-53; MAME 套件：atakaast)
+machine		Brick Game 96-in-1	Brick Game 96 合 1（E-Star E-23 Plus Mark II，1993）
+machine		The tall brick-game handheld with 96 game variations on a 10 x 20 dot LCD. LEFT / RIGHT / DOWN / ROTATE play; in the menu LEFT picks the level, RIGHT the speed, DOWN the game, START / PAUSE begins; ON / OFF wakes it if it has switched itself off (E-Star E-23 Plus Mark II; MAME set: brke23p2)	高大的砖头游戏掌上电脑，在10x20点LCD上有96种游戏变化。左/右/下/旋转播放; 在菜单中，左选择级别，右速度，下游戏，开始/暂停开始; 如果它已经关闭，开/关会唤醒它 (e-star E-23加Mark II; MAME 套件：brke23p2)
+machine		Autoslalom LCD Game	Autoslalom（Elektronika IM-23，1991）
+machine		1991 LCD skiing-style car game: steer through the gates with the arrow keys, SPEED to go faster; GAME A / GAME B start, TIME shows the clock (Elektronika IM-23; MAME set: auslalom)	1991液晶滑雪风格的汽车游戏: 用箭头键引导通过大门，速度更快; 游戏A/游戏B开始，时间显示时钟 (Elektronika IM-23; MAME设置: auslalom)
+machine		Auto Race LED Game	Auto Race（Mattel，1976）
+machine		1976 LED racing handheld: slide START / RESET to start, shift through GEAR 1-4 and steer the car (the bright bar at the bottom) round the others with the slide at the foot of the track (Mattel Auto Race; MAME set: autorace)	1976 LED赛车掌上电脑: 滑动启动/重置启动，通过1-4档换档，并用轨道脚下的滑道将赛车 (底部的亮条) 绕其他赛车 (美泰赛车; MAME 套件：autorace)
+machine		Alien Attack Tabletop	Alien Attack 桌上机（Coleco，1981）
+machine		1981 orange tabletop VFD game: hold MOVE and push the stick to move, hold FIRE and push it to shoot that way. The slide switch picks skill 1 or 2, or turns it off (Coleco Alien Attack; MAME set: alnattck)	1981橙色桌面VFD游戏: 按住移动并推动棍子移动，按住火并推动它以这种方式拍摄。滑动开关拾取技能1或2，或将其关闭 (Coleco外星人攻击; MAME设置: alnattck)
+machine		Alien Chase Tabletop	Alien Chase 桌上机（Tomy，1984）
+machine		1984 two-sided VFD game: each player sees the screen from their own side. Push the stick up to start; the switches set power, sound, level and one or two players (Tomy Alien Chase; MAME set: alnchase)	1984双面VFD游戏: 每个玩家从自己的侧面看到屏幕。向上推棍子开始; 开关设置功率，声音，级别和一个或两个播放器 (Tomy Alien Chase; MAME 套件：alnchase)
+machine		Alien Fever Pachislot Keychain	Chibi Pachi: Alien Fever（柏青哥钥匙扣）
+machine		1997 pocket pachislot game on a key chain: pull the HANDLE to spin the reels, MODE and SELECT for its menus (Epoch Chibi Pachi: Alien Fever; MAME set: alienfev)	钥匙链上的1997 pocket pachislot游戏: 拉动手柄以旋转卷轴，模式并为其菜单选择 (Epoch Chibi Pachi: 外星人发热; MAME 套件：alienfev)
+machine		Retro Flashback Console	Atari Flashback（迷你 7800）
+machine		2004 mini console styled after a 1980s machine, with classic games remade for a NES-type chip: Adventure, Asteroids, Centipede and more. Fire picks a game; RESET goes back to the menu (Atari Flashback; MAME set: afbm7800)	2004迷你游戏机采用20世纪80年代机器的风格，并为NES型芯片重新制作了经典游戏: 冒险，小行星，蜈蚣等。Fire选择游戏; 重置返回菜单 (Atari闪回; MAME设置: afbm7800)
+machine		Talking-Display Chess Computer	Boris（Applied Concepts，1978）
+machine		1978 chess computer with no board of its own: you play on a real board and type moves on the pad, and its scrolling 16-segment display talks back ("awaits your move"). Revision 01 (Applied Concepts Boris; MAME set: boris)	1978没有自己的棋盘的国际象棋计算机: 您在真实的棋盘上玩游戏，并在键盘上键入动作，其滚动的16段显示会回话 (“等待您的移动”)。修订版01 (应用概念Boris; MAME集: boris)
+machine		Talking-Display Chess Computer (first revision)	Boris（Applied Concepts，1978）
+machine		The first 1978 program, which opens with "plays black" (Applied Concepts Boris rev. 00; MAME set: borisa)	第一个1978程序，以 “播放黑色” 打开 (应用概念Boris rev. 00; MAME 套件：borisa)
+machine		Travel Chess Computer Diplomat	Boris Diplomat（Applied Concepts，1979）
+machine		1979 travel version: one F3870 chip and an eight-digit LED display; you move the pieces on your own board (Applied Concepts Boris Diplomat; MAME set: borisdpl)	1979旅行版: 一个F3870芯片和一个八位数的LED显示屏; 您可以在自己的板上移动碎片 (应用概念鲍里斯外交官; MAME 套件：borisdpl)
+machine		Word Puzzle Handheld	Brain Baffler（Mattel，1979）
+machine		1979 LED word-game handheld with eight games, mostly for two players: guess the hidden word, unscramble, build words and buy letters (Mattel Brain Baffler; MAME set: brainbaf)	1979领导的文字游戏掌上电脑有八个游戏，主要供两个玩家使用: 猜测隐藏的单词，解读，构建单词和购买字母 (美泰Brain Baffler; MAME 套件：brainbaf)
+machine		Bridge Bidding Helper	Bridge Bidder（Fidelity，1980）
+machine		1980 bridge companion that doesn't play the hand: you key in your cards and it advises the bidding on a 12-character LED line (Fidelity Bridge Bidder; MAME set: bridgeb)	1980不打牌的桥梁伴侣: 您输入卡片，并建议在12个字符的LED行上出价 (Fidelity bridge Bidder; MAME 套件：bridgeb)
+machine		Bridge Card-Reading Computer	Bridge Challenger（Fidelity，1979）
+machine		1979 bridge computer that plays the other three hands: deal real cards and swipe each past its scanner; bids and plays show on an eight-character VFD with the bidding LEDs (Fidelity Bridge Challenger; MAME set: bridgec)	玩其他三只手的1979桥计算机: 处理真实卡并将其刷过扫描仪; 出价和播放在带有出价led的八字符VFD上显示 (Fidelity bridge Challenger; MAME 套件：bridgec)
+machine		Advanced Bridge Card-Reading Computer	Advanced / Voice Bridge Challenger（Fidelity，1979）
+machine		1979 bridge computer with a larger program: it plays the other three hands from real cards swiped past its scanner, bids and plays on an eight-character VFD with the bidding LEDs (Fidelity Advanced Bridge Challenger; MAME set: bridgeca)	具有更大程序的1979桥计算机: 它从扫过扫描仪的真实卡中播放其他三只手，出价并在带有出价led的八字VFD上播放 (Fidelity Advanced bridge Challenger; MAME 套件：bridgeca)
+machine		Talking Bridge Card-Reading Computer	Advanced / Voice Bridge Challenger（Fidelity，1979）
+machine		1979 bridge computer that speaks its bids and plays (S14001A speech) on the advanced program, reading real cards through its scanner (Fidelity Voice Bridge Challenger; MAME set: bridgecv). Import the bridgeca zip as well: it holds the program ROMs	1979在高级程序上说出出价和播放 (S14001A语音) 的桥计算机，通过其扫描仪读取真实卡 (Fidelity Voice bridge Challenger; MAME 套件：bridgecv)。还导入bridgeca zip: 它保存程序rom
+machine		Bridge Card-Reading Computer III	Bridge Challenger III（Fidelity，1982）
+machine		1982 third model: plays and scores contract bridge against you with cards you swipe past its scanner (Fidelity Bridge Challenger III; MAME set: bridgec3)	1982第三种模式: 用您刷过扫描仪的卡对桥进行比赛并得分 (Fidelity bridge Challenger III; MAME 套件：bridgec3)
+machine		Italian MSX Computer	Bruc 100-1 / 100-2（Frael，1987 / 1988）
+machine		1987 Italian MSX1 home computer with its maker's MCL extended BASIC: after the logo, any key goes to BASIC with 28815 bytes free (Frael Bruc 100-1; MAME set: bruc100)	1987的意大利MSX1家用计算机及其制造商的MCL extended BASIC: 徽标后，任何键都可以免费使用28815字节 (Frael Bruc 100-1; MAME设置: bruc100)
+machine		Italian MSX Computer (2nd model)	Bruc 100-1 / 100-2（Frael，1987 / 1988）
+machine		1988 second model of the Italian MSX1 computer, starting in its BASIC DIDATTICA menu; the firmware version (1.3, 1.2 or 1.1) is in the menu (Frael Bruc 100-2; MAME set: bruc100a)	意大利MSX1计算机的1988第二个模型，从其基本的DIDATTICA菜单开始; 固件版本 (1.3，1.2或1.1) 在菜单中 (Frael Bruc 100-2; MAME 套件：bruc100a)
+machine		starts up to its status lines only; the serial, modem and printer lines go nowhere and the speech is silent	只能启动到状态行；串口、调制解调器与打印机线无去处，语音静音
+machine		Business Terminal (Electron based)	BT Merlin M2105（British Telecom，1985）
+machine		1985 business terminal built round an Acorn Electron with a 64 KB terminal program, 64 KB of battery-backed memory, serial and modem lines and a speech chip, on an amber monitor. It starts up, checks its memory and shows its status screens; the serial, modem and printer lines go nowhere and the speech is silent (BT Merlin M2105; MAME set: btm2105, plus os_basic.ic2 from the electron zip)	1985商务终端围绕Acorn Electron构建，在琥珀色监视器上具有64 KB终端程序，64 KB电池支持的存储器，串行和调制解调器线路以及语音芯片。它启动，检查其内存并显示其状态屏幕; 串行，调制解调器和打印机线路无处可去，语音无声 (BT Merlin M2105; MAME设置: btm2105，以及来自electron zip的os_basic.ic2)
+machine		Printing Calculator (1971)	Busicom 141-PF（Busicom，1971）
+machine		The calculator the first microprocessor was made for: four Intel 4004 chips' worth of program in five ROMs, working a drum printer. Sums print on the paper roll (totals with a star, negatives in red); it adds like an adding machine: 12 + 34 + then = (Busicom 141-PF; MAME set: busicom)	第一个微处理器的计算器是: 五个rom中的四个Intel 4004芯片的程序，用于鼓式打印机。总和打印在纸卷上 (总数带有星号，负片为红色); 它像添加机器一样添加: 12 34然后 = (Busicom 141-PF; MAME设置: busicom)
+machine		Apple IIe (enhanced)	Apple //e enhanced（Apple，1985）
+machine		The 1985 enhanced Apple //e, the 8-bit computer found in schools across America, with 128 KB, 80 columns and a Disk II drive. Disks (.dsk .do .po .nib .woz); RetroAchievements (softcore). Runs on AppleWin. Import the apple2ee and a2diskiing zips (Apple //e enhanced; MAME sets: apple2ee, a2diskiing)	1985增强了Apple // e，这是在美国各地学校中发现的8位计算机，具有128 KB，80列和Disk II驱动器。磁盘 (.dsk .do .po.笔尖.woz); 追溯成就 (软核)。在AppleWin上运行。导入apple2ee和a2diskiing拉链 (Apple // e增强; MAME设置: apple2ee，a2diskiing)
+machine		Basic Master Junior	Basic Master Jr.（日立，1981）
+machine		1981 Japanese 6800 home computer with BASIC in ROM, a 32x24 text screen with a bitmap mode and a 5-bit sound DAC (Hitachi Basic Master Jr. MB-6885; MAME set: bmjr)	1981具有BASIC in ROM的日本6800家用计算机，具有位图模式的32x24文本屏幕和5位声音DAC (Hitachi Basic Master Jr. MB-6885; MAME设置: bmjr)
+machine		Basic Master Level 3	Basic Master Level 3 / Mark II / Mark 5（日立，1980–83）
+machine		1980 Japanese 6809 computer (the "Peach"): Microsoft Level-3 BASIC, 80x25 colour text with per-character attributes and graphics (Hitachi Basic Master Level 3 MB-6890; MAME set: bml3)	1980日本6809计算机 (“桃子”): Microsoft Level-3 BASIC，带有每个字符属性和图形的80x25彩色文本 (Hitachi Basic Master Level 3 MB-6890; MAME 套件：bml3)
+machine		Basic Master Level 3 Mark II	Basic Master Level 3 / Mark II / Mark 5（日立，1980–83）
+machine		1982 revision of the 6809 Level 3 in a one-piece case with a numeric pad, here with the kanji ROM card (Hitachi Basic Master Level 3 Mark II MB-6891; MAME set: bml3mk2)	1982修订版的6809 3级在一个带有数字键盘的一体式机箱中，这里带有汉字ROM卡 (日立基本Master 3级Mark II MB-6891; MAME 套件：bml3mk2)
+machine		Basic Master Level 3 Mark 5	Basic Master Level 3 / Mark II / Mark 5（日立，1980–83）
+machine		1983 last Level 3: adds the three-plane user character (IG) RAM for 8-colour graphics characters, with the kanji ROM card (Hitachi Basic Master Level 3 Mark 5 MB-6892; MAME set: bml3mk5)	1983最后的级别3: 为8色图形字符添加了三平面用户字符 (IG) RAM，并带有汉字ROM卡 (日立基本Master级别3 Mark 5 MB-6892; MAME设置: bml3mk5)
+machine		Home Computer 90	Bit90（Bit Corporation）
+machine		1983 Taiwanese BASIC home computer that also plays ColecoVision cartridges: BIT90 BASIC with sound and graphics keywords on a green-key keyboard; the controller strip plays cartridges (Bit Corporation Bit90; MAME set: bit90)	1983台湾基本家用计算机，也可以播放ColecoVision卡带: 绿色键盘上带有声音和图形关键字的BIT90 BASIC; 控制器条播放卡带 (Bit Corporation Bit90; MAME 套件：bit90)
+machine		Keyboard Computer 10 (FOCAL)	BK-0010、BK-0010.01、BK-0010 + 软盘卡、BK-0011、BK-0011M（Elektronika）
+machine		1985 Soviet home computer built into its keyboard and plugged into a TV: a 16-bit PDP-11-compatible CPU, 32 KB of RAM, the monitor and the FOCAL language in ROM (Elektronika BK-0010; MAME set: bk0010)	1985内置于键盘并插入电视的苏联家用计算机: 16位PDP-11-compatible CPU，32 KB RAM，显示器和ROM中的焦点语言 (Elektronika BK-0010; MAME设置: bk0010)
+machine		Keyboard Computer 10.01 (BASIC)	BK-0010、BK-0010.01、BK-0010 + 软盘卡、BK-0011、BK-0011M（Elektronika）
+machine		1987 version of the 10 with Vilnius BASIC in ROM in place of FOCAL; the most common model (Elektronika BK-0010.01; MAME set: bk001001, with monit10.rom from the bk0010 set)	1987版本的10，其中Vilnius BASIC在ROM中代替FOCAL; 最常见的型号 (Elektronika BK-0010.01; MAME 套件：bk001001，带有bk0010套装中的monit10.rom)
+machine		Keyboard Computer 10 + Floppy Card	BK-0010、BK-0010.01、BK-0010 + 软盘卡、BK-0011、BK-0011M（Elektronika）
+machine		The 10 with the floppy controller card and 16 KB more RAM (Elektronika BK-0010 with the KMD controller; MAME set: bk0010fd, with monit10.rom and focal.rom from the bk0010 set). No disk drives yet: it stops in the monitor	10带有软盘控制器卡和16 KB RAM (Elektronika BK-0010 KMD控制器; MAME设置: bk0010fd，带有bk0010集的monit10.rom和focal.rom)。还没有磁盘驱动器: 它在监视器中停止
+machine		Keyboard Computer 11	BK-0010、BK-0010.01、BK-0010 + 软盘卡、BK-0011、BK-0011M（Elektronika）
+machine		1989 successor: 128 KB of banked RAM, colour palettes, two screen pages and a BASIC in ROM, with the floppy controller (Elektronika BK-0011; MAME set: bk0011, plus disk_253.rom from bk_kmd). No disk drives yet	1989的后继产品: 128 KB的存储RAM，调色板，两个屏幕页面和一个基本的ROM，带有软盘控制器 (Elektronika BK-0011; MAME设置: bk0011，以及bk_kmd的disk_253.rom)。还没有磁盘驱动器
+machine		Keyboard Computer 11M	BK-0010、BK-0010.01、BK-0010 + 软盘卡、BK-0011、BK-0011M（Elektronika）
+machine		1990 revision of the 11; it starts straight into its BASIC (Elektronika BK-0011M; MAME set: bk0011m, plus disk_326.rom from bk_kmd). No disk drives yet	11的1990修订版; 它开始直接进入其基本 (Elektronika BK-0011M; MAME设置: bk0011m，加上bk_kmd的disk_326.rom)。还没有磁盘驱动器
+machine		Adam Family Computer	Coleco Adam
+machine		1983 home computer built round a games console: it starts its built-in SmartWriter word processor, boots 160 KB disks and plays ColecoVision cartridges (both from the console's front). Import the adam zip and its adam_kb, adam_prn and adam_fdc zips (Coleco Adam; MAME set: adam)	1983围绕游戏机构建的家用计算机: 它启动其内置的SmartWriter文字处理器，启动160 KB磁盘并播放ColecoVision卡带 (均从主机的正面)。导入adam zip及其adam_kb、adam_prn和adam_fdc zip (Coleco Adam; MAME 套件：adam)
+machine		Adventure Vision	Entex Adventure Vision
+machine		1982 tabletop console whose picture is a column of 40 red LEDs swept across the window by a spinning mirror. Import the console's BIOS zip, then add your cartridge dumps (Entex Adventure Vision; MAME set: advision)	1982桌面主机，其图片是一列40个红色led，由旋转镜扫过窗户。导入主机的BIOS zip，然后添加您的卡带转储 (Entex Adventure Vision; MAME 套件：advision)
+machine		Air-Blaster Joystick	Air-Blaster 摇杆（Advance Bright，2005）
+machine		2005 flight stick with the games inside: five shooters, two flown into the screen and three scrolling. Push the stick (or the hat) to fly, TRIGGER fires, MISSILE drops a missile (Advance Bright; MAME set: airblsjs)	2005飞行棒里面的游戏: 五个射手，两个飞进屏幕和三个滚动。推动棍子 (或帽子) 飞行，触发射击，导弹掉落导弹 (前进明亮; MAME 套件：airblsjs)
+machine		8800b Microcomputer (front panel)	Altair 8800b（MITS，1976）
+machine		1976 S-100 computer run from its front panel: toggle a program into memory with the 16 switches, EXAMINE and DEPOSIT, then RUN and watch the lights. Kill the Bit is in the menu; a terminal and 8" disks are attached (MITS Altair 8800b; MAME set: al8800b)	1976 S-100计算机从其前面板运行: 使用16个开关将程序切换到内存中，检查并存放，然后运行并手表灯。Kill Bit在菜单中; 连接了一个终端和8 &quot;磁盘 (MITS Altair 8800b; MAME 套件：al8800b)
+machine		8800b Turnkey with terminal	Altair 8800b Turnkey（MITS，1977）
+machine		1977 front-panel-less S-100 box in its blue rack: it starts in a monitor on the terminal and boots CP/M or Disk BASIC from 8" disks (games like Ladder, Zork, Star Trek). (MITS Altair 8800b Turnkey; MAME set: al8800bt)	1977蓝色机架中的无前面板S-100盒: 它从终端上的监视器启动，并从8英寸磁盘启动CP/M或Disk BASIC (Ladder，Zork，Star Trek等游戏)。(MITS Altair 8800b Turnkey; MAME 套件：al8800bt)
+machine		Advanced Interactive Microcomputer	AIM 65（Rockwell，1977 微型电脑）
+machine		1977 6502 board computer with a full keyboard, a 20-character LED display and a built-in thermal printer. The monitor answers single-letter commands: M shows memory, PRINT turns the printer on and off, I enters text (Rockwell AIM 65; MAME set: aim65)	1977 6502板计算机，带有全键盘，20个字符的LED显示屏和内置热敏打印机。显示器回答单字母命令: M显示内存，打印打开和关闭打印机，我输入文本 (Rockwell AIM 65; MAME 套件：aim65)
+machine		8085 Trainer Board	BOB-85（Josef Kratochvil，1984）
+machine		1984 Czechoslovak home-built trainer: an 8085 with 1 KB of RAM, a hex pad and six LED digits running a 768-byte monitor. SMEM and an address opens memory, NEXT steps on, GO and an address runs a program (BOB-85; MAME set: bob85)	1984捷克斯洛伐克自制教练机: 带有1 KB RAM，十六进制垫和六个LED数字的8085，运行768字节的监视器。SMEM和一个地址打开内存，下一步，去和一个地址运行一个程序 (BOB-85; MAME设置: bob85)
+machine		System 1 Microcomputer Kit	System 1 微型电脑套件
+machine		1979 kit computer: a 6502 with 1 KB of RAM, a hex keypad and an eight-digit LED display running a 512-byte monitor. Press m and type an address to see and change memory; g runs a program (Acorn System 1; MAME set: acrnsys1)	1979套件计算机: 带有1 KB RAM，十六进制键盘和运行512字节监视器的八位数LED显示屏的6502。按m并键入地址以查看和更改内存; g运行程序 (Acorn System 1; MAME 套件：acrnsys1)
+machine		4 Player System 10-in-1	4 人系统 10 合 1（Advance Bright）
+machine		TV console with four pads and ten party games for up to four players: Fortress Defender, Cannon Ball, Wizard Ball and more. Silent: its sound chip isn't known yet (Advance Bright; MAME set: abl4play)	电视主机有四个垫子和十个派对游戏，最多可供四名玩家使用: 堡垒后卫，加农炮球，巫师球等等。无声: 它的声音芯片尚不清楚 (提前明亮; MAME设置: abl4play)
+machine		Kick Boxing	Kick Boxing（Advance Bright）
+machine		2006 TV game with motion sensors on both gloves and both feet: punch, kick and guard your way through a world tour (Advance Bright; MAME set: ablkickb)	手套和双脚上都带有运动传感器的2006电视游戏: 在世界巡回赛中拳打，踢和守卫自己的方式 (Advance Bright; MAME 套件：ablkickb)
+machine		Double Players Mini Joystick 80-in-1	双人迷你摇杆 80 合 1（Advance Bright）（PAL）
+machine		Two little teal-and-white joysticks with ball tops and 80 NES-style games for two players (Advance Bright; MAME set: ablmini)	两个带有球顶的小茶色和白色操纵杆，并为两名球员提供80种NES风格的游戏 (Advance Bright; MAME 套件：ablmini)
+machine		Pinball	弹珠台（Advance Bright 电视游戏）（PAL）
+machine		Plug-in pinball: flipper buttons on both sides, a spring plunger and a nudge button, with five tables (Advance Bright; MAME set: ablpinb)	插入式弹球: 两侧的翻转按钮，一个弹簧柱塞和一个轻推按钮，带有五个桌子 (提前亮; MAME 套件：ablpinb)
+machine		Super Ping Pong	Super Ping Pong（Advance Bright 传感器球拍）（PAL）
+machine		Table tennis played with a sensor bat. Tap the bat to swing. The umpire's voice chip isn't emulated, so it plays silently over the music (Advance Bright; MAME set: ablping)	用感应球棒打乒乓球。轻敲蝙蝠挥杆。裁判员的语音芯片没有被模仿，因此它会在音乐中无声播放 (Advance Bright; MAME设置: ablping)
+machine		Wireless Tennis	无线网球（Advance Bright）
+machine		2006 tennis with a wireless motion racket: press its button to toss, swing to serve and return (Advance Bright; MAME set: abltenni)	带有无线运动球拍的2006网球: 按其按钮进行折腾，摆动发球并返回 (前进明亮; MAME 套件：abltenni)
+machine		Joystick 14-in-1	Joystick 14 合 1（Advance Bright "Wikid Joystick"）（PAL）
+machine		Plug-and-play joystick with 14 games: space shooters, racing and puzzles (Advance Bright "Wikid Joystick"; MAME set: ablwikid)	带有14个游戏的即插即用操纵杆: 太空射击，赛车和拼图 (提前明亮的 “wiki操纵杆”; MAME 套件：ablwiki)
+machine		A6Plus Mini Arcade	A6Plus 迷你街机（912 合 1，SD 卡）
+machine		White and blue mini arcade cabinet: a 912-in-1 menu that loads the NES games from its SD card (MAME set: a6plus, with the a6plus.chd card image)	白色和蓝色迷你街机机柜: 912 1菜单，可从其sd卡加载NES游戏 (MAME设置: a6plus，带有a6plus.chd卡图像)
+machine		265-in-1 Handheld	265 合 1 掌机
+machine		Colour handheld with 265 sports, arcade and puzzle games in five game zones (MAME set: 265games)	彩色掌上电脑，在五个游戏区中提供265体育，街机和益智游戏 （MAME 套件：265游戏)
+machine		4004 Nixie Clock	4004 辉光管时钟（2008 自制）
+machine		2008 home-built clock run by the Intel 4004, the first microprocessor: six nixie tubes, date, time and a retirement countdown. Set from the phone's clock (MAME set: 4004clk)	2008由英特尔4004运行的家用时钟，第一个微处理器: 六个数分管，日期，时间和退休倒计时。从手机的时钟设置 (MAME设置: 4004clk)
+machine		PC 7300 / 3B1 Desktop	PC 7300 / 3B1 台式机
+machine		1985 AT&T desktop computer (the UNIX PC) with a mouse-driven window manager over System V. Install from your own 3.51 disk set onto the built-in 64 MB hard disk (MAME set: 3b1)	在System V上使用鼠标驱动的窗口管理器1985 AT&T台式计算机 (UNIX PC)。从您自己的3.51磁盘集安装到内置的64 MB硬盘上 (MAME集: 3b1)
+machine		1200XL Home Computer	1200XL 家用电脑（Atari）
+machine		1982 Atari 8-bit computer with 64 KB, function keys and keyboard lights. Load your own disk, program, cartridge or tape files (.atr .xex .car .rom .cas) (MAME set: a1200xl)	1982 Atari 8位计算机，具有64 KB，功能键和键盘灯。加载您自己的磁盘，程序，盒式磁带或磁带文件 (.atr .xex .car .rom .cas) (MAME集: a1200xl)
+machine		400 Home Computer	400 家用电脑（Atari）
+machine		1979 Atari 8-bit computer with the flat keyboard, here with the common 48 KB upgrade. Load your own disk, program, cartridge or tape files (.atr .xex .car .rom .cas) (MAME set: a400)	1979 Atari 8位平板键盘电脑，这里有通用的48 kb升级。加载您自己的磁盘、程序、盒式磁带或磁带文件 (.atr .xex .car .rom .cas) (MAME集: a400)
+machine		400 Home Computer (PAL)	400 家用电脑（Atari）
+machine		The European 400 (50 Hz). Import the a400 zip as well as a400pal: the floating-point chip is only in the a400 zip (MAME set: a400pal)	欧洲400 (50 hz)。导入a400 zip以及a400pal: 浮点芯片仅在a400 zip中 (MAME设置: a400pal)
+machine		800 Home Computer	800 家用电脑（Atari）
+machine		1979 Atari 8-bit computer with a full-travel keyboard, 48 KB and the cartridge door. Load your own disk, program, cartridge or tape files (.atr .xex .car .rom .cas) (MAME set: a800)	1979年Atari 8位计算机，配备全行程键盘、48 KB内存和卡带仓门。加载您自己的磁盘、程序、卡带或磁带文件（.atr .xex .car .rom .cas） （MAME 套件：a800）
+machine		800 Home Computer (PAL)	800 家用电脑（Atari）
+machine		The European 800 (50 Hz). Import the a800 zip as well as a800pal: the floating-point chip is only in the a800 zip (MAME set: a800pal)	欧洲800 (50 hz)。导入a800 zip以及a800pal: 浮点芯片仅在a800 zip中 (MAME设置: a800pal)
+machine		800XL Home Computer	800XL / 600XL 家用电脑（Atari）
+machine		1983 Atari 8-bit computer, 64 KB and BASIC built in. Load your own disk, program, cartridge or tape files (.atr .xex .car .rom .cas) (MAME set: a800xl)	1983年Atari 8位计算机，64 KB和内置BASIC。加载您自己的磁盘、程序、卡带或磁带文件（.atr .xex .car .rom .cas）（MAME 套件：a800xl)
+machine		800XL Home Computer (PAL)	800XL / 600XL 家用电脑（Atari）
+machine		The European 800XL (50 Hz). Load your own disk, program, cartridge or tape files (.atr .xex .car .rom .cas) (MAME set: a800xlp)	欧洲800XL (50 hz)。加载您自己的磁盘、程序、盒式磁带或磁带文件 (.atr .xex .car .rom .cas) (MAME集: a800xlp)
+machine		600XL Home Computer	800XL / 600XL 家用电脑（Atari）
+machine		1983 compact XL with BASIC built in; here with the 64 KB expansion. Import the a800xl (or a800xlp) zip as well: the BASIC chip is only there. Load your own disk, program, cartridge or tape files (.atr .xex .car .rom .cas) (MAME set: a600xl)	1983 compact XL with BASIC built in; here with the 64 KB expansion. Import the a800xl (or a800xlp) zip as well: the BASIC chip is only there. Load your own disk, program, cartridge or tape files (.atr .xex .car .rom .cas) （MAME 套件：a600xl)
+machine		65XE Home Computer	65XE / 800XE 家用电脑（Atari）
+machine		1985 XE with 64 KB and BASIC built in. Import the a800xl zip as well: the OS chip is only there. Load your own disk, program, cartridge or tape files (.atr .xex .car .rom .cas) (MAME set: a65xe)	1985 XE，配备64 KB和内置BASIC。同样导入a800xl zip文件：其中仅包含操作系统芯片。加载您自己的磁盘、程序、卡带或磁带文件（.atr .xex .car .rom .cas）（MAME 套件：a65xe）
+machine		800XE Home Computer	65XE / 800XE 家用电脑（Atari）
+machine		1987 XE for Central and Eastern Europe (50 Hz), 64 KB and BASIC built in. Load your own disk, program, cartridge or tape files (.atr .xex .car .rom .cas) (MAME set: a800xe)	1987 XE，适用于中欧和东欧（50 Hz），内置64 KB和BASIC。加载您自己的磁盘、程序、卡带或磁带文件（.atr .xex .car .rom .cas） （MAME 套件：a800xe）
+machine		130XE Home Computer	130XE 家用电脑（Atari）
+machine		1985 Atari 8-bit computer with 128 KB and BASIC built in. Import the a800xl zip as well: the OS chip is only in that one. Load your own disk, program, cartridge or tape files (.atr .xex .car .rom .cas) (MAME set: a130xe)	1985 Atari 8位计算机，128 KB和基本内置。还导入a800xl zip: OS芯片仅在该芯片中。加载您自己的磁盘，程序，盒式磁带或磁带文件 (.atr .xex .car .rom .cas) (MAME集: a130xe)
+machine		Archimedes 305	Archimedes 系列（Acorn）：305、310、440、410/1、540、A3000、A3010（英 / 德）、A3020、A4000、A5000、A4 笔记本、A500
+machine		1987 Acorn ARM2 home computer with 512 KB: the first Archimedes, in the low beige box under its monitor (MAME set: aa305)	1987年，配备512 KB内存的Acorn ARM2家用电脑：第一台Archimedes，位于显示器下方的浅米色机箱中（MAME 套件：aa305）
+machine		Archimedes 310	Archimedes 系列（Acorn）：305、310、440、410/1、540、A3000、A3010（英 / 德）、A3020、A4000、A5000、A4 笔记本、A500
+machine		1987 Acorn ARM2 computer with 1 MB, the model most early Archimedes software was written for (MAME set: aa310)	1987 年的 Acorn ARM2 计算机，配备 1 MB 内存，是早期 Archimedes 软件编写的主要机型（MAME 套件：aa310）
+machine		Archimedes 440	Archimedes 系列（Acorn）：305、310、440、410/1、540、A3000、A3010（英 / 德）、A3020、A4000、A5000、A4 笔记本、A500
+machine		1987 Acorn ARM2 workstation with 4 MB and a hard disk interface (MAME set: aa440)	1987 年的 Acorn ARM2 工作站，配备 4 MB 内存和硬盘接口（MAME 套件：aa440）
+machine		Archimedes 410/1	Archimedes 系列（Acorn）：305、310、440、410/1、540、A3000、A3010（英 / 德）、A3020、A4000、A5000、A4 笔记本、A500
+machine		1989 Acorn ARM2 computer with 1 MB and RISC OS 2 (MEMC1a) (MAME set: aa4101)	1989 年 Acorn ARM2 计算机，配备 1 MB 内存和 RISC OS 2 (MEMC1a) （MAME 套件：aa4101)
+machine		Archimedes 540	Archimedes 系列（Acorn）：305、310、440、410/1、540、A3000、A3010（英 / 德）、A3020、A4000、A5000、A4 笔记本、A500
+machine		1990 Acorn ARM3 workstation (26 MHz, cache) with 4 MB (MAME set: aa540)	1990 Acorn ARM3工作站 (26 mhz，高速缓存)，带4 mb (MAME设置: aa540)
+machine		A3000 Home Computer	Archimedes 系列（Acorn）：305、310、440、410/1、540、A3000、A3010（英 / 德）、A3020、A4000、A5000、A4 笔记本、A500
+machine		1989 Acorn ARM2 home computer built into its keyboard, here with 2 MB (MAME set: aa3000)	1989 年 Acorn ARM2 家用电脑，内置于键盘中，此处为 2 MB（MAME 套件：aa3000）
+machine		A5000 Desktop Computer	Archimedes 系列（Acorn）：305、310、440、410/1、540、A3000、A3010（英 / 德）、A3020、A4000、A5000、A4 笔记本、A500
+machine		1991 Acorn ARM3 (25 MHz) desktop with 4 MB, high-density floppies and an IDE hard disk (MAME set: aa5000, with riscos311_apps.chd)	1991 Acorn ARM3 (25 MHz) 台式机，具有4 MB，高密度软盘和IDE硬盘 (MAME集: aa5000，带riscos311_apps.chd)
+machine		A3010 Home Computer	Archimedes 系列（Acorn）：305、310、440、410/1、540、A3000、A3010（英 / 德）、A3020、A4000、A5000、A4 笔记本、A500
+machine		1992 Acorn ARM250 games and family computer in its keyboard, green function keys, 1 MB (MAME set: aa3010)	1992橡子ARM250游戏和家庭电脑在其键盘，绿色功能键，1 mb (MAME设置: aa3010)
+machine		A3010 Home Computer (German)	Archimedes 系列（Acorn）：305、310、440、410/1、540、A3000、A3010（英 / 德）、A3020、A4000、A5000、A4 笔记本、A500
+machine		1993 German A3010: RISC OS 3.11 in German, 1 MB (MAME set: aa3010_de)	1993德语A3010: 德语RISC OS 3.11，1 mb (MAME设置: aa3010_de)
+machine		A3020 Home Computer	Archimedes 系列（Acorn）：305、310、440、410/1、540、A3000、A3010（英 / 德）、A3020、A4000、A5000、A4 笔记本、A500
+machine		1992 Acorn ARM250 computer in its keyboard with an internal IDE hard disk, 2 MB (MAME set: aa3020, with riscos311_apps.chd)	1992橡子ARM250计算机在其键盘与内部IDE硬盘，2 MB (MAME设置: aa3020，与riscos311_apps.chd)
+machine		A4000 Desktop Computer	Archimedes 系列（Acorn）：305、310、440、410/1、540、A3000、A3010（英 / 德）、A3020、A4000、A5000、A4 笔记本、A500
+machine		1992 Acorn ARM250 desktop with 2 MB and an IDE hard disk (MAME set: aa4000, with riscos311_apps.chd)	1992 Acorn ARM250桌面，带2 MB和IDE硬盘 (MAME设置: aa4000，带riscos311_apps.chd)
+machine		A4 Portable Computer	Archimedes 系列（Acorn）：305、310、440、410/1、540、A3000、A3010（英 / 德）、A3020、A4000、A5000、A4 笔记本、A500
+machine		1992 Acorn ARM3 laptop with a greyscale LCD, 2 MB and an IDE hard disk (MAME set: aa4, with riscos311_apps.chd)	1992 Acorn ARM3笔记本电脑，带灰度LCD，2 MB和IDE硬盘 (MAME设置: aa4，带riscos311_apps.chd)
+machine		A500 Development System	Archimedes 系列（Acorn）：305、310、440、410/1、540、A3000、A3010（英 / 德）、A3020、A4000、A5000、A4 笔记本、A500
+machine		1986 prototype the Archimedes was developed on, with RISC OS 3.10 for it (MAME set: aa500)	1986 年，Archimedes 原型机问世，配备 RISC OS 3.10（MAME 套件：aa500）
+machine		A7000 Desktop Computer	A7000 / A7000+ 台式机（Acorn）
+machine		1995 Acorn RISC OS 3.60 computer (ARM7500, 32 MHz), here with 32 MB. Floppies (.adf) and your own files through HostFS (MAME set: a7000)	1995 Acorn RISC OS 3.60计算机 (ARM7500，32 MHz)，此处为32 MB。Floppies (.adf) 和您自己的文件通过HostFS (MAME设置: a7000)
+machine		A7000+ Desktop Computer	A7000 / A7000+ 台式机（Acorn）
+machine		1997 Acorn RISC OS 3.71 computer (ARM7500FE, 48 MHz, floating point), here with 32 MB. Floppies (.adf) and your own files through HostFS (MAME set: a7000p)	1997 Acorn RISC OS 3.71计算机 (ARM7500FE，48 MHz，浮点)，此处为32 MB。Floppies (.adf) 和您自己的文件通过HostFS (MAME集: a7000p)
+machine		Model A Microcomputer	BBC Microcomputer 系列（Acorn）：Model A、Model B、美版 Model B、B+ 64K、B+ 128K、Master 128、Master Turbo、Master 512、Master Econet Terminal、Master Compact
+machine		1981 British school computer, 16 KB, tapes only (.uef .csw). Import the bbca zip and saa5050.zip (MAME set: bbca)	1981年英国学校用计算机，16 KB，仅使用磁带（.uef .csw）。导入bbca zip和saa5050.zip （MAME 套件：bbca)
+machine		Model B Microcomputer	BBC Microcomputer 系列（Acorn）：Model A、Model B、美版 Model B、B+ 64K、B+ 128K、Master 128、Master Turbo、Master 512、Master Econet Terminal、Master Compact
+machine		1981 British school computer, 32 KB with the disc system. Discs (.ssd .dsd) and tapes (.uef .csw). Import the bbcb zip, bbc_acorn8271.zip (the disc ROM) and saa5050.zip (MAME set: bbcb)	1981英国学校的电脑，32 KB的光盘系统。光盘 (.ssd .dsd) 和磁带 (.uef .csw)。导入bbcb zip、bbc_acorn8271.zip (光盘ROM) 和saa5050.zip （MAME 套件：bbcb)
+machine		Model B Microcomputer (US)	BBC Microcomputer 系列（Acorn）：Model A、Model B、美版 Model B、B+ 64K、B+ 128K、Master 128、Master Turbo、Master 512、Master Econet Terminal、Master Compact
+machine		1983 American version (60 Hz) with a word processor in ROM. Discs (.ssd .dsd) and tapes. Import the bbcb_us zip and saa5050.zip (MAME set: bbcb_us)	1983美国版 (60 hz)，带有ROM中的文字处理器。光盘 (.ssd .dsd) 和磁带。导入bbcb_us zip和saa5050.zip (MAME集: bbcb_us)
+machine		Model B+ 64K Microcomputer	BBC Microcomputer 系列（Acorn）：Model A、Model B、美版 Model B、B+ 64K、B+ 128K、Master 128、Master Turbo、Master 512、Master Econet Terminal、Master Compact
+machine		1985 update of the Model B with 64 KB and a double-density disc system. Discs (.ssd .dsd) and tapes. Import the bbcbp zip and saa5050.zip (MAME set: bbcbp)	具有64 KB和双密度光盘系统的模型B的1985更新。光盘（.ssd、.dsd）和磁带。导入bbcbp zip和saa5050.zip (MAME设置: bbcbp)
+machine		Model B+ 128K Microcomputer	BBC Microcomputer 系列（Acorn）：Model A、Model B、美版 Model B、B+ 64K、B+ 128K、Master 128、Master Turbo、Master 512、Master Econet Terminal、Master Compact
+machine		The B+ with 128 KB of sideways RAM. Discs (.ssd .dsd) and tapes. Import the bbcbp128 zip and saa5050.zip (MAME set: bbcbp128)	B具有128 KB的侧向RAM。光盘（.ssd、.dsd）和磁带。导入bbcbp128 zip和saa5050.zip (MAME集: bbcbp128)
+machine		Master 128	BBC Microcomputer 系列（Acorn）：Model A、Model B、美版 Model B、B+ 64K、B+ 128K、Master 128、Master Turbo、Master 512、Master Econet Terminal、Master Compact
+machine		1986 successor with 128 KB, a 65C12 and a numeric keypad. DFS and ADFS discs (.ssd .dsd .adf .adl) and tapes. Import the bbcm zip and saa5050.zip (MAME set: bbcm)	1986的继任者，128 KB，65C12和数字键盘。DFS和ADFS光盘 (.ssd .dsd .adf .adl) 和磁带。导入bbcm zip和saa5050.zip (MAME设置: bbcm)
+machine		Master Turbo	BBC Microcomputer 系列（Acorn）：Model A、Model B、美版 Model B、B+ 64K、B+ 128K、Master 128、Master Turbo、Master 512、Master Econet Terminal、Master Compact
+machine		The Master 128 with a 4 MHz 65C102 second processor. Import the bbcmt zip, bbc_tube_65c102.zip and saa5050.zip (MAME set: bbcmt)	主128一个4 mhz的65C102秒处理器。导入bbcmt zip、bbc_tube_65c102.zip和saa5050.zip （MAME 套件：bbcmt)
+machine		Master 512	BBC Microcomputer 系列（Acorn）：Model A、Model B、美版 Model B、B+ 64K、B+ 128K、Master 128、Master Turbo、Master 512、Master Econet Terminal、Master Compact
+machine		The Master 128 with an 80186 second processor for DOS Plus and GEM: load the DOS Plus boot disc (.adl / .img). Import the bbcm512 zip, bbc_tube_80186.zip and saa5050.zip (MAME set: bbcm512)	主128 80186的第二个处理器用于DOS Plus和GEM: 加载DOS Plus引导光盘 (.adl/.img)。导入bbcm512 zip、bbc_tube_80186.zip和saa5050.zip (MAME设置: bbcm512)
+machine		Master Econet Terminal	BBC Microcomputer 系列（Acorn）：Model A、Model B、美版 Model B、B+ 64K、B+ 128K、Master 128、Master Turbo、Master 512、Master Econet Terminal、Master Compact
+machine		1986 network station version of the Master, no disc drive: it starts in BASIC. Import the bbcmet zip and saa5050.zip (MAME set: bbcmet)	1986网络站版本的主机，没有光盘驱动器: 它在基本启动。导入bbcmet.zip和saa5050.zip（MAME 套件：bbcmet）
+machine		Master Compact	BBC Microcomputer 系列（Acorn）：Model A、Model B、美版 Model B、B+ 64K、B+ 128K、Master 128、Master Turbo、Master 512、Master Econet Terminal、Master Compact
+machine		1986 compact Master with a 3.5" drive for ADFS discs (.adf .adl). Import the bbcmc zip and saa5050.zip (MAME set: bbcmc)	1986带有3.5 “驱动器的compact Master，用于ADFS光盘 (.adf .adl)。导入bbcmc zip和saa5050.zip (MAME集: bbcmc)
+machine		220-in-1 16-bit Handheld	贝爵 220 合 1 16 位掌机
+machine		White PSP-style handheld with 220 16-bit games behind a scrolling menu (racing, table tennis, bowling, puzzles...). A, X and S are button 1, B, Y and R button 2, N the menu key (Beijue 16 Bit Handheld Games; MAME set: beijuehh, which doesn't play its sound)	白色PSP风格的掌上电脑，带有滚动菜单后面的220 16位游戏 (赛车，乒乓球，保龄球，拼图...)。A，X和S是按钮1，B，Y和R按钮2，N菜单键 (北爵16位掌上游戏; MAME设置: beijuehh，不播放其声音)
+machine		100-in-1 16-bit Handheld	BornKid 100 合 1 16 位掌机（GB-10X）
+machine		Handheld with 100 16-bit games on the same board as the 220-in-1 (racing, sports, puzzles...). A, X and S are button 1, B, Y and R button 2, N the menu key (BornKid 16 Bit Handheld Games model GB-10X; MAME set: bornkidh)	手持100 16位游戏在同一板上的220-in-1 (赛车，运动，拼图...)。A，X和S是按钮1，B，Y和R按钮2，N菜单键 (BornKid 16位手持游戏模型GB-10X; MAME设置: bornkidh)
+machine		Mini Arcade: Maze Chase	Basic Fun 迷你街机（吃豆人、吃豆人小姐、大蜜蜂、掘金者、间谍猎人、俄罗斯方块）
+machine		The 1982 maze game in a mini cabinet. Stick, one button and START on a palm-sized upright cabinet; ON/OFF resets, the sound key sets the volume (Basic Fun Ms. Pac-Man mini arcade; MAME sets: bfmpac + the chip's boot ROM, gpl951.bin)	1982的迷宫游戏在一个迷你柜。棍子，一个按钮，然后在手掌大小的直立柜子上启动; 开/关重置，声音键设置音量 (基本乐趣pac-man女士迷你街机; MAME设置: bfmpac芯片的引导ROM，gpl951.bin)
+machine		Mini Arcade: Space Swarm	Basic Fun 迷你街机（吃豆人、吃豆人小姐、大蜜蜂、掘金者、间谍猎人、俄罗斯方块）
+machine		The 1981 space shooter in a mini cabinet. Stick, one button and START on a palm-sized upright cabinet; ON/OFF resets, the sound key sets the volume (Basic Fun Galaga mini arcade; MAME sets: bfgalaga + the chip's boot ROM, gpl951.bin)	迷你柜子里的1981太空射手。棍子，一个按钮并在手掌大小的直立柜子上启动; 开/关重置，声音键设置音量 (基本乐趣Galaga迷你街机; MAME设置: bfgalaga芯片的引导ROM，gpl951.bin)
+machine		Mini Arcade: Underground	Basic Fun 迷你街机（吃豆人、吃豆人小姐、大蜜蜂、掘金者、间谍猎人、俄罗斯方块）
+machine		The 1982 digging game in a mini cabinet. Stick, one button and START on a palm-sized upright cabinet; ON/OFF resets, the sound key sets the volume (Basic Fun Dig Dug mini arcade; MAME sets: bfdigdug + the chip's boot ROM, gpl951.bin)	1982年的一款迷你柜式挖矿游戏。棍子，一个按钮并在手掌大小的直立柜子上启动; 开/关重置，声音键设置音量 (基本乐趣Dig Dug mini arcade; MAME设置: bfdigdug芯片的boot ROM，gpl951.bin)
+machine		Mini Arcade: Dot Muncher	Basic Fun 迷你街机（吃豆人、吃豆人小姐、大蜜蜂、掘金者、间谍猎人、俄罗斯方块）
+machine		The 1980 maze game in a mini cabinet. Stick, one button and START on a palm-sized upright cabinet; ON/OFF resets, the sound key sets the volume (Basic Fun Pac-Man mini arcade; MAME sets: bfpacman + the chip's boot ROM, gpl951.bin)	1980的迷宫游戏在一个迷你柜。棍子，一个按钮并在手掌大小的直立柜子上启动; 开/关重置，声音键设置音量 (基本趣味吃豆人迷你街机; MAME设置: bfpacman芯片的引导ROM，gpl951.bin)
+machine		Mini Arcade: Road Agent	Basic Fun 迷你街机（吃豆人、吃豆人小姐、大蜜蜂、掘金者、间谍猎人、俄罗斯方块）
+machine		The 1983 spy driving game in a mini cabinet. Stick, GUNS, MISSILES and START on a palm-sized upright cabinet; ON/OFF resets, the sound key sets the volume (Basic Fun Spy Hunter mini arcade; MAME sets: bfspyhnt + the chip's boot ROM, gpl951.bin)	1983的间谍驾驶游戏在一个迷你柜。棍棒，枪支，导弹，并在手掌大小的直立柜子上启动; 开/关重置，声音键设置音量 (基本趣味间谍猎人迷你街机; MAME设置: bfspyhnt芯片的引导ROM，gpl951.bin)
+machine		Mini Arcade: Falling Blocks	Basic Fun 迷你街机（吃豆人、吃豆人小姐、大蜜蜂、掘金者、间谍猎人、俄罗斯方块）
+machine		The falling-blocks puzzle in a mini cabinet. MOVE stick, START and the two rotate buttons on a palm-sized upright cabinet; ON/OFF resets, the sound key sets the volume (Basic Fun Tetris mini arcade; MAME sets: bftetris + the chip's boot ROM, gpl951.bin)	迷你橱柜中的掉落块拼图。移动摇杆，启动和手掌大小的直立橱柜上的两个旋转按钮; 开/关重置，声音键设置音量 (基本乐趣俄罗斯方块迷你街机; MAME设置: bfetris芯片的引导ROM，gpl951.bin)
+machine		stops at the menus: no microphone or song cartridges yet	停在菜单：尚无麦克风或歌曲卡带
+machine		Karaoke Party Unit	Karaoke Ranking Party（万代）
+machine		2015 handheld karaoke game with a colour screen: make a nickname, pick songs and sing for a score (Bandai Karaoke Ranking Party; MAME set: bkrankp). No microphone or song cartridges here, so it stops at the menus	带彩色屏幕的2015手持卡拉ok游戏: 做一个昵称，挑选歌曲并唱歌得分 (Bandai卡拉ok排名派对; MAME 套件：bkrankp)。这里没有麦克风或歌曲卡带，所以它停在菜单上
+machine		218-in-1 Handheld	218 合 1 掌机（BornKid BC-19）
+machine		Upright colour handheld with 218 small action, shooting and puzzle games behind an English / Chinese menu; D-pad, A, B and START (BornKid BC-19 Handheld Game Console; MAME set: bkid218)	直立彩色手持，在英文/中文菜单后面有218个小动作、射击和益智游戏; D-pad、A、B和START (BornKid BC-19手持游戏机; MAME 套件：bkid218)
+machine		500-in-1 Handheld Game	500 合 1 掌上游戏机
+machine		White sideways handheld with a square colour screen, D-pad and A/B; 500 NES-style games behind a Chinese / English menu (MAME set: 500in1hh)	白色侧面手持方形彩色屏幕，d-pad和a/B; 中文/英文菜单后面有500 NES风格的游戏 (MAME设置: 500in1hh)
+machine		Joystick88	Joystick88（Play Vision 即插即用摇杆）
+machine		Plug-and-play joystick for the TV with 88 NES-style games: stick, A, B, turbo and SELECT / START on a horseshoe pad (Play Vision; MAME set: 88in1joy)	带有88 NES风格游戏的电视即插即用操纵杆: stick，A，B，turbo和SELECT/START在马蹄垫上 (play Vision; MAME 套件：88in1joy)
+machine		TM 990/189 University Board	TM 990/189 University Board（+ 视频板）
+machine		1978 Texas Instruments teaching computer: a single board with a 10-digit LED display and a 45-key calculator keyboard, running University BASIC (MAME set: 990189)	1978德州仪器教学计算机: 带有10位LED显示屏和45键计算器键盘的单板，运行大学基础 (MAME设置: 990189)
+machine		TM 990/189 + Video Board	TM 990/189 University Board（+ 视频板）
+machine		The University Board with TI's colour video board (TMS9918): University BASIC draws in colour and four demos are built in - NEW, LOAD0-3, RUN (MAME set: 990189v)	带有TI彩色视频板 (TMS9918) 的大学董事会: 大学基本彩色绘画和四个演示内置-新，LOAD0-3，运行 (MAME设置: 990189v)
+machine		Bitmap Window Terminal	Blit（AT&T / Bell Labs，1981）
+machine		1981 Bell Labs 68000 terminal with an 800 x 1024 upright bitmap screen, a keyboard and a three-button mouse, built to run windowed programs loaded from a UNIX host; with the loopback plug what you type comes back (AT&T Blit; MAME set: blit)	1981贝尔实验室的68000终端，带有800x1024直立位图屏幕，键盘和三键鼠标，用于运行从UNIX主机加载的窗口程序; 使用环回插头，您键入的内容就会返回 (AT&T Blit; MAME 套件：blit)
+machine		Bitmap Graphics Terminal (rev A)	BitGraph rev A / rev B（BBN）
+machine		1981 American 68000 graphics terminal with a 768 x 1024 upright bitmap screen and an ASCII keyboard; with the loopback plug on its host port what you type comes back to it (BBN BitGraph rev A, ROM 1.25; MAME set: bitgrpha)	1981美国68000图形终端，带有768x1024直立位图屏幕和ASCII键盘; 在其主机端口上带有环回插头，您键入的内容将返回给它 (BBN BitGraph rev a，ROM 1.25; MAME 套件：bitgrpha)
+machine		Bitmap Graphics Terminal (rev B)	BitGraph rev A / rev B（BBN）
+machine		1982 revision of the 68000 graphics terminal: more memory, a faster clock and a mouse pointer (BBN BitGraph rev B, ROM 2.33 alpha or 3.0P; MAME set: bitgrphb, not working there)	68000图形终端的1982修订版: 更多的内存，更快的时钟和鼠标指针 (BBN BitGraph版本B，ROM 2.33 alpha或3.0P; MAME设置: bitgrphb，不在那里工作)
+machine		Z80 CP/M Board Computer	Big Board、Big Board（5.25 寸）、MK-82、Moj mikro、Xerox 820
+machine		1980 single-board CP/M computer with its own 80 x 24 video, an ASCII keyboard and two 8" drives; boots CP/M from disk (Digital Research Computers Big Board; MAME set: bigboard)	1980 年单板 CP/M 计算机，配备 80 x 24 视频显示器、ASCII 键盘和两个 8 英寸驱动器；从磁盘启动 CP/M（Digital Research Computers Big Board；MAME 套件：bigboard）
+machine		Z80 CP/M Board Computer (5.25" drives)	Big Board、Big Board（5.25 寸）、MK-82、Moj mikro、Xerox 820
+machine		The 1980 CP/M board computer on 5.25" drives, a common field change (Digital Research Computers Big Board with SA-400 drives; MAME set: bigboard5)	5.25 “驱动器上的1980 CP/M板计算机，常见的字段更改 (带有SA-400驱动器的数字研究计算机大板; MAME 套件：bigboard5)
+machine		Z80 CP/M Board Computer (Italy)	Big Board、Big Board（5.25 寸）、MK-82、Moj mikro、Xerox 820
+machine		1982 Italian build of the CP/M board computer, same monitor and 8" drives (Scomar MK-82; MAME set: mk82)	1982年意大利制造的CP/M板载计算机，配备相同的显示器和8英寸驱动器（Scomar MK-82；MAME 套件：mk82）
+machine		Z80 CP/M Board Computer (Slovenia)	Big Board、Big Board（5.25 寸）、MK-82、Moj mikro、Xerox 820
+machine		1985 Slovenian magazine build of the CP/M board computer with its own monitor and a Yugoslav character set (Moj mikro Slovenija; MAME set: mojmikro)	1985年斯洛文尼亚杂志刊登的带有专用显示器和南斯拉夫字符集的CP/M板载计算机（《Moj mikro Slovenija》；MAME 套件：mojmikro）
+machine		Z80 Office CP/M Computer	Big Board、Big Board（5.25 寸）、MK-82、Moj mikro、Xerox 820
+machine		1981 office CP/M computer built on the same board, with 5.25" drives; A boots the system, T is a typewriter mode (Xerox 820; MAME set: x820, monitor v2.0)	1981 年的办公用CP/M计算机，所有组件集成在一块主板上，配备 5.25 英寸软驱；A 用于引导系统，T 为打字机模式（施乐 820；MAME 套件：x820，显示器 v2.0）
+machine		Z80 CP/M Board Computer II	Big Board II
+machine		1982 second-generation CP/M board computer: 4 MHz, 6845 video with attributes, double-density 8" drives (Ferguson / Digital Research Computers Big Board II; MAME set: bigbord2)	1982 年第二代CP/M板载计算机：4 MHz、带属性的 6845 显卡、双密度 8 英寸驱动器（Ferguson/Digital Research Computers Big Board II；MAME 套件：bigbord2）
+machine		NGEN CP-001 Workstation	NGEN CP-001 工作站（Convergent NGEN / Burroughs B26）
+machine		1983 office workstation (Convergent Technologies NGEN, sold as the Burroughs B26) running BTOS / CTOS from floppy and a 10 MB winchester. Insert your own system disks (MAME set: ngen)	1983办公室工作站 (Convergent Technologies NGEN，以Burroughs B26出售)，运行floppy的BTOS/CTOS和10 MB的winchester。插入您自己的系统盘 （MAME 套件：ngen)
+machine		Egg Pet - Ocean (original)	电子宠物蛋 - 海洋（原创）
+machine		Built-in sea pet in the spirit of the 1998 ocean egg: water to flush, a treasure-chest game, predators while it naps, seven sea creatures to raise. Lives in real time.	内置海洋宠物在1998海洋蛋的精神: 水冲洗，一个宝箱游戏，捕食者，而它小睡，七个海洋生物饲养。实时发生。
+machine		At first start the egg shows: press B for the clock.	初次启动会显示蛋：按 B 进入时钟。
+machine		A sets the hour, B the minutes, C confirms.	A 调小时，B 调分钟，C 确认。
+machine		The egg hatches a few minutes later. Tap the key ring (or Back) for the menu.	几分钟后，鸡蛋孵化。点击菜单的钥匙圈 (或返回)。
+machine		The egg hatches a few minutes later. Shake the phone or touch a wing for the vibration sensor; the ball chain (or Back) opens the menu.	几分钟后，蛋孵化了。摇动手机或触摸振动传感器的机翼; 球链 (或背面) 打开菜单。
+machine		The four-way pad moves the ball-carrier; SHOOT kicks and DISPLAY shows the score (or bends a banana shot in play).	四向垫移动球载体; 射门踢和显示显示得分 (或在比赛中弯曲香蕉球)。
+machine		ONE PLAYER keys are on the right; set PLAYERS to 2 for the left keys too. START/RESET starts a bout.	ONE PLAYER 键在右侧；把 PLAYERS 设为 2 时左侧键也可用。START/RESET 开始一局。
+machine		START opens the highlighted category and starts the game; RESET goes back to the menu.	START 打开高亮分类并开始游戏；RESET 返回菜单。
+machine		Move your piece by tapping its square, then the square it goes to. The computer's move shows on the LCD (e.g. E7 E5) and on the rank and file lights: move its piece the same way.	通过点击它的正方形来移动你的作品，然后它去的正方形。计算机的移动显示在LCD上 (例如E7 E5) 以及rank和file指示灯上: 以相同的方式移动其片段。
+machine		GO makes the computer move, NEW GAME starts again; the top row picks levels, sound and the like (and the piece when promoting or setting up).	GO使计算机移动，新游戏再次开始; 第一行选择级别，声音等 (以及促销或设置时的片段)。
+machine		Move your piece by tapping its square, then the square it goes to. The computer's move lights two squares: move its piece the same way.	先点棋子所在格，再点目标格来走子。电脑走子会点亮两格：按同样方式挪动它的棋子。
+machine		ENT starts the computer thinking, CL clears; the arrow keys step through the menus on the LCD. NEW GAME starts again.	ENT 让电脑开始思考，CL 清除；方向键在 LCD 菜单中移动。NEW GAME 重新开始。
+machine		ENT starts the computer thinking, CL clears; the arrow keys step through the menus on the LCD. The texts are in German (SPIEL = game).	ENT启动计算机思维，CL清除; 箭头键逐步通过LCD上的菜单。文本是德语 (SPIEL = 游戏)。
+machine		fboot.bin comes from MAME's gizmondo set	fboot.bin 来自 MAME 的 gizmondo 套件
+machine		install.bin is the official Gizmondo firmware update (version 1.2.0015 / 1.3.0018)	install.bin是官方的Gizmondo固件更新 (版本1.2.0015/1.3.0018)
+machine		The console needs a cartridge: without one it asks you to plug one in. Add your bridge cartridge dumps (MAME's bbcbc software list zips).	主机需要一个卡带: 没有卡带，它要求您插入一个。添加您的桥卡带转储 (MAME的bbcbc软件列表zips)。
+machine		Bid with the grey keys (the suits, NT, PASS, DBL, RDBL); PLAY YES / PLAY NO answer its questions; START begins, BACK steps back.	用灰色键 (suits，NT，PASS，DBL，RDBL) 出价; 播放是/播放否回答其问题; 开始开始，后退。
+machine		Add a cartridge dump (MAME's sega_beena_cart software list zips, or a .bin): without one the console only shows its logo.	添加盒式磁带转储 (MAME的sega_beena_cart软件列表zips或.bin): 没有一个，主机仅显示其徽标。
+machine		Turn pages with the tabs next to the book ("Shut" closes it): most games start when the book is opened at page 1.	用书旁边的标签翻页 (“关闭” 将其关闭): 大多数游戏在第1页打开书时开始。
+machine		Touch the tablet to point the pen at the TV picture, or touch the open page to point at the book; the red buttons and coloured keys are the two pads.	触摸平板电脑以将笔指向电视画面，或触摸打开的页面以指向书; 红色按钮和彩色键是两个键盘。
+machine		He greets you when he starts, then waits: tap MOUTH (open and close his mouth) to make him talk.	当他开始时，他向你打招呼，然后等待: 轻拍嘴巴 (张开和闭上嘴巴) 让他说话。
+machine		Scratch his NECK when he asks for it, and HUG him.	当他要求时，挠他的脖子，拥抱他。
+machine		The touch areas are placeholders for now: the puppet itself comes later.	触摸区域现在是占位符: 木偶本身稍后出现。
+machine		With the switch on LOAD each player keys in where their ships are; switch to GO and take turns: a letter, a number, FIRE.	开关拨到 LOAD 时，双方输入舰船位置；拨到 GO 后轮流：字母、数字、FIRE。
+machine		PLAYER hands the keys to the other side's console. CLE clears the last entry, CM the whole memory.	PLAYER 把按键交给对方主机。CLE 清除上一次输入，CM 清空全部记忆。
+machine		CLR clears the program. Then key a direction and a number: â² 3 drives forward 3 lengths, â 15 turns a quarter left, FIRE 2 fires twice, HOLD 5 waits.	CLR清除程序。然后键入一个方向和一个数字: â ² 3向前行驶3个长度，â  15向左转四分之一，开火2次，等待5次。
+machine		Press GO to run it; the tank drives on the floor (it wraps round at the edges). CK runs the last step, RPT repeats steps, TEST checks it.	按GO运行它; 坦克在地板上行驶 (它在边缘缠绕)。CK运行最后一步，RPT重复步骤，测试一下检查它。
+machine		With the slide on PROGRAM, hold a direction (â â² â¶) and tap a time key 1-4 to add a step; STOP adds a pause.	将幻灯片放在程序上，按住一个方向 (â .² ² â ¶ ¶) 并点击时间键1-4以添加一个步骤; 停止添加一个暂停。
+machine		Slide to RUN and press GO: the lights show the drive and steering motors as the car would move.	滑动到RUN并按GO: 当汽车移动时，灯光显示驱动和转向电机。
+machine		Type a move as letter-number letter-number (e.g. E 2 E 4) and ENTER; B/W swaps sides, RANK sets the level, CE clears.	以字母数字形式键入移动 (例如e 2 E 4) 并输入; B/W交换侧面，等级设置级别，CE清除。
+machine		Type a move as letter-number letter-number (e.g. E 2 E 4) and ENTER; it shows its reply the same way.	以字母-数字形式键入移动 (例如e 2 E 4) 并输入; 它以相同的方式显示其回复。
+machine		At GAME NO. press a number (1-8) to pick a game; GO starts, ENTRY confirms a word, CLEAR rubs it out.	在游戏编号中，按一个数字 (1-8) 选择一个游戏; GO开始，ENTRY确认一个单词，清除将其擦掉。
+machine		EN asks DEAL?; DL starts dealing. RE restarts.	EN 询问 DEAL?；DL 开始发牌。RE 重新开始。
+machine		Tap a card in the scanner panel to swipe it past the reader. RE restarts.	在扫描面板上点一张牌，即可刷过读卡器。RE 重新开始。
+machine		Tap the TV for the menu. SHIFT, CTRL, GRAPH and CODE latch for the next key.	点电视打开菜单。SHIFT、CTRL、GRAPH 与 CODE 点一下会锁住，作用于下一键。
+machine		Tap the TV for the menu (firmware version). SHIFT, CTRL, GRAPH and CODE latch for the next key.	点击电视的菜单 (固件版本)。下一个键的SHIFT，CTRL，图形和代码闩锁。
+machine		Import the electron zip as well: it holds os_basic.ic2 (the Electron's operating system and BASIC). The terminal program comes in three versions; 3.50 is needed, the other two are used if you have them (menu: Terminal ROMs).	导入电子zip: 它包含os_basic.ic2 (电子的操作系统和BASIC)。终端程序有三个版本; 3.50是必需的，其他两个使用，如果你有他们 (菜单: 终端rom)。
+machine		Tap the paper for the menu. The two switches set the decimal places and the rounding.	点纸面打开菜单。两个开关分别设置小数位数与舍入。
+machine		Type BASIC at the > prompt (try PRINT 2+3 and RETURN). BREAK stops a program. The cassette isn't emulated yet.	在&gt; 提示符下键入BASIC (尝试PRINT 2 3并返回)。BREAK停止程序。磁带还没有被模仿。
+machine		Type BASIC at the Ready prompt; PF1-PF5 hold BASIC keywords. The menu switches between 40 and 80 columns and interlace (both restart). The cassette isn't emulated yet.	在就绪提示符下键入BASIC; PF1-PF5保留BASIC关键字。菜单在40和80列之间切换并交错 (两者都重新启动)。卡带功能尚未实现模拟。
+machine		It starts in BASIC 3.1 (the menu switches to 3.0): try PRINT 2+3 and RETURN. SHIFT and CTRL hold for the next key.	它以基本3.1启动 (菜单切换到3.0): 尝试打印2 3并返回。按住SHIFT和CTRL键的下一个键。
+machine		For games, add a ColecoVision cartridge from the menu (Cartridges...); the stick, fire buttons and keypad are the strip under the TV.	对于游戏，请从菜单中添加ColecoVision卡带 (卡带...); 棍子，消防按钮和键盘是电视下方的条带。
+machine		It starts in FOCAL (the * prompt); Ð¡Ð¢ÐÐ interrupts a running program.	它以FOCAL (* 提示符) 开始; 中断正在运行的程序。
+machine		Keys send capitals; ÐÐ  switches to small letters, Ð¡Ð¢ÐÐ is the HALT key, ÐÐ 2 shifts the next key to the alternative register.	键发送大写字母;--切换到小写字母，-2-
+machine		Programs: add a .bin file from the menu (Programs) or by tapping the strip at the back of the keyboard; it loads and starts at once.	程序: 添加.从菜单 (程序) 中的bin文件或通过点击键盘背面的条带; 它一次加载并启动。
+machine		It starts in BASIC: try PRINT 2+3 and ÐÐÐÐ. Type MON for the monitor.	它以基本模式开始: 尝试打印2 3和 ð ð ð ð .。键入监视器的MON。
+machine		It starts in the monitor (the ? prompt).	它在监视器中启动 (？提示符)。
+machine		Import the bk0011 zip and the bk_kmd zip (the floppy controller's ROMs).	导入bk0011 zip和bk_kmd zip (软盘控制器的rom)。
+machine		It starts in the keyboard monitor (the @ prompt); load programs from the menu.	它在键盘监视器 (@ prompt) 中启动; 从菜单加载程序。
+machine		Import the bk0011m zip and the bk_kmd zip (the floppy controller's ROMs).	导入bk0011m zip和bk_kmd zip (软盘控制器的rom)。
+machine		It starts in BASIC: try PRINT 2+3 and ÐÐÐÐ.	它从BASIC开始：试试PRINT 2 3和 ÐÐÐÐ。
+machine		Try it: SMEM 0 6 0 0 shows address 0600; type two digits to store a byte and NEXT moves on. The cassette port isn't emulated.	可试：SMEM 0 6 0 0 显示地址 0600；输入两位数字写入一字节，NEXT 前进。磁带口未模拟。
+machine		Import the a6plus set (the flash ROM) and then the a6plus.chd SD card image: two separate imports.	导入a6plus集 (闪存ROM)，然后导入a6plus.chd sd卡映像: 两个单独的导入。
+machine		Pick 2 ENGLISH with the stick, then START.	用棍子选2英语，然后开始。
+machine		Games load from the card for a few seconds. Press RESET to get back to the game list.	游戏从卡上加载几秒钟。按重置返回游戏列表。
+machine		Tap the floppy drive for the disk menu. The hard disk starts empty, so UNIX goes on first (about 15 minutes, once).	点击软盘驱动器的磁盘菜单。硬盘开始是空的，所以UNIX首先运行 (大约15分钟，一次)。
+machine		Insert 01_Diagnostic_Disk and choose Reset. Press a key at the configuration screen, then choose 2 (Initialize Hard Disk), 9 (Miniscribe 64 MB), No, Yes, and No to the surface test.	插入01_Diagnostic_Disk并选择 “重置”。在配置屏幕上按一个键，然后选择2 (初始化硬盘) 、9 (Miniscribe 64 mb) 、否、是和否到surface测试一下。
+machine		Insert 02_Floppy_Boot_Disk and choose 7 (reboot). Insert 03_Floppy_File_System when asked, press a key and answer yes.	插入02_ Floppy_Boot_Disk并选择7 (重新启动)。插入03_ Floppy_File_System询问时，按一个键并回答是。
+machine		Insert 04_Hard_Disk_Boot and press Return, then disks 5 to 12 one by one, Return after each (use 08_..._no_phinit for disk 8).	插入04_ Hard_Disk_Boot并按Return，然后磁盘5到12一个接一个，每个后返回 (磁盘8使用08_..._no_phinit)。
+machine		It reboots from the hard disk: press Enter at the date and time. From then on, eject the floppy and it starts from the hard disk.	它从硬盘重新启动: 在日期和时间按Enter。从那时起，弹出软盘，它从硬盘启动。
+machine		The screen is the mouse pad: drag to move, tap to click. Shut UNIX down before quitting (there are no save states).	屏幕是鼠标垫: 拖动即可移动，点击即可点击。在退出之前关闭UNIX (没有保存状态)。
+machine		With nothing loaded it shows its logo; HELP runs the self test.	未加载内容时显示标志；HELP 运行自检。
+machine		Tap the cartridge slot or the disk drive, then "Load a game or program" and pick your file (.atr .xex .car .rom .cas). The computer restarts with it; BASIC is switched off for games.	点击卡带插槽或磁盘驱动器，然后 “加载游戏或程序” 并选择文件 (.atr .xex .car .rom .cas)。电脑用它重新启动; 基本游戏关闭。
+machine		Games you've loaded stay in that menu for next time.	您已加载的游戏将保留在该菜单中，以便下次使用。
+machine		Steer with the joystick (drag the stick, red button = fire). Hold START / SELECT / OPTION as long as a game needs.	用操纵杆转向 (拖动操纵杆，红色按钮 = 火)。只要游戏需要，就按住开始/选择/选项。
+machine		Multi-disk games: when it asks for the next disk, use "Swap the disk in drive 1" in the same menu.	多磁盘游戏: 当它要求下一个磁盘时，在同一菜单中使用 “交换驱动器1中的磁盘”。
+machine		For BASIC: Menu, then "BASIC cartridge" plugs one in (the 1200XL had none built in).	对于基本: 菜单，然后 “基本卡带” 插入一个 (1200XL没有内置)。
+machine		With nothing loaded it starts in Memo Pad, a simple typing screen.	未加载内容时进入 Memo Pad，一个简单打字界面。
+machine		For BASIC: Menu, then "BASIC cartridge" plugs one in.	对于基本: 菜单，然后 “基本卡带” 插入一个。
+machine		It starts in BASIC (type PRINT 2+2 and RETURN).	它开始在基本 (类型打印2 2和返回)。
+machine		It starts RISC OS straight to the desktop: the icon bar along the bottom.	直接启动 RISC OS 到桌面：底部是图标栏。
+machine		The screen is the mouse pad: drag to move the pointer, tap to click SELECT. Hold MENU on the mouse for RISC OS's menus (there are no menu bars), ADJUST for the right button.	屏幕是鼠标垫: 拖动以移动指针，点击以单击选择。对于RISC OS的菜单 (没有菜单栏)，按住鼠标上的菜单，调整为右键。
+machine		Tap the floppy drive for disks and files: insert a floppy image (.adf), or copy a file into HostFS. HostFS files appear when you click the HostFS icon on the icon bar; they're kept in the app between visits.	点击软盘驱动器以获取磁盘和文件: 插入软盘映像 (.adf)，或将文件复制到HostFS。当您单击图标栏上的HostFS图标时，会显示HostFS文件; 它们会在两次访问之间保留在应用程序中。
+machine		Apps on the icon bar has the built-in applications (Draw, Paint, Edit, Maestro, ...).	图标栏上的应用程序具有内置的应用程序 (绘制，绘画，编辑，大师，...)。
+machine		Quit RISC OS programs before leaving: there are no save states on this machine.	离开前退出RISC OS程序: 此计算机上没有保存状态。
+machine		Wait about 15 seconds for the title and the nickname screen.	等待约 15 秒到标题与昵称界面。
+machine		On the microphone: â² / â¼ pick a letter, Â» jumps a row, â / â¶ switch kana / roman letters, the star enters the letter and â¦ deletes one.	在麦克风上: Â ²/Â ¼ 选择一个字母，» 跳行，Â /Â ¶ 切换假名/罗马字母，星星进入字母，Â ¦ 删除一个。
+machine		Pick English or the Chinese menu with Up/Down and A.	用上/下与 A 选择英文或中文菜单。
+machine		Move round the game grid with the D-pad and press A to play; S/P pauses in most games, R goes back to the menu.	用十字键在游戏网格中移动，按 A 开始；多数游戏里 S/P 暂停，R 返回菜单。
+machine		Wait for rEAdY on the display (the red LOAD lever restarts it).	等待显示器就绪 (红色加载手柄重新启动)。
+machine		Type a BASIC line on the keys and press Ret, e.g. PRINT 1+2. The display scrolls along the line.	在按键上键入基本行，然后按Ret，例如PRINT 1 2。显示沿该线滚动。
+machine		SHIFT switches the keys to the yellow signs above them (the SHIFT lamp lights).	换档将按键切换到其上方的黄色标志 (换档灯亮)。
+machine		Wait for rEAdY on the board's display.	等待棋盘显示 rEAdY。
+machine		For a colour demo type NEW, Ret, then LOAD0 (or LOAD1-3), Ret, then RUN, Ret.	对于颜色演示类型新，Ret，然后LOAD0 (或LOAD1-3)，Ret，然后运行，Ret。
+machine		The two red buttons by the screen are the joystick fire buttons.	屏幕上的两个红色按钮是操纵杆射击按钮。
+machine		It is a terminal: with nothing on the host port it only shows what the host sends. The menu's host port setting plugs in a loopback so your typing comes back to it.	这是一台终端：主机口空着时只显示主机发来的内容。菜单里的主机口设置可接上环回，让你的输入回显。
+machine		Drag on the screen to move the mouse and hold L / M / R on the red mouse for its buttons (only programs loaded from a host use it).	在屏幕上拖动以移动鼠标，并在红色鼠标上按住L/M/R作为其按钮 (仅从主机加载的程序使用它)。
+machine		It is a terminal: with nothing on the host port it only shows what the host sends. The menu's host port setting plugs in a loopback so your typing (and escape sequences) come back to it.	它是一个终端: 在主机端口上没有任何东西，它只显示主机发送的内容。菜单的主机端口设置插入环回，以便您的键入 (和转义序列) 返回到它。
+machine		It is a terminal: the menu's host port setting plugs in a loopback so your typing comes back to it.	这是一台终端：菜单里的主机口设置可接上环回，让你的输入回显。
+machine		The monitor starts at the * prompt: D dumps memory (D 0 3F), B boots drive A.	显示器在 * 提示符下启动: D转储内存 (D 0 3F)，B引导驱动器A。
+machine		Tap the drive cabinet to insert a CP/M disk (.imd, or a raw 8" single-density (77 x 26 x 128) image) in drive A, then type B and RETURN. Dave Dunfield's BB1.IMD boots CP/M 2.2; BBCPM.IMD also wants a disk in drive B.	轻敲驱动器机柜以在驱动器a中插入CP/M磁盘 (.imd或原始8 “单密度 (77 x26x 128) 图像)，然后键入B并返回。Dave Dunfield的BB1.IMD引导CP/M 2.2；BBCPM.IMD还想要驱动器B中的磁盘。
+machine		Tap the drive cabinet to insert a CP/M disk (.imd, or a raw 5.25" single-density (40 x 18 x 128) image) in drive A, then type B and RETURN. Dave Dunfield's BB1.IMD boots CP/M 2.2; BBCPM.IMD also wants a disk in drive B.	轻敲驱动器机柜以在驱动器a中插入CP/M磁盘 (.imd或原始5.25 “单密度 (40x18x128) 图像)，然后键入B并返回。Dave Dunfield的BB1.IMD引导CP/M 2.2；BBCPM.IMD还想要驱动器B中的磁盘。
+machine		The monitor starts at the * prompt. Tap the drive cabinet to insert a CP/M disk (.imd) in drive A.	显示器在 * 提示符下启动。点击驱动器cabinet以在驱动器a中插入CP/M磁盘 (.imd)。
+machine		The monitor menu: A then RETURN boots drive A, T is a typewriter. Its 8" CP/M disks (X820-1/2/3.IMD) boot too. Tap the drive cabinet to insert a CP/M disk (.imd, or a raw 5.25" single-density image).	监视器菜单: A然后返回boots驱动器A，T是打字机。它的8 &quot;CP/M磁盘 (X820-1/2/3.IMD) 也启动。轻敲驱动器机柜以插入CP/M磁盘 (.imd或原始5.25&quot; 单密度图像)。
+machine		The monitor starts at the * prompt: D dumps memory, B boots drive A, R reads a sector.	监视器在 * 提示符启动：D 转储内存，B 引导驱动器 A，R 读扇区。
+machine		Tap the drive cabinet to insert a CP/M disk (.imd) in drive A, then type B and RETURN. (Its DMA and SASI hard disk aren't emulated.)	轻敲驱动器机柜以在驱动器a中插入CP/M磁盘 (.imd)，然后键入B并返回。(它的DMA和SASI硬盘没有仿真。)
+machine		Tap the floppy slot for the disk menu and insert BTOS disk 1 (.imd or .img). The hard disk starts unformatted.	点击磁盘菜单的软盘插槽，然后插入BTOS磁盘1 (.imd或.img)。硬盘启动时未格式化。
+machine		Type INSTALL as the user name and press GO, then GO again on the IVolume form. It formats and tests the hard disk (a few minutes).	键入INSTALL作为用户名，然后按GO，然后在iviume表单上再次单击GO。它格式化并测试硬盘 (几分钟)。
+machine		Insert disk 2 and disk 3 when asked (disk menu, then GO).	在询问时插入磁盘2和磁盘3 (磁盘菜单，然后转到)。
+machine		Eject the floppy and choose Reset: it now starts from the hard disk.	弹出软盘并选择重置: 它现在从硬盘启动。
+machine		Leave the user name empty and press GO for the Executive. Type the date at the sign-on screen (there's no clock chip).	将用户名留空，然后按 “执行”。在登录屏幕上键入日期 (没有时钟芯片)。
+machine		Tap the disk drive, then "Load a disk": it boots straight away. Disks you've loaded stay in that menu; a game that saves to its disk saves to a copy, so the file you loaded stays as it was.	点击磁盘驱动器，然后 “加载磁盘”: 它立即启动。您已加载的磁盘保留在该菜单中; 保存到其磁盘的游戏会保存到副本，因此您加载的文件保持原样。
+machine		CAPS LOCK starts down, as most software expects capitals. SHIFT and CONTROL stay down for the next key when tapped on their own.	CAPS LOCK开始下降，因为大多数软件都期望大写。SHIFT和CONTROL在自己点击下一个键时保持向下。
+machine		RESET works with CONTROL, as on the real machine: tap CONTROL, then RESET (it stops a program; with no disk it drops into BASIC).	重置与控制一起工作，就像在真实机器上一样: 点击控制，然后重置 (它停止程序; 没有磁盘，它会掉入BASIC)。
+machine		The stick and the two red buttons are the joystick (buttons 0 and 1). OPEN and SOLID are the two Apple keys beside the space bar.	操纵杆和两个红色按钮是操纵杆 (按钮0和1)。OPEN和SOLID是空格键旁边的两个Apple键。
+machine		Menu: save states, the monitor colour, and RetroAchievements: sign in with your retroachievements.org account and booted disks it knows earn softcore achievements.	菜单: 保存状态，显示器颜色和retrocontreults: 使用您的r retroachievements.org帐户和启动磁盘登录，它知道赚取softcore成就。
+machine		It starts in BASIC. Tap the disc drive, then "Load a disc or tape": a disc starts itself (SHIFT+BREAK), a tape is loaded with CHAIN"" (tapes take minutes, as they did).	它从基本开始。点击光盘驱动器，然后 “加载光盘或磁带”: 光盘启动 (换档)，磁带加载链 “” (磁带需要几分钟，就像他们一样)。
+machine		Discs and tapes you've loaded stay in that menu for next time.	您加载的光盘和磁带将保留在该菜单中，以便下次使用。
+machine		The pad presses Z X : / (left, right, up, down), the keys most games use; Menu switches it to the cursor keys. RETURN and SPACE are the red buttons.	垫按Z X : /(左，右，上，下)，大多数游戏使用的键; 菜单将其切换到光标键。RETURN和SPACE是红色按钮。
+machine		SHIFT and CTRL stay down for the next key when tapped on their own. BREAK restarts the program, like the real key.	SHIFT和CTRL保持向下的下一个键时，点击自己的。BREAK重新启动程序，就像真正的密钥一样。
+machine		There are no save states on these computers.	这些计算机上没有保存状态。
+machine		It starts in BASIC (the network filing system has no server here). Tap the drive for tapes (.uef .csw), loaded with CHAIN"".	它从BASIC开始 (网络归档系统在这里没有服务器)。点击磁带驱动器 (.uef .csw)，加载链 &quot;&quot;。
+machine		The pad presses Z X : / (left, right, up, down); Menu switches it to the cursor keys. RETURN and SPACE are the red buttons.	pad按Z X : /(左、右、上、下); 菜单将其切换到光标键。RETURN键和空格键是红色按钮。
+machine		SHIFT and CTRL stay down for the next key when tapped on their own. There are no save states on these computers.	单独按下时，SHIFT和CTRL在按下下一个键之前会一直保持按住状态。这些计算机上没有存档状态。
+machine		It starts RISC OS to the desktop: the icon bar along the bottom (Arthur, on the oldest machines, starts at its own simpler desktop).	它启动RISC OS到桌面: 底部的图标栏 (Arthur，在最老的机器上，从它自己的简单桌面开始)。
+machine		Tap the floppy drive for disks and files: insert a floppy image (.adf, .apd, .hfe, .jfd, .scp) or copy a file into HostFS (the HostFS icon on the icon bar).	点击软盘驱动器以获取磁盘和文件: 插入软盘映像 (.adf、.apd、.hfe、.jfd、.scp) 或将文件复制到HostFS (图标栏上的HostFS图标)。
+machine		Games usually start by clicking their !App inside the floppy's window: click the :0 floppy icon on the icon bar first.	游戏通常开始点击他们的!软盘窗口内的应用程序: 首先单击图标栏上的: 0软盘图标。
+machine		The menu (tap the model plate) has Operating system: switch between the RISC OS versions this machine had. Quit programs before leaving: there are no save states.	菜单 (点击模型板) 具有操作系统: 在本机具有的RISC OS版本之间切换。退出前退出程序: 没有保存状态。
+machine		Import the machine's ROM zip, then riscos311_apps.chd (MAME's hard disk with the RISC OS 3.11 applications) as a second file.	导入机器的ROM zip，然后导入riscos311_apps.chd (带有RISC OS 3.11应用程序的MAME硬盘) 作为第二个文件。
+machine		It starts RISC OS to the desktop. The hard disk is IDEDisc4 on the icon bar; HostFS is your own files.	它启动RISC OS到桌面。硬盘是图标栏上的ididedisc4; HostFS是您自己的文件。
+machine		The screen is the mouse pad: drag to move the pointer, tap to click SELECT. Hold MENU on the mouse for RISC OS's menus, ADJUST for the right button.	屏幕即鼠标垫：拖动以移动指针，轻触以点击“选择”。按住鼠标上的菜单对于RISC OS的菜单，调整为右键。
+machine		Tap the floppy drive for disks and files: insert a floppy image (.adf, .apd, .hfe, .jfd, .scp) or copy a file into HostFS.	点击软盘驱动器以获取磁盘和文件: 插入软盘映像 (.adf、.apd、.hfe、.jfd、.scp) 或将文件复制到HostFS。
+machine		Changes to the hard disk are kept between visits. Quit programs before leaving: there are no save states.	在访问之间保留对硬盘的更改。退出程序后再离开：没有存档功能。
