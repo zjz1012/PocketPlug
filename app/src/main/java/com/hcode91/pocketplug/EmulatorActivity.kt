@@ -1,7 +1,6 @@
 package com.hcode91.pocketplug
 
 import android.app.Activity
-import android.app.AlertDialog
 import android.content.pm.ActivityInfo
 import android.media.AudioAttributes
 import android.media.AudioFormat
@@ -150,7 +149,7 @@ class EmulatorActivity : Activity() {
             val specs = RomStore.present(this, machine)
             // a game kept in the cloud arrives as a memory file or a stream (CloudSession)
             val cloudGame = if (cartPath.endsWith(".cloud")) CloudSession.take("cart")?.also { linkedFds += it } else null
-            if (cartPath.endsWith(".cloud") && cloudGame == null) { Toast.makeText(this, "Start the game from the machine list", Toast.LENGTH_LONG).show(); finish(); return }
+            if (cartPath.endsWith(".cloud") && cloudGame == null) { Zh.toast(this, "Start the game from the machine list", Toast.LENGTH_LONG).show(); finish(); return }
             names = (specs.map { it.name } + extra.map { if (cloudGame != null) CloudSession.cartName ?: it.name else it.name }).toTypedArray()
             paths = (specs.map { spec -> romPath(spec) ?: return } + extra.map { if (cloudGame != null) Cloud.path(cloudGame) else it.absolutePath }).toTypedArray()
         } else {
@@ -162,7 +161,7 @@ class EmulatorActivity : Activity() {
         runCatching { android.system.Os.setenv("TMPDIR", cacheDir.absolutePath, true) }
         val err = if (handle != 0L) Native.load(handle, names, paths) else "This machine isn't supported by the core"
         if (err != null) {
-            Toast.makeText(this, err, Toast.LENGTH_LONG).show()
+            Zh.toast(this, err, Toast.LENGTH_LONG).show()
             finish(); return
         }
         Native.videoInfo(handle).let { width = it[0]; height = it[1]; refresh = it[2] / 1000.0; sampleRate = it[3] }
@@ -491,7 +490,7 @@ class EmulatorActivity : Activity() {
                     onDisks = { showAltairMenu() }
                     onPower = {
                         synchronized(coreLock) { Native.reset(handle) }
-                        Toast.makeText(this@EmulatorActivity, "Power off and on: memory is cleared", Toast.LENGTH_SHORT).show()
+                        Zh.toast(this@EmulatorActivity, "Power off and on: memory is cleared", Toast.LENGTH_SHORT).show()
                     }
                 }
                 altair = v
@@ -1081,7 +1080,7 @@ class EmulatorActivity : Activity() {
     /** Winchester drive 0 always attached (a new one starts unformatted); the last floppy goes back in. */
     private fun attachDisks() {
         if (machine.skin != Skin.CPM) Native.mediaInsert(handle, 1, hardDiskFile().absolutePath)?.let {
-            Toast.makeText(this, "Hard disk: $it", Toast.LENGTH_LONG).show()
+            Zh.toast(this, "Hard disk: $it", Toast.LENGTH_LONG).show()
         }
         val last = getSharedPreferences("settings", MODE_PRIVATE).getString("floppy_${machine.id}", null)
         val f = last?.let { java.io.File(floppyDir(), it) }
@@ -1097,23 +1096,23 @@ class EmulatorActivity : Activity() {
         saveDisks()
         val err = synchronized(coreLock) { Native.mediaInsert(handle, 0, f.absolutePath) }
         if (err != null) {
-            Toast.makeText(this, err, Toast.LENGTH_LONG).show()
+            Zh.toast(this, err, Toast.LENGTH_LONG).show()
             if (!quiet && f.parentFile == floppyDir() && f != floppyFile) f.delete()
             return
         }
         floppyFile = f
         workstation?.floppyLabel = f.nameWithoutExtension
         getSharedPreferences("settings", MODE_PRIVATE).edit().putString("floppy_${machine.id}", f.name).apply()
-        if (!quiet) Toast.makeText(this, "Inserted ${f.nameWithoutExtension}", Toast.LENGTH_SHORT).show()
+        if (!quiet) Zh.toast(this, "Inserted ${f.nameWithoutExtension}", Toast.LENGTH_SHORT).show()
     }
 
     private fun insertFloppyB(f: java.io.File, quiet: Boolean = false) {
         saveDisks()
         val err = synchronized(coreLock) { Native.mediaInsert(handle, 1, f.absolutePath) }
-        if (err != null) { Toast.makeText(this, err, Toast.LENGTH_LONG).show(); return }
+        if (err != null) { Zh.toast(this, err, Toast.LENGTH_LONG).show(); return }
         floppyFileB = f
         getSharedPreferences("settings", MODE_PRIVATE).edit().putString("floppyB_${machine.id}", f.name).apply()
-        if (!quiet) Toast.makeText(this, "${f.nameWithoutExtension} is in drive B", Toast.LENGTH_SHORT).show()
+        if (!quiet) Zh.toast(this, "${f.nameWithoutExtension} is in drive B", Toast.LENGTH_SHORT).show()
     }
 
     private fun ejectFloppyB() {
@@ -1157,14 +1156,14 @@ class EmulatorActivity : Activity() {
 
     private fun loadAtari(f: java.io.File, drive: Int) {
         val err = synchronized(coreLock) { Native.mediaInsert(handle, drive, f.absolutePath) }
-        if (err != null) { Toast.makeText(this, err, Toast.LENGTH_LONG).show(); return }
+        if (err != null) { Zh.toast(this, err, Toast.LENGTH_LONG).show(); return }
         if (drive == 2) {
             atariLoaded = f
             atari?.mediaLabel = f.nameWithoutExtension
-            Toast.makeText(this, "Loading ${f.nameWithoutExtension}", Toast.LENGTH_SHORT).show()
+            Zh.toast(this, "Loading ${f.nameWithoutExtension}", Toast.LENGTH_SHORT).show()
         } else {
             atariDisk2 = f
-            Toast.makeText(this, "${f.nameWithoutExtension} in drive ${drive + 1}", Toast.LENGTH_SHORT).show()
+            Zh.toast(this, "${f.nameWithoutExtension} in drive ${drive + 1}", Toast.LENGTH_SHORT).show()
         }
     }
 
@@ -1189,13 +1188,13 @@ class EmulatorActivity : Activity() {
         items += "Eject drive 1" to { synchronized(coreLock) { Native.mediaEject(handle, 0) } }
         if (files.isNotEmpty()) items += "Delete a file from the list..." to {
             paused = true
-            AlertDialog.Builder(this)
+            ZhBuilder(this)
                 .setTitle("Delete which file?")
                 .setItems(files.map { it.name }.toTypedArray()) { _, w -> files[w].delete(); paused = false }
                 .setOnCancelListener { paused = false }
                 .show()
         }
-        AlertDialog.Builder(this)
+        ZhBuilder(this)
             .setTitle("Disks & cartridges")
             .setItems(items.map { it.first }.toTypedArray()) { _, which ->
                 paused = false
@@ -1227,10 +1226,10 @@ class EmulatorActivity : Activity() {
         items += "Put a disk in drive 2..." to { pickAtari(PICK_A2_D2) }
         if (files.isNotEmpty()) items += "Swap: put a listed disk in drive 1 or 2..." to {
             paused = true
-            AlertDialog.Builder(this)
+            ZhBuilder(this)
                 .setTitle("Which disk?")
                 .setItems(files.map { it.nameWithoutExtension }.toTypedArray()) { _, w ->
-                    AlertDialog.Builder(this)
+                    ZhBuilder(this)
                         .setTitle(files[w].nameWithoutExtension)
                         .setItems(arrayOf("Drive 1", "Drive 2")) { _, d -> paused = false; loadApple2(files[w], drive = d, boot = false) }
                         .setOnCancelListener { paused = false }
@@ -1246,7 +1245,7 @@ class EmulatorActivity : Activity() {
         }
         if (files.isNotEmpty()) items += "Delete a disk from the list..." to {
             paused = true
-            AlertDialog.Builder(this)
+            ZhBuilder(this)
                 .setTitle("Delete which disk? (its saved changes go too)")
                 .setItems(files.map { it.name }.toTypedArray()) { _, w ->
                     files[w].delete(); java.io.File(java.io.File(apple2Dir(), "work"), files[w].name).delete(); paused = false
@@ -1254,7 +1253,7 @@ class EmulatorActivity : Activity() {
                 .setOnCancelListener { paused = false }
                 .show()
         }
-        AlertDialog.Builder(this)
+        ZhBuilder(this)
             .setTitle("Disks")
             .setItems(items.map { it.first }.toTypedArray()) { _, which -> paused = false; items[which].second() }
             .setOnCancelListener { paused = false }
@@ -1264,12 +1263,12 @@ class EmulatorActivity : Activity() {
     private fun loadApple2(f: java.io.File, drive: Int, boot: Boolean) {
         val path = apple2Work(f).absolutePath + if (boot) "|boot" else ""
         val err = synchronized(coreLock) { Native.mediaInsert(handle, drive, path) }
-        if (err != null) { Toast.makeText(this, err, Toast.LENGTH_LONG).show(); return }
+        if (err != null) { Zh.toast(this, err, Toast.LENGTH_LONG).show(); return }
         prefs.edit().putString("a2_disk$drive", f.name).apply()
         if (drive == 0) apple2?.mediaLabel = f.nameWithoutExtension
         // a boot starts a game; swapping disks mid-game keeps the one RetroAchievements identified
         if (drive == 0 && boot) raGameFile(f)
-        Toast.makeText(this, if (boot) "Starting ${f.nameWithoutExtension}" else "${f.nameWithoutExtension} in drive ${drive + 1}", Toast.LENGTH_SHORT).show()
+        Zh.toast(this, if (boot) "Starting ${f.nameWithoutExtension}" else "${f.nameWithoutExtension} in drive ${drive + 1}", Toast.LENGTH_SHORT).show()
     }
 
     /** A real keyboard on the Apple II: the character it types; arrows and the gamepad go to the joystick. */
@@ -1334,13 +1333,13 @@ class EmulatorActivity : Activity() {
         }
         if (files.isNotEmpty()) items += "Delete a file from the list..." to {
             paused = true
-            AlertDialog.Builder(this)
+            ZhBuilder(this)
                 .setTitle("Delete which file?")
                 .setItems(files.map { it.name }.toTypedArray()) { _, w -> files[w].delete(); paused = false }
                 .setOnCancelListener { paused = false }
                 .show()
         }
-        AlertDialog.Builder(this)
+        ZhBuilder(this)
             .setTitle("Discs & tapes")
             .setItems(items.map { it.first }.toTypedArray()) { _, which -> paused = false; items[which].second() }
             .setOnCancelListener { paused = false }
@@ -1352,9 +1351,9 @@ class EmulatorActivity : Activity() {
         val d = if (tape) 2 else drive
         val path = f.absolutePath + if (boot) "|boot" else ""
         val err = synchronized(coreLock) { Native.mediaInsert(handle, d, path) }
-        if (err != null) { Toast.makeText(this, err, Toast.LENGTH_LONG).show(); return }
+        if (err != null) { Zh.toast(this, err, Toast.LENGTH_LONG).show(); return }
         if (drive == 0 || tape) bbc?.mediaLabel = f.nameWithoutExtension
-        Toast.makeText(this, when {
+        Zh.toast(this, when {
             tape && boot -> "${f.nameWithoutExtension}: loading from tape (CHAIN\"\"), it takes a few minutes"
             boot -> "Starting ${f.nameWithoutExtension} (SHIFT+BREAK)"
             else -> "${f.nameWithoutExtension} in drive ${drive}"
@@ -1394,13 +1393,13 @@ class EmulatorActivity : Activity() {
         items += "Copy a file into HostFS..." to { pickAtari(PICK_ACORN_HOSTFS) }
         if (floppies.isNotEmpty()) items += "Delete a floppy from the list..." to {
             paused = true
-            AlertDialog.Builder(this)
+            ZhBuilder(this)
                 .setTitle("Delete which floppy?")
                 .setItems(floppies.map { it.name }.toTypedArray()) { _, w -> floppies[w].delete(); paused = false }
                 .setOnCancelListener { paused = false }
                 .show()
         }
-        AlertDialog.Builder(this)
+        ZhBuilder(this)
             .setTitle("Disks & files")
             .setItems(items.map { it.first }.toTypedArray()) { _, which -> paused = false; items[which].second() }
             .setOnCancelListener { paused = false }
@@ -1409,7 +1408,7 @@ class EmulatorActivity : Activity() {
 
     private fun insertAcornFloppy(f: java.io.File) {
         val err = synchronized(coreLock) { Native.mediaInsert(handle, 0, f.absolutePath) }
-        if (err != null) { Toast.makeText(this, err, Toast.LENGTH_LONG).show(); return }
+        if (err != null) { Zh.toast(this, err, Toast.LENGTH_LONG).show(); return }
         acorn?.floppyLabel = f.nameWithoutExtension
     }
 
@@ -1420,7 +1419,7 @@ class EmulatorActivity : Activity() {
     private fun showZodiacCardMenu() {
         paused = true
         val items = arrayOf("Add games or files (.prc, .pdb, .zip)...", "Erase the card")
-        AlertDialog.Builder(this)
+        ZhBuilder(this)
             .setTitle("SD card")
             .setItems(items) { _, which ->
                 when (which) {
@@ -1431,7 +1430,7 @@ class EmulatorActivity : Activity() {
                         }
                         startActivityForResult(i, PICK_ZODIAC)
                     }
-                    1 -> AlertDialog.Builder(this)
+                    1 -> ZhBuilder(this)
                         .setMessage("Erase the SD card? Everything on it is lost.")
                         .setPositiveButton("Erase") { _, _ ->
                             synchronized(coreLock) {
@@ -1527,7 +1526,7 @@ class EmulatorActivity : Activity() {
             Native.mediaSave(handle, 0, zodiacCard().absolutePath)
         }
         tmpDir.deleteRecursively()
-        Toast.makeText(this, err ?: if (ok == 0) "Nothing to add" else "Copied $ok file${if (ok == 1) "" else "s"} to the card", Toast.LENGTH_LONG).show()
+        Zh.toast(this, err ?: if (ok == 0) "Nothing to add" else "Copied $ok file${if (ok == 1) "" else "s"} to the card", Toast.LENGTH_LONG).show()
     }
 
     private val PICK_ACORN_FLOPPY = 46
@@ -1550,13 +1549,13 @@ class EmulatorActivity : Activity() {
         for (f in files) items += "Run: ${f.nameWithoutExtension}" to { loadBkProgram(f) }
         if (files.isNotEmpty()) items += "Delete a program from the list..." to {
             paused = true
-            AlertDialog.Builder(this)
+            ZhBuilder(this)
                 .setTitle("Delete which program?")
                 .setItems(files.map { it.name }.toTypedArray()) { _, w -> files[w].delete(); paused = false }
                 .setOnCancelListener { paused = false }
                 .show()
         }
-        AlertDialog.Builder(this)
+        ZhBuilder(this)
             .setTitle("Programs")
             .setItems(items.map { it.first }.toTypedArray()) { _, which -> paused = false; items[which].second() }
             .setOnCancelListener { paused = false }
@@ -1564,9 +1563,9 @@ class EmulatorActivity : Activity() {
     }
     private fun loadBkProgram(f: java.io.File) {
         val err = synchronized(coreLock) { Native.mediaInsert(handle, 2, f.absolutePath) }
-        if (err != null) { Toast.makeText(this, err, Toast.LENGTH_LONG).show(); return }
+        if (err != null) { Zh.toast(this, err, Toast.LENGTH_LONG).show(); return }
         workstation?.floppyLabel = f.nameWithoutExtension
-        Toast.makeText(this, "${f.nameWithoutExtension} loaded and started", Toast.LENGTH_SHORT).show()
+        Zh.toast(this, "${f.nameWithoutExtension} loaded and started", Toast.LENGTH_SHORT).show()
     }
 
     // ---- ADAM: disks (.dsk) and ColecoVision cartridges; tapes to come ----
@@ -1598,13 +1597,13 @@ class EmulatorActivity : Activity() {
         }
         if (files.isNotEmpty()) items += "Delete a file from the list..." to {
             paused = true
-            AlertDialog.Builder(this)
+            ZhBuilder(this)
                 .setTitle("Delete which file?")
                 .setItems(files.map { it.name }.toTypedArray()) { _, w -> files[w].delete(); paused = false }
                 .setOnCancelListener { paused = false }
                 .show()
         }
-        AlertDialog.Builder(this)
+        ZhBuilder(this)
             .setTitle("Disks & cartridges")
             .setItems(items.map { it.first }.toTypedArray()) { _, which -> paused = false; items[which].second() }
             .setOnCancelListener { paused = false }
@@ -1619,16 +1618,16 @@ class EmulatorActivity : Activity() {
     private fun loadAdamDisk(f: java.io.File, restart: Boolean) {
         saveDisks()
         val err = synchronized(coreLock) { Native.mediaInsert(handle, 0, f.absolutePath) }
-        if (err != null) { Toast.makeText(this, err, Toast.LENGTH_LONG).show(); return }
+        if (err != null) { Zh.toast(this, err, Toast.LENGTH_LONG).show(); return }
         adamDisk = f
         if (restart && adamCart == null) synchronized(coreLock) { Native.reset(handle) }
         updateAdamLabel()
-        Toast.makeText(this, "${f.nameWithoutExtension} is in the disk drive" + if (restart && adamCart == null) "; restarting" else "", Toast.LENGTH_SHORT).show()
+        Zh.toast(this, "${f.nameWithoutExtension} is in the disk drive" + if (restart && adamCart == null) "; restarting" else "", Toast.LENGTH_SHORT).show()
     }
 
     private fun loadAdamCart(f: java.io.File) {
         val err = synchronized(coreLock) { Native.mediaInsert(handle, 2, f.absolutePath) }
-        if (err != null) { Toast.makeText(this, err, Toast.LENGTH_LONG).show(); return }
+        if (err != null) { Zh.toast(this, err, Toast.LENGTH_LONG).show(); return }
         adamCart = f
         updateAdamLabel()
         adam?.showPad = true
@@ -1681,7 +1680,7 @@ class EmulatorActivity : Activity() {
                 0xd2.toByte(), 0x08, 0, 0xdb.toByte(), 0xff.toByte(), 0xaa.toByte(), 0x0f, 0x57, 0xc3.toByte(), 0x08, 0))
             loadAltairProgram(f, quiet = true)
             altair?.showTerminal = false
-            Toast.makeText(this, "A lit bit runs along A15-A8. Flip the switch under it (then back) to kill it; a wrong switch adds a bit", Toast.LENGTH_LONG).show()
+            Zh.toast(this, "A lit bit runs along A15-A8. Flip the switch under it (then back) to kill it; a wrong switch adds a bit", Toast.LENGTH_LONG).show()
         }
         if (altairDisk[0] != null) items += "Boot from drive A" to { bootAltair() }
         for (d in 0 until 2) altairDisk[d]?.let { f ->
@@ -1700,13 +1699,13 @@ class EmulatorActivity : Activity() {
         }
         if (files.isNotEmpty()) items += "Delete a file from the list..." to {
             paused = true
-            AlertDialog.Builder(this)
+            ZhBuilder(this)
                 .setTitle("Delete which file?")
                 .setItems(files.map { it.name }.toTypedArray()) { _, w -> files[w].delete(); paused = false }
                 .setOnCancelListener { paused = false }
                 .show()
         }
-        AlertDialog.Builder(this)
+        ZhBuilder(this)
             .setTitle("Disks & programs")
             .setItems(items.map { it.first }.toTypedArray()) { _, which -> paused = false; items[which].second() }
             .setOnCancelListener { paused = false }
@@ -1715,7 +1714,7 @@ class EmulatorActivity : Activity() {
 
     private fun pickAltairDrive(f: java.io.File) {
         paused = true
-        AlertDialog.Builder(this)
+        ZhBuilder(this)
             .setTitle(f.nameWithoutExtension)
             .setItems(arrayOf("Drive A and boot it", "Drive A", "Drive B")) { _, w ->
                 paused = false
@@ -1728,7 +1727,7 @@ class EmulatorActivity : Activity() {
     private fun insertAltairDisk(f: java.io.File, drive: Int): Boolean {
         saveDisks()
         val err = synchronized(coreLock) { Native.mediaInsert(handle, drive, f.absolutePath) }
-        if (err != null) { Toast.makeText(this, err, Toast.LENGTH_LONG).show(); return false }
+        if (err != null) { Zh.toast(this, err, Toast.LENGTH_LONG).show(); return false }
         if (altairDisk[1 - drive]?.absolutePath == f.absolutePath) {
             synchronized(coreLock) { Native.mediaEject(handle, 1 - drive) }
             altairDisk[1 - drive] = null
@@ -1754,18 +1753,18 @@ class EmulatorActivity : Activity() {
         val tk = Machines.byId("al8800bt")
         val rom = tk?.roms?.firstOrNull { it.name == "88dskrom.bin" }?.let { RomStore.romFile(this, tk, it) }
         if (rom == null || !rom.exists()) {
-            Toast.makeText(this, "Booting disks needs the disk boot loader PROM: import the al8800bt (Turnkey) ROMs too", Toast.LENGTH_LONG).show()
+            Zh.toast(this, "Booting disks needs the disk boot loader PROM: import the al8800bt (Turnkey) ROMs too", Toast.LENGTH_LONG).show()
             return
         }
         val err = synchronized(coreLock) { Native.mediaInsert(handle, 10, rom.absolutePath) }
-        if (err != null) Toast.makeText(this, err, Toast.LENGTH_LONG).show()
+        if (err != null) Zh.toast(this, err, Toast.LENGTH_LONG).show()
         altair?.showTerminal = true
     }
 
     private fun loadAltairProgram(f: java.io.File, quiet: Boolean = false) {
         val err = synchronized(coreLock) { Native.mediaInsert(handle, 8, f.absolutePath) }
-        if (err != null) { Toast.makeText(this, err, Toast.LENGTH_LONG).show(); return }
-        if (!quiet) { altair?.showTerminal = true; Toast.makeText(this, "${f.nameWithoutExtension} is running from 0000", Toast.LENGTH_SHORT).show() }
+        if (err != null) { Zh.toast(this, err, Toast.LENGTH_LONG).show(); return }
+        if (!quiet) { altair?.showTerminal = true; Zh.toast(this, "${f.nameWithoutExtension} is running from 0000", Toast.LENGTH_SHORT).show() }
     }
 
     // AIM 65 keyboard: row * 8 + bit of MAME's KEY.0-7
@@ -1859,7 +1858,7 @@ class EmulatorActivity : Activity() {
         }
         if (machine.skin != Skin.CPM) items += "Hard disk: erase (start over)" to {
             paused = true
-            AlertDialog.Builder(this)
+            ZhBuilder(this)
                 .setMessage("Erase the hard disk? Everything installed on it is lost and the machine restarts.")
                 .setPositiveButton("Erase") { _, _ ->
                     hardDiskFile().delete()
@@ -1870,7 +1869,7 @@ class EmulatorActivity : Activity() {
                 .setOnCancelListener { paused = false }
                 .show()
         }
-        AlertDialog.Builder(this)
+        ZhBuilder(this)
             .setTitle("Disks")
             .setItems(items.map { it.first }.toTypedArray()) { _, which ->
                 paused = false
@@ -1911,7 +1910,7 @@ class EmulatorActivity : Activity() {
                     runCatching { contentResolver.openInputStream(uri)?.use { i -> tmp.outputStream().use { i.copyTo(it) } } }
                     val err = synchronized(coreLock) { Native.mediaInsert(handle, 2, tmp.absolutePath) }
                     tmp.delete()
-                    Toast.makeText(this, err ?: "Copied into HostFS: click the HostFS icon on the icon bar", Toast.LENGTH_LONG).show()
+                    Zh.toast(this, err ?: "Copied into HostFS: click the HostFS icon on the icon bar", Toast.LENGTH_LONG).show()
                 }
             }
             PICK_ALTAIR -> {
@@ -2001,7 +2000,7 @@ class EmulatorActivity : Activity() {
                 if (err != null) {
                     tmp.delete()
                     synchronized(coreLock) { Native.mediaInsert(handle, 1, hardDiskFile().absolutePath) }
-                    Toast.makeText(this, err, Toast.LENGTH_LONG).show(); return
+                    Zh.toast(this, err, Toast.LENGTH_LONG).show(); return
                 }
                 synchronized(coreLock) {
                     tmp.copyTo(hardDiskFile(), overwrite = true)
@@ -2009,13 +2008,13 @@ class EmulatorActivity : Activity() {
                     Native.mediaInsert(handle, 1, hardDiskFile().absolutePath)
                     Native.reset(handle)
                 }
-                Toast.makeText(this, "Hard disk loaded; the machine restarted", Toast.LENGTH_SHORT).show()
+                Zh.toast(this, "Hard disk loaded; the machine restarted", Toast.LENGTH_SHORT).show()
             }
             EXPORT_HD -> {
                 val ok = runCatching {
                     contentResolver.openOutputStream(uri)?.use { o -> hardDiskFile().inputStream().use { it.copyTo(o) } } != null
                 }.getOrDefault(false)
-                Toast.makeText(this, if (ok && hardDiskFile().exists()) "Hard disk saved" else "Nothing to save yet", Toast.LENGTH_SHORT).show()
+                Zh.toast(this, if (ok && hardDiskFile().exists()) "Hard disk saved" else "Nothing to save yet", Toast.LENGTH_SHORT).show()
             }
         }
     }
@@ -2217,7 +2216,7 @@ class EmulatorActivity : Activity() {
         RomStore.linkOf(this, machine, spec)?.let { u ->
             val pfd = runCatching { contentResolver.openFileDescriptor(u, "r") }.getOrNull()
             if (pfd == null) {
-                Toast.makeText(this, "${spec.name} isn't in your ROM folder any more - rescan it", Toast.LENGTH_LONG).show()
+                Zh.toast(this, "${spec.name} isn't in your ROM folder any more - rescan it", Toast.LENGTH_LONG).show()
                 finish(); return null
             }
             linkedFds += pfd
@@ -2226,7 +2225,7 @@ class EmulatorActivity : Activity() {
         if (!RomStore.onPhone(this, machine, spec) && spec.name in RomStore.cloudHas(this, machine)) {
             val pfd = CloudSession.take("rom:${spec.name}")
             if (pfd == null) {
-                Toast.makeText(this, "Start ${machine.title} from the machine list to fetch its files", Toast.LENGTH_LONG).show()
+                Zh.toast(this, "Start ${machine.title} from the machine list to fetch its files", Toast.LENGTH_LONG).show()
                 finish(); return null
             }
             linkedFds += pfd
@@ -2453,7 +2452,7 @@ class EmulatorActivity : Activity() {
         val names = FF_SPEEDS.map { if (it == 0) "As fast as possible" else "${it}× speed" }.toMutableList<CharSequence>()
         val shown = prefs.getBoolean("ff_button", true)
         names += if (shown) "Hide the » button" else "Show the » button"
-        AlertDialog.Builder(this)
+        ZhBuilder(this)
             .setTitle("Fast forward (now ${if (ffOn) "on" else "off"}, ${ffLabel(ffSpeed)})")
             .setItems(names.toTypedArray()) { _, w ->
                 paused = false
@@ -2503,13 +2502,13 @@ class EmulatorActivity : Activity() {
         if (machine.skin != Skin.DESKTOP_3B1 && machine.skin != Skin.ACORN && machine.skin != Skin.KIDS_LAPTOP && machine.skin != Skin.BBC && machine.skin != Skin.CPM && machine.skin != Skin.BK) items += (if (stateFile.exists()) "Load state" else "Load state (none saved)") to {
             if (stateFile.exists()) {
                 val ok = synchronized(coreLock) { Native.loadState(handle, stateFile.absolutePath) }
-                Toast.makeText(this, if (ok) "State loaded" else "Couldn't load state", Toast.LENGTH_SHORT).show()
+                Zh.toast(this, if (ok) "State loaded" else "Couldn't load state", Toast.LENGTH_SHORT).show()
             }
         }
         if (pet != null) {
             items += "Reset (pin hole on the back)" to {
                 paused = true
-                AlertDialog.Builder(this)
+                ZhBuilder(this)
                     .setMessage("Reset the pet? A new egg will appear and the current pet is gone.")
                     .setPositiveButton("Reset") { _, _ -> synchronized(coreLock) { Native.reset(handle) }; saveLive(); paused = false }
                     .setNegativeButton("Cancel") { _, _ -> paused = false }
@@ -2527,13 +2526,13 @@ class EmulatorActivity : Activity() {
                 items += (if (gentle()) "Mode: gentle (never dies)" else "Mode: classic (can die)") to {
                     prefs.edit().putBoolean("gentle_${machine.id}", !gentle()).apply()
                     synchronized(coreLock) { Native.setOption(handle, 1, if (gentle()) 1 else 0) }
-                    Toast.makeText(this, if (gentle()) "Gentle: neglect makes it sad or sick, but it never dies"
+                    Zh.toast(this, if (gentle()) "Gentle: neglect makes it sad or sick, but it never dies"
                         else "Classic: like the original, neglect can be fatal", Toast.LENGTH_LONG).show()
                 }
             }
             items += (if (realTime()) "While closed: time keeps running" else "While closed: time stops") to {
                 prefs.edit().putBoolean("realtime_${machine.id}", !realTime()).apply()
-                Toast.makeText(this, if (realTime()) "Your pet lives on while the app is closed"
+                Zh.toast(this, if (realTime()) "Your pet lives on while the app is closed"
                     else "Your pet's time stops while the app is closed", Toast.LENGTH_LONG).show()
             }
         } else {
@@ -2629,7 +2628,7 @@ class EmulatorActivity : Activity() {
             val mon = prefs.getInt("a2_monitor", 0)
             items += "Monitor: ${A2_MONITORS[mon]}..." to {
                 paused = true
-                AlertDialog.Builder(this)
+                ZhBuilder(this)
                     .setTitle("Monitor")
                     .setSingleChoiceItems(A2_MONITORS, mon) { d, w ->
                         prefs.edit().putInt("a2_monitor", w).apply()
@@ -2646,7 +2645,7 @@ class EmulatorActivity : Activity() {
             items += (if (up) "Memory: 4 MB (upgraded)" else "Memory: $sold (as sold)") to {
                 prefs.edit().putBoolean("mem4_${machine.id}", !up).apply()
                 synchronized(coreLock) { Native.setOption(handle, 2, if (up) 0 else 1) }
-                Toast.makeText(this, (if (up) "$sold, as sold" else "4 MB") + ": the computer restarted", Toast.LENGTH_SHORT).show()
+                Zh.toast(this, (if (up) "$sold, as sold" else "4 MB") + ": the computer restarted", Toast.LENGTH_SHORT).show()
             }
         }
         archiOs[machine.id]?.let { (names, def) ->
@@ -2654,7 +2653,7 @@ class EmulatorActivity : Activity() {
                 val cur = prefs.getInt("os_${machine.id}", def).coerceIn(0, names.size - 1)
                 items += "Operating system: ${names[cur]}..." to {
                     paused = true
-                    AlertDialog.Builder(this)
+                    ZhBuilder(this)
                         .setTitle("Operating system")
                         .setSingleChoiceItems(names.toTypedArray(), cur) { d, w ->
                             d.dismiss()
@@ -2662,7 +2661,7 @@ class EmulatorActivity : Activity() {
                             if (w != cur) {
                                 prefs.edit().putInt("os_${machine.id}", w).apply()
                                 synchronized(coreLock) { Native.setOption(handle, 1, w) }
-                                Toast.makeText(this, "${names[w]}: the computer restarted", Toast.LENGTH_SHORT).show()
+                                Zh.toast(this, "${names[w]}: the computer restarted", Toast.LENGTH_SHORT).show()
                             }
                         }
                         .setOnCancelListener { paused = false }
@@ -2675,7 +2674,7 @@ class EmulatorActivity : Activity() {
             items += (if (on) "BASIC cartridge: plugged in" else "BASIC cartridge: not plugged in") to {
                 prefs.edit().putBoolean("basic_${machine.id}", !on).apply()
                 synchronized(coreLock) { Native.setOption(handle, 1, if (on) 0 else 1) }
-                Toast.makeText(this, if (on) "BASIC removed; the computer restarted"
+                Zh.toast(this, if (on) "BASIC removed; the computer restarted"
                     else "BASIC plugged in (a free stand-in for the real cartridge); the computer restarted", Toast.LENGTH_LONG).show()
             }
         }
@@ -2684,7 +2683,7 @@ class EmulatorActivity : Activity() {
             items += "Achievements (${achDefs.count { it.id in got }} / ${achDefs.size})" to { showAchievements() }
         }
         items += "Quit to library" to { finish() }
-        AlertDialog.Builder(this)
+        ZhBuilder(this)
             .setTitle(title)
             .setItems(items.map { it.first }.toTypedArray()) { _, which ->
                 paused = false
@@ -2731,7 +2730,7 @@ class EmulatorActivity : Activity() {
             val t = got[d.id]
             (if (t != null) "🏆 " else "🔒 ") + "${d.title} (${d.xp} XP)\n${d.desc}" + (if (t != null) "\nUnlocked ${fmt.format(java.util.Date(t))}" else "")
         }
-        AlertDialog.Builder(this)
+        ZhBuilder(this)
             .setTitle("Achievements: ${got.size} / ${achDefs.size}, $earned XP")
             .setItems(lines.toTypedArray(), null)
             .setPositiveButton("Close") { _, _ -> paused = false }
@@ -2754,17 +2753,17 @@ class EmulatorActivity : Activity() {
     private fun raEvent(e: String) {
         val f = RetroAch.handle(this, e)
         when (f.getOrNull(0)) {
-            "login" -> Toast.makeText(this, if (f.getOrNull(1) == "ok") "RetroAchievements: signed in as ${f.getOrNull(2)}" else "RetroAchievements: ${f.getOrNull(2)}", Toast.LENGTH_LONG).show()
+            "login" -> Zh.toast(this, if (f.getOrNull(1) == "ok") "RetroAchievements: signed in as ${f.getOrNull(2)}" else "RetroAchievements: ${f.getOrNull(2)}", Toast.LENGTH_LONG).show()
             "game" -> if (f.getOrNull(1) == "ok") {
                 raGame = "${f.getOrNull(2)}: ${f.getOrNull(3)} of ${f.getOrNull(4)} achievements, ${f.getOrNull(5)} points (softcore)"
-                Toast.makeText(this, "RetroAchievements: $raGame", Toast.LENGTH_LONG).show()
+                Zh.toast(this, "RetroAchievements: $raGame", Toast.LENGTH_LONG).show()
             } else {
                 raGame = null
-                if (RetroAch.user(this) != null) Toast.makeText(this, "RetroAchievements: ${f.getOrNull(2)}", Toast.LENGTH_LONG).show()
+                if (RetroAch.user(this) != null) Zh.toast(this, "RetroAchievements: ${f.getOrNull(2)}", Toast.LENGTH_LONG).show()
             }
             "unlock" -> banner("🏆  ${f.getOrNull(1)}  ·  ${f.getOrNull(3)} points\n${f.getOrNull(2)}")
             "mastered" -> banner("⭐  ${f.getOrNull(1)} mastered (softcore)")
-            "message" -> Toast.makeText(this, f.getOrNull(1) ?: "", Toast.LENGTH_SHORT).show()
+            "message" -> Zh.toast(this, f.getOrNull(1) ?: "", Toast.LENGTH_SHORT).show()
         }
     }
 
@@ -2785,7 +2784,7 @@ class EmulatorActivity : Activity() {
                 inputType = android.text.InputType.TYPE_CLASS_TEXT or android.text.InputType.TYPE_TEXT_VARIATION_PASSWORD
             }
             box.addView(name); box.addView(pass)
-            AlertDialog.Builder(this)
+            ZhBuilder(this)
                 .setTitle("RetroAchievements")
                 .setMessage("Sign in with your retroachievements.org account. Achievements are softcore: save states and the rest stay on. Only the sign-in token is kept on the phone.")
                 .setView(box)
@@ -2798,11 +2797,11 @@ class EmulatorActivity : Activity() {
                 .show()
             return
         }
-        AlertDialog.Builder(this)
+        ZhBuilder(this)
             .setTitle("RetroAchievements: $user")
             .setMessage((raGame ?: "No game recognised yet: boot a disk.") + "\n\nSoftcore: unlocks count on your softcore score.")
             .setPositiveButton("Close") { _, _ -> paused = false }
-            .setNegativeButton("Sign out") { _, _ -> paused = false; RetroAch.signOut(this); raGame = null; Toast.makeText(this, "Signed out", Toast.LENGTH_SHORT).show() }
+            .setNegativeButton("Sign out") { _, _ -> paused = false; RetroAch.signOut(this); raGame = null; Zh.toast(this, "Signed out", Toast.LENGTH_SHORT).show() }
             .setOnCancelListener { paused = false }
             .show()
     }

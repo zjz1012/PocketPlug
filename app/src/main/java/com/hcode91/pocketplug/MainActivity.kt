@@ -1,7 +1,6 @@
 package com.hcode91.pocketplug
 
 import android.app.Activity
-import android.app.AlertDialog
 import android.content.Intent
 import android.graphics.Color
 import android.graphics.Typeface
@@ -167,14 +166,14 @@ class MainActivity : Activity() {
         val cartTitle = wanted.substringAfter('/', "").trim()
         val m = Machines.all.firstOrNull { it.id.equals(set, ignoreCase = true) }
         if (m == null) {
-            AlertDialog.Builder(this).setTitle("Machine not found")
+            ZhBuilder(this).setTitle("Machine not found")
                 .setMessage("There's no machine with the set name \"$set\".")
                 .setPositiveButton("OK", null).show()
             return false
         }
         if (!RomStore.isReady(this, m)) {
             detail = m
-            Toast.makeText(this, "Import ${m.title}'s files first", Toast.LENGTH_LONG).show()
+            Zh.toast(this, "Import ${m.title}'s files first", Toast.LENGTH_LONG).show()
             return false
         }
         if (m.media != MediaKind.CARTRIDGE)
@@ -193,7 +192,7 @@ class MainActivity : Activity() {
         if (cart == null) {
             // Show the machine's cartridges to pick from.
             detail = m
-            if (cartTitle.isNotEmpty()) Toast.makeText(this, "No cartridge called \"$cartTitle\" for ${m.title}", Toast.LENGTH_LONG).show()
+            if (cartTitle.isNotEmpty()) Zh.toast(this, "No cartridge called \"$cartTitle\" for ${m.title}", Toast.LENGTH_LONG).show()
             return false
         }
         return launchEmu(Intent(this, EmulatorActivity::class.java)
@@ -228,19 +227,38 @@ class MainActivity : Activity() {
 
     private fun overflow(anchor: View) {
         val pm = PopupMenu(this, anchor)
-        pm.menu.add(0, 1, 0, "Find my ROMs")
-        pm.menu.add(0, 2, 1, "Sort a folder")
-        pm.menu.add(0, 3, 2, "About")
+        pm.menu.add(0, 1, 0, Lang.tr("Find my ROMs"))
+        pm.menu.add(0, 2, 1, Lang.tr("Sort a folder"))
+        pm.menu.add(0, 3, 2, Lang.tr("About"))
+        pm.menu.add(0, 4, 3, Lang.tr(when (Lang.choice()) {
+            "zh-cn" -> "Language: Simplified Chinese"
+            "en" -> "Language: English"
+            else -> "Language: follow the system"
+        }))
         pm.setOnMenuItemClickListener {
-            when (it.itemId) { 1 -> findRoms(); 2 -> pickSortFolder(); else -> about() }
+            when (it.itemId) { 1 -> findRoms(); 2 -> pickSortFolder(); 4 -> pickLanguage(); else -> about() }
             true
         }
         pm.show()
     }
 
+    /** The menu is a separate window, so its titles are translated here. The list uses the index. */
+    private fun pickLanguage() {
+        val keys = arrayOf("Language: follow the system", "Language: Simplified Chinese", "Language: English")
+        val codes = arrayOf("system", "zh-cn", "en")
+        ZhBuilder(this)
+            .setTitle("Language")
+            .setItems(keys) { _, w ->
+                prefs.edit().putString(Lang.PREF, codes[w]).apply()
+                Lang.reload()
+                recreate()
+            }
+            .show()
+    }
+
     private fun about() {
         val ver = runCatching { packageManager.getPackageInfo(packageName, 0).versionName }.getOrDefault("")
-        AlertDialog.Builder(this)
+        ZhBuilder(this)
             .setTitle("PocketPlug $ver")
             .setMessage("Plug & play TV games, handhelds, pets and old computers, each in its own skin.\n\n" +
                 "You need your own ROM and cartridge dumps (MAME sets and software-list zips work, as do .7z and raw .bin files). " +
@@ -714,7 +732,7 @@ class MainActivity : Activity() {
                 .apply { bottomMargin = dp(6) }
             setOnClickListener {
                 if (!biosReady) {
-                    Toast.makeText(this@MainActivity, "Import the BIOS first (${m.roms.joinToString { it.name }})", Toast.LENGTH_LONG).show()
+                    Zh.toast(this@MainActivity, "Import the BIOS first (${m.roms.joinToString { it.name }})", Toast.LENGTH_LONG).show()
                     return@setOnClickListener
                 }
                 launchEmu(Intent(this@MainActivity, EmulatorActivity::class.java).putExtra("machine", m.id).putExtra("title", m.builtInGame), m, null)
@@ -731,14 +749,14 @@ class MainActivity : Activity() {
                     .apply { bottomMargin = dp(6) }
                 setOnClickListener {
                     if (!biosReady) {
-                        Toast.makeText(this@MainActivity, "Import the BIOS first (${m.roms.joinToString { it.name }})", Toast.LENGTH_LONG).show()
+                        Zh.toast(this@MainActivity, "Import the BIOS first (${m.roms.joinToString { it.name }})", Toast.LENGTH_LONG).show()
                         return@setOnClickListener
                     }
                     launchEmu(Intent(this@MainActivity, EmulatorActivity::class.java)
                         .putExtra("machine", m.id).putExtra("cart", cart.file.absolutePath).putExtra("title", cart.title), m, cart.file)
                 }
                 setOnLongClickListener {
-                    AlertDialog.Builder(this@MainActivity).setMessage("Remove ${cart.title}?")
+                    ZhBuilder(this@MainActivity).setMessage("Remove ${cart.title}?")
                         .setPositiveButton("Remove") { _, _ -> cart.file.delete(); java.io.File(cart.file.path + ".d").deleteRecursively(); rebuild() }
                         .setNegativeButton("Cancel", null).show()
                     true
@@ -800,7 +818,7 @@ class MainActivity : Activity() {
     private fun launchEmu(i: Intent, m: MachineDef, cart: java.io.File?, finishAfter: Boolean = false): Boolean {
         if (!CloudSession.needs(this, m, cart)) { startActivity(i); return true }
         val status = TextView(this).apply { setPadding(dp(24), dp(20), dp(24), dp(8)); textSize = 15f; text = "Connecting…" }
-        val dlg = AlertDialog.Builder(this).setTitle("Fetching from the cloud").setView(status).setCancelable(false).show()
+        val dlg = ZhBuilder(this).setTitle("Fetching from the cloud").setView(status).setCancelable(false).show()
         thread {
             val r = runCatching { CloudSession.prepare(this, m, cart) { msg -> runOnUiThread { status.text = msg } } }
             runOnUiThread {
@@ -809,7 +827,7 @@ class MainActivity : Activity() {
                     onSuccess = { startActivity(i); if (finishAfter) finish() },
                     onFailure = {
                         CloudSession.clear()
-                        AlertDialog.Builder(this).setMessage("Couldn't fetch from the cloud: ${it.message}").setPositiveButton("OK", null).show()
+                        ZhBuilder(this).setMessage("Couldn't fetch from the cloud: ${it.message}").setPositiveButton("OK", null).show()
                     })
             }
         }
@@ -832,14 +850,14 @@ class MainActivity : Activity() {
             RomStore.setCloud(this, m, emptyList(), emptyList()); rebuild()
         }
         if (!games && m.media == MediaKind.CARTRIDGE) items += "Add games from the cloud…" to { showCloudMenu(m, games = true) }
-        AlertDialog.Builder(this)
+        ZhBuilder(this)
             .setTitle(if (games) "${m.title}: games from the cloud" else "${m.title}: $what from the cloud")
             .setItems(items.map { it.first }.toTypedArray()) { _, w -> items[w].second() }
             .setNegativeButton("Cancel", null)
             .show()
         if (!getSharedPreferences("settings", MODE_PRIVATE).getBoolean("cloud_told", false)) {
             getSharedPreferences("settings", MODE_PRIVATE).edit().putBoolean("cloud_told", true).apply()
-            AlertDialog.Builder(this).setTitle("Files in the cloud")
+            ZhBuilder(this).setTitle("Files in the cloud")
                 .setMessage("Files you pick here stay in your cloud storage: they're fetched into memory each time the machine starts, " +
                     "and nothing is saved on the phone (your save states and progress still are). The machine needs a connection to start, " +
                     "and big discs are read from the cloud while you play. MEGA links need their key (the part after #).")
@@ -849,22 +867,22 @@ class MainActivity : Activity() {
 
     private fun askMegaLink(m: MachineDef, games: Boolean) {
         val edit = EditText(this).apply { hint = "https://mega.nz/file/… or /folder/…"; isSingleLine = true }
-        AlertDialog.Builder(this).setTitle("MEGA link").setView(FrameLayout(this).apply { setPadding(dp(20), dp(8), dp(20), 0); addView(edit) })
+        ZhBuilder(this).setTitle("MEGA link").setView(FrameLayout(this).apply { setPadding(dp(20), dp(8), dp(20), 0); addView(edit) })
             .setPositiveButton("Next") { _, _ ->
                 val link = edit.text.toString().trim()
                 val status = TextView(this).apply { setPadding(dp(24), dp(20), dp(24), dp(8)); textSize = 15f; text = "Reading the link…" }
-                val dlg = AlertDialog.Builder(this).setTitle("MEGA").setView(status).setCancelable(false).show()
+                val dlg = ZhBuilder(this).setTitle("MEGA").setView(status).setCancelable(false).show()
                 thread {
                     val r = runCatching { Mega.list(link) }
                     runOnUiThread {
                         dlg.dismiss()
                         r.fold(onSuccess = { nodes ->
                             when {
-                                nodes.isEmpty() -> AlertDialog.Builder(this).setMessage("That folder has no files.").setPositiveButton("OK", null).show()
+                                nodes.isEmpty() -> ZhBuilder(this).setMessage("That folder has no files.").setPositiveButton("OK", null).show()
                                 nodes.size == 1 -> addCloud(m, games, listOf(nodes[0].ref()))
                                 else -> {
                                     val pick = BooleanArray(nodes.size)
-                                    AlertDialog.Builder(this).setTitle("Which files?")
+                                    ZhBuilder(this).setTitle("Which files?")
                                         .setMultiChoiceItems(nodes.map { "${it.name}  (${sizeText(it.size)})" }.toTypedArray(), pick) { _, w, on -> pick[w] = on }
                                         .setPositiveButton("Add") { _, _ ->
                                             val refs = nodes.filterIndexed { k, _ -> pick[k] }.map { it.ref() }
@@ -873,7 +891,7 @@ class MainActivity : Activity() {
                                         .setNegativeButton("Cancel", null).show()
                                 }
                             }
-                        }, onFailure = { AlertDialog.Builder(this).setMessage("${it.message}").setPositiveButton("OK", null).show() })
+                        }, onFailure = { ZhBuilder(this).setMessage("${it.message}").setPositiveButton("OK", null).show() })
                     }
                 }
             }
@@ -892,7 +910,7 @@ class MainActivity : Activity() {
      */
     private fun addCloud(m: MachineDef, games: Boolean, refs: List<String>) {
         val status = TextView(this).apply { setPadding(dp(24), dp(20), dp(24), dp(8)); textSize = 15f; text = "Checking…" }
-        val dlg = AlertDialog.Builder(this).setTitle("Checking the cloud files").setView(status).setCancelable(false).show()
+        val dlg = ZhBuilder(this).setTitle("Checking the cloud files").setView(status).setCancelable(false).show()
         thread {
             val r = runCatching {
                 if (!games) {
@@ -943,7 +961,7 @@ class MainActivity : Activity() {
             }
             runOnUiThread {
                 dlg.dismiss()
-                AlertDialog.Builder(this).setMessage(r.getOrElse { "Couldn't read the cloud files: ${it.message}" }).setPositiveButton("OK", null).show()
+                ZhBuilder(this).setMessage(r.getOrElse { "Couldn't read the cloud files: ${it.message}" }).setPositiveButton("OK", null).show()
                 rebuild()
             }
         }
@@ -961,7 +979,7 @@ class MainActivity : Activity() {
         val saved = savedRomFolder()
         if (saved == null) { pickRomFolder(); return }
         val name = saved.lastPathSegment?.substringAfterLast(':')?.ifEmpty { "your folder" } ?: "your folder"
-        AlertDialog.Builder(this)
+        ZhBuilder(this)
             .setTitle("Find my ROMs")
             .setMessage("Look through $name (and its subfolders) again? Only new or changed files are read.")
             .setPositiveButton("Rescan") { _, _ -> scanRomFolder(saved) }
@@ -971,7 +989,7 @@ class MainActivity : Activity() {
     }
 
     private fun pickRomFolder() {
-        AlertDialog.Builder(this)
+        ZhBuilder(this)
             .setTitle("Find my ROMs")
             .setMessage("Pick the folder your ROMs are in. Every machine's files are found in it and its subfolders " +
                 "by their checksums, so names and folders don't matter: MAME zips, 7z files, loose files and CHD images.\n\n" +
@@ -986,13 +1004,13 @@ class MainActivity : Activity() {
 
     private fun scanRomFolder(tree: android.net.Uri) {
         val status = TextView(this).apply { setPadding(dp(24), dp(20), dp(24), dp(8)); textSize = 14f }
-        val dlg = AlertDialog.Builder(this).setTitle("Finding ROMs").setView(status).setCancelable(false).show()
+        val dlg = ZhBuilder(this).setTitle("Finding ROMs").setView(status).setCancelable(false).show()
         thread {
             val sc = RomScanner(this, tree)
             val res = runCatching { sc.scan { msg -> status.post { status.text = msg } } }
             runOnUiThread {
                 dlg.dismiss()
-                res.onFailure { AlertDialog.Builder(this).setMessage("Couldn't read the folder: ${it.message}").setPositiveButton("OK", null).show() }
+                res.onFailure { ZhBuilder(this).setMessage("Couldn't read the folder: ${it.message}").setPositiveButton("OK", null).show() }
                 res.onSuccess { showScanResult(sc, it) }
             }
         }
@@ -1023,7 +1041,7 @@ class MainActivity : Activity() {
             if (big) append("\nFiles over 100 MB can stay in your folder instead of being copied (saves space; the machine stops working if you move them).")
         }
         val tv = TextView(this).apply { this.text = text; textSize = 13f; setPadding(dp(20), dp(12), dp(20), dp(12)); setTextIsSelectable(true) }
-        val b = AlertDialog.Builder(this).setTitle("Find my ROMs").setView(ScrollView(this).apply { addView(tv) })
+        val b = ZhBuilder(this).setTitle("Find my ROMs").setView(ScrollView(this).apply { addView(tv) })
         // partial machines get their files too, so a later folder can finish them
         val todo = complete + partial
         if (todo.isNotEmpty()) {
@@ -1036,7 +1054,7 @@ class MainActivity : Activity() {
     private fun installScan(sc: RomScanner, todo: List<RomScanner.MachineHits>, askLink: Boolean) {
         fun go(link: Boolean) {
             val status = TextView(this).apply { setPadding(dp(24), dp(20), dp(24), dp(8)); textSize = 14f }
-            val dlg = AlertDialog.Builder(this).setTitle("Setting up").setView(status).setCancelable(false).show()
+            val dlg = ZhBuilder(this).setTitle("Setting up").setView(status).setCancelable(false).show()
             thread {
                 val res = runCatching { sc.install(todo, link) { msg -> status.post { status.text = msg } } }
                 runOnUiThread {
@@ -1048,13 +1066,13 @@ class MainActivity : Activity() {
                             if (r.failed.isNotEmpty()) append("\n\nCouldn't set up:\n" + r.failed.take(20).joinToString("\n"))
                         }
                     }, onFailure = { "Stopped: ${it.message}" })
-                    AlertDialog.Builder(this).setTitle("Done").setMessage(msg).setPositiveButton("OK", null).show()
+                    ZhBuilder(this).setTitle("Done").setMessage(msg).setPositiveButton("OK", null).show()
                     rebuild()
                 }
             }
         }
         if (!askLink) { go(false); return }
-        AlertDialog.Builder(this)
+        ZhBuilder(this)
             .setTitle("Large files")
             .setMessage("Some files are over 100 MB. Copy them into PocketPlug too, or leave them in your folder?")
             .setPositiveButton("Leave in folder") { _, _ -> go(true) }
@@ -1066,7 +1084,7 @@ class MainActivity : Activity() {
     // ---- sorting a folder of ROM files ----
 
     private fun pickSortFolder() {
-        AlertDialog.Builder(this)
+        ZhBuilder(this)
             .setTitle("Sort a folder of ROMs")
             .setMessage("Pick the folder your ROMs are in (Download, say). Each file is identified by what's inside it, " +
                 "not its name: MAME sets by their chips, console games and discs by their headers.\n\n" +
@@ -1083,7 +1101,7 @@ class MainActivity : Activity() {
     private fun sortFolder(tree: android.net.Uri) {
         runCatching { contentResolver.takePersistableUriPermission(tree, Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_GRANT_WRITE_URI_PERMISSION) }
         val status = TextView(this).apply { setPadding(dp(24), dp(20), dp(24), dp(8)); textSize = 14f }
-        val dlg = AlertDialog.Builder(this).setTitle("Identifying files").setView(status).setCancelable(false).show()
+        val dlg = ZhBuilder(this).setTitle("Identifying files").setView(status).setCancelable(false).show()
         thread {
             val fs = FolderSorter(this, tree)
             val res = runCatching {
@@ -1093,7 +1111,7 @@ class MainActivity : Activity() {
             }
             runOnUiThread {
                 dlg.dismiss()
-                res.onFailure { AlertDialog.Builder(this).setMessage("Couldn't read the folder: ${it.message}").setPositiveButton("OK", null).show() }
+                res.onFailure { ZhBuilder(this).setMessage("Couldn't read the folder: ${it.message}").setPositiveButton("OK", null).show() }
                 res.onSuccess { showSortPlan(fs, it) }
             }
         }
@@ -1103,7 +1121,7 @@ class MainActivity : Activity() {
         val known = plans.filter { it.result != null }
         val unknown = plans.filter { it.result == null }
         if (known.isEmpty()) {
-            AlertDialog.Builder(this).setTitle("Nothing to sort")
+            ZhBuilder(this).setTitle("Nothing to sort")
                 .setMessage(if (plans.isEmpty()) "The folder is empty." else "None of the ${plans.size} files could be identified.")
                 .setPositiveButton("OK", null).show()
             return
@@ -1131,7 +1149,7 @@ class MainActivity : Activity() {
             }
         }
         val tv = TextView(this).apply { this.text = text; textSize = 12f; setPadding(dp(20), dp(12), dp(20), dp(12)); setTextIsSelectable(true) }
-        AlertDialog.Builder(this)
+        ZhBuilder(this)
             .setTitle("Where they'll go")
             .setView(ScrollView(this).apply { addView(tv) })
             .setPositiveButton("Move ${known.size}") { _, _ -> runSortMove(fs, plans) }
@@ -1141,7 +1159,7 @@ class MainActivity : Activity() {
 
     private fun runSortMove(fs: FolderSorter, plans: List<FolderSorter.Plan>) {
         val status = TextView(this).apply { setPadding(dp(24), dp(20), dp(24), dp(8)); textSize = 14f }
-        val dlg = AlertDialog.Builder(this).setTitle("Sorting").setView(status).setCancelable(false).show()
+        val dlg = ZhBuilder(this).setTitle("Sorting").setView(status).setCancelable(false).show()
         thread {
             val res = runCatching { fs.move(plans) { msg -> status.post { status.text = msg } } }
             runOnUiThread {
@@ -1153,7 +1171,7 @@ class MainActivity : Activity() {
                         if (r.failed.isNotEmpty()) append("\n\nCouldn't move:\n" + r.failed.take(30).joinToString("\n"))
                     }
                 }, onFailure = { "Sorting stopped: ${it.message}" })
-                AlertDialog.Builder(this).setTitle("Done").setMessage(msg).setPositiveButton("OK", null).show()
+                ZhBuilder(this).setTitle("Done").setMessage(msg).setPositiveButton("OK", null).show()
             }
         }
     }
@@ -1189,7 +1207,7 @@ class MainActivity : Activity() {
         if (requestCode != REQ_IMPORT || resultCode != RESULT_OK || uri == null) return
 
         val status = TextView(this).apply { setPadding(dp(24), dp(20), dp(24), dp(8)); textSize = 15f }
-        val dlg = AlertDialog.Builder(this).setTitle("Importing ${m.title}").setView(status).setCancelable(false).show()
+        val dlg = ZhBuilder(this).setTitle("Importing ${m.title}").setView(status).setCancelable(false).show()
         thread {
             if (m.media == MediaKind.CARTRIDGE && !pendingBios) {
                 val res = runCatching { RomStore.importCarts(this, m, uri) { msg -> runOnUiThread { status.text = msg } } }
@@ -1204,7 +1222,7 @@ class MainActivity : Activity() {
                             }
                         },
                         onFailure = { "Import failed: ${it.message}" })
-                    AlertDialog.Builder(this).setMessage(msg).setPositiveButton("OK", null).show()
+                    ZhBuilder(this).setMessage(msg).setPositiveButton("OK", null).show()
                     rebuild()
                 }
                 return@thread
@@ -1222,7 +1240,7 @@ class MainActivity : Activity() {
                         }
                     },
                     onFailure = { "Import failed: ${it.message}" })
-                AlertDialog.Builder(this).setMessage(msg).setPositiveButton("OK", null).show()
+                ZhBuilder(this).setMessage(msg).setPositiveButton("OK", null).show()
                 rebuild()
             }
         }

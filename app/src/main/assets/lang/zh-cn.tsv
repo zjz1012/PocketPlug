@@ -1,0 +1,208 @@
+# PocketPlug translation: Simplified Chinese (简体中文)
+# Same table shape as BananaOS ui/assets/lang/zh-cn.tsv: part, context, English, translation.
+# Slots {name} keep their values. A line that is not here stays English.
+# Machine descriptions (the long paragraphs) are not in this table yet.
+#: language = 简体中文
+#: language-en = Simplified Chinese
+ui		All	全部
+ui		★ Favourites	★ 收藏
+ui		★  Favourites	★ 收藏
+ui		🏆 Achievements	成就
+ui		TV games	电视游戏
+ui		Handhelds	掌机
+ui		Pets	宠物
+ui		Consoles	主机
+ui		Computers	电脑
+ui		Chess & clocks	棋类与时钟
+ui		Recently played	最近游玩
+ui		Ready to play	可以游玩
+ui		Needs ROMs	需要 ROM
+ui		Ready to play  ·  {n}	可以游玩  ·  {n}
+ui		Needs ROMs  ·  {n}	需要 ROM  ·  {n}
+ui		Nothing matches.	没有匹配的机器。
+ui		No favourites yet: tap the ☆ on a machine.	还没有收藏。点机器上的星标即可加入。
+ui		Search {n} machines	搜索 {n} 台机器
+ui		Find a game	查找游戏
+ui		No game matches.	没有匹配的游戏。
+ui		Games  ·  {n}	游戏  ·  {n}
+ui		Show all {n}	显示全部 {n} 个
+ui		‹  Back	返回
+ui		● Ready	● 就绪
+ui		○ Add games	○ 添加游戏
+ui		○ Needs ROMs	○ 需要 ROM
+ui		INCOMPLETE	未完成
+ui		◐ Incomplete: {why}	未完成：{why}
+ui		● Built in - no ROM needed	● 内置，不需要 ROM
+ui		● ROM ready	● ROM 就绪
+ui		○ ROM needed: {files}	○ 需要 ROM：{files}
+ui		● BIOS ready	● BIOS 就绪
+ui		○ BIOS needed first: {files}	○ 需要先有 BIOS：{files}
+ui		▶  Play	开始
+ui		Import ROM	导入 ROM
+ui		Re-import	重新导入
+ui		Import BIOS	导入 BIOS
+ui		Re-import BIOS	重新导入 BIOS
+ui		Add games	添加游戏
+ui		▶  {name}   (built in)	{name}（内置）
+ui		▶  {title}   (unknown dump)	{title}（未知转储）
+ui		○ Add cartridge dumps (.bin, .zip, .7z or a MAME software-list zip) for more games	○ 还可以添加卡带转储（.bin、.zip、.7z 或 MAME 软件列表 zip）
+ui		○ No games yet - add a game disc (.zip of its .cue and .bin, or a .bin / .iso)	○ 还没有游戏。请添加光盘（.cue 和 .bin 的 zip，或 .bin / .iso）
+ui		○ No games yet - add a game as a .zip of its files (its .exe and data folder)	○ 还没有游戏。请把游戏文件（.exe 和数据目录）打成 zip 再添加
+ui		○ No games yet - add cartridge dumps (.bin, .zip, .7z or a MAME software-list zip)	○ 还没有游戏。请添加卡带转储（.bin、.zip、.7z 或 MAME 软件列表 zip）
+ui		● {n} game · tap to play, hold to remove	● {n} 个游戏 · 点按开始，长按移除
+ui		● {n} games · tap to play, hold to remove	● {n} 个游戏 · 点按开始，长按移除
+ui		Remove {title}?	移除 {title}？
+ui		Remove	移除
+ui		Import {title}'s files first	请先导入 {title} 的文件
+ui		Import the BIOS first ({files})	请先导入 BIOS（{files}）
+ui		No cartridge called "{cart}" for {title}	{title} 没有名为「{cart}」的卡带
+ui		Machine not found	找不到这台机器
+ui		There's no machine with the set name "{set}".	没有套件名为「{set}」的机器。
+ui		Find my ROMs	查找我的 ROM
+ui		Sort a folder	整理文件夹
+ui		About	关于
+ui		Language	语言
+ui		Language: follow the system	语言：跟随系统
+ui		Language: Simplified Chinese	语言：简体中文
+ui		Language: English	语言：英文
+ui		OK	确定
+ui		Cancel	取消
+ui		PocketPlug {ver}	PocketPlug {ver}
+ui		Plug & play TV games, handhelds, pets and old computers, each in its own skin.\n\nYou need your own ROM and cartridge dumps (MAME sets and software-list zips work, as do .7z and raw .bin files). "Find my ROMs" sets up every machine it can from one folder.\n\nFree software under the GNU GPL; see the project's LICENSES folder for the parts it's built from.	即插即用的电视游戏、掌机、电子宠物和老电脑，每台都按原来的外壳来画。\n\nROM 和卡带需要你自己提供（MAME 套件、软件列表 zip、.7z 和原始 .bin 都可以）。「查找我的 ROM」能从一个文件夹里把能配上的机器都设好。\n\n本程序是 GNU GPL 自由软件。用到的各部分见项目里的 LICENSES 目录。
+ui		Look through {name} (and its subfolders) again? Only new or changed files are read.	再扫一遍 {name}（含子文件夹）？只会读取新的或改过的文件。
+ui		your folder	你的文件夹
+ui		Rescan	重新扫描
+ui		Pick another folder	另选文件夹
+ui		Pick folder	选择文件夹
+ui		Pick the folder your ROMs are in. Every machine's files are found in it and its subfolders by their checksums, so names and folders don't matter: MAME zips, 7z files, loose files and CHD images.\n\nNothing in the folder changes. PocketPlug remembers it, so next time it's one tap to look again.	选 ROM 所在的文件夹。每台机器要的文件按校验值在这个文件夹和子文件夹里找，文件名和目录无所谓：MAME zip、7z、散文件和 CHD 都可以。\n\n文件夹里的内容不会被改动。PocketPlug 会记住它，下次点一下就能再找。
+ui		Finding ROMs	正在查找 ROM
+ui		Couldn't read the folder: {msg}	读不了这个文件夹：{msg}
+ui		Nothing new: 	没有新内容：
+ui		Nothing new: no files for any machine were found.	没有新内容：没有找到任何机器用的文件。
+ui		no files for any machine were found.	没有找到任何机器用的文件。
+ui		Ready to set up ({n}):	可以设置（{n}）：
+ui		Found some files, still missing others:	找到了一部分文件，还缺别的：
+ui		        missing: {list}	        还缺：{list}
+ui		Already set up: {list}	已经设好：{list}
+ui		Files over 100 MB can stay in your folder instead of being copied (saves space; the machine stops working if you move them).	超过 100 MB 的文件可以留在你的文件夹里，不必复制（省空间；如果你把它们移走，机器就开不了）。
+ui		Set up {n} (+{p} partly)	设置 {n} 台（另有 {p} 台不全）
+ui		Set up {n}	设置 {n} 台
+ui		Setting up	正在设置
+ui		No machine is complete yet.	还没有哪台机器的文件是齐的。
+ui		Ready to play: {list}	可以游玩：{list}
+ui		{n} large file left in your folder.	有 {n} 个大文件留在你的文件夹里。
+ui		{n} large files left in your folder.	有 {n} 个大文件留在你的文件夹里。
+ui		Couldn't set up:	这些没能设好：
+ui		Stopped: {msg}	停住了：{msg}
+ui		Done	完成
+ui		Large files	大文件
+ui		Some files are over 100 MB. Copy them into PocketPlug too, or leave them in your folder?	有些文件超过 100 MB。也复制进 PocketPlug，还是留在你的文件夹里？
+ui		Leave in folder	留在文件夹
+ui		Copy them	复制进来
+ui		Sort a folder of ROMs	整理一个 ROM 文件夹
+ui		Pick the folder your ROMs are in (Download, say). Each file is identified by what's inside it, not its name: MAME sets by their chips, console games and discs by their headers.\n\nNothing moves until you've seen the list. Sorted files go into a Sorted folder inside the one you pick, one folder per system; files it can't identify stay where they are.	选 ROM 所在的文件夹（比如下载目录）。每个文件按内容识别，不看文件名：MAME 套件看芯片，主机游戏和光盘看文件头。\n\n你看过清单之前，什么都不会移动。整理好的文件放进所选文件夹里的 Sorted 目录，一个系统一个文件夹；认不出的文件留在原地。
+ui		Identifying files	正在识别文件
+ui		Loading the ROM index...	正在加载 ROM 索引…
+ui		Nothing to sort	没有可整理的文件
+ui		The folder is empty.	文件夹是空的。
+ui		None of the {n} files could be identified.	这 {n} 个文件都认不出来。
+ui		{n} file identified.	认出了 {n} 个文件。
+ui		{n} files identified.	认出了 {n} 个文件。
+ui		{n} file identified, {m} left where they are.	认出了 {n} 个文件，{m} 个留在原地。
+ui		{n} files identified, {m} left where they are.	认出了 {n} 个文件，{m} 个留在原地。
+ui		Where they'll go	它们会去哪
+ui		Move {n}	移动 {n} 个
+ui		Sorting	正在整理
+ui		Moved {n} file into Sorted.	已把 {n} 个文件移进 Sorted。
+ui		Moved {n} files into Sorted.	已把 {n} 个文件移进 Sorted。
+ui		{n} had the same name as a file already there: they're in Sorted/Duplicates.	有 {n} 个和已有文件重名，放在 Sorted/Duplicates。
+ui		Couldn't move:	这些没能移动：
+ui		Sorting stopped: {msg}	整理停住了：{msg}
+ui		Importing {title}	正在导入 {title}
+ui		No new games found.	没有找到新游戏。
+ui		Added {n} game.	已添加 {n} 个游戏。
+ui		Added {n} games.	已添加 {n} 个游戏。
+ui		{n} already in your library.	其中 {n} 个库里已经有了。
+ui		{n} file(s) skipped (not a cartridge for this system).	跳过了 {n} 个文件（不是这个系统的卡带）。
+ui		Import failed: {msg}	导入失败：{msg}
+ui		None of the files for this machine were found in that file.	那个文件里没有这台机器要的文件。
+ui		Still missing: {list}	还缺：{list}
+ui		ROM imported and verified.	ROM 已导入并核对通过。
+ui		Imported, but the checksum doesn't match MAME's for: {list}. It may be a different dump and might not work.	已导入，但这些文件的校验和 MAME 不一致：{list}。可能是另一份转储，不一定能运行。
+ui		☁ {n} file(s) fetched from the cloud each time it starts - none kept on the phone	☁ 每次启动从云端取 {n} 个文件，手机上不保留
+ui		Connecting…	正在连接…
+ui		Fetching from the cloud	正在从云端获取
+ui		Couldn't fetch from the cloud: {msg}	从云端获取失败：{msg}
+ui		games	游戏
+ui		BIOS files	BIOS 文件
+ui		ROM set	ROM 套件
+ui		Google Drive (or another app)…	Google 云端硬盘（或其他应用）…
+ui		MEGA link…	MEGA 链接…
+ui		Stop using the cloud for the {what}	不再从云端读取{what}
+ui		Add games from the cloud…	从云端添加游戏…
+ui		{title}: games from the cloud	{title}：云端游戏
+ui		{title}: {what} from the cloud	{title}：云端{what}
+ui		Files in the cloud	云端文件
+ui		Files you pick here stay in your cloud storage: they're fetched into memory each time the machine starts, and nothing is saved on the phone (your save states and progress still are). The machine needs a connection to start, and big discs are read from the cloud while you play. MEGA links need their key (the part after #).	在这里选的文件仍留在你的云端：每次开机读进内存，不写进手机（即时存档和进度还是存在手机上）。开机需要网络，大光盘在游玩时从云端读取。MEGA 链接要带上密钥（# 后面的部分）。
+ui		MEGA link	MEGA 链接
+ui		https://mega.nz/file/… or /folder/…	https://mega.nz/file/… 或 /folder/…
+ui		Next	下一步
+ui		Reading the link…	正在读取链接…
+ui		MEGA	MEGA
+ui		That folder has no files.	那个文件夹里没有文件。
+ui		Which files?	哪些文件？
+ui		Add	添加
+ui		Checking…	正在检查…
+ui		Checking the cloud files	正在检查云端文件
+ui		Couldn't read the cloud files: {msg}	读不了云端文件：{msg}
+ui		Found {n} file(s). They stay in the cloud and are fetched each time {title} starts.	找到 {n} 个文件。它们留在云端，每次启动 {title} 时再取。
+ui		Resume	继续
+ui		Fast forward: {state} ({speed})...	快进：{state}（{speed}）…
+ui		on	开
+ui		off	关
+ui		max	最快
+ui		Fast forward (now {state}, {speed})	快进（当前{state}，{speed}）
+ui		As fast as possible	能多快就多快
+ui		{n}× speed	{n} 倍速
+ui		Hide the » button	隐藏快进按钮
+ui		Show the » button	显示快进按钮
+ui		Turn off	关闭
+ui		Turn on	打开
+ui		Dual screen: on (turn off)	双屏：开（点此关闭）
+ui		Dual screen: off (turn on)	双屏：关（点此打开）
+ui		Swap the screens	交换两块屏幕
+ui		Show the skin and its controls	显示外壳和按键
+ui		Fill the screen (play with buttons)	铺满屏幕（用实体键玩）
+ui		Load state	读取存档
+ui		Load state (none saved)	读取存档（还没有）
+ui		State loaded	存档已读取
+ui		Couldn't load state	存档读取失败
+ui		Reset	重置
+ui		Reset (pin hole on the back)	重置（背面的小孔）
+ui		Reset the pet? A new egg will appear and the current pet is gone.	重置这只宠物？会回到一颗新蛋，现在这只就没了。
+ui		Shell: deep-sea reef	外壳：深海礁石
+ui		Shell: classic teal	外壳：经典青色
+ui		Mode: gentle (never dies)	模式：温和（不会死）
+ui		Mode: classic (can die)	模式：原版（可能会死）
+ui		Gentle: neglect makes it sad or sick, but it never dies	温和：疏于照顾会让它难过或生病，但不会死
+ui		Classic: like the original, neglect can be fatal	原版：和当年一样，疏于照顾可能致命
+ui		While closed: time keeps running	关闭后：时间继续走
+ui		While closed: time stops	关闭后：时间停下
+ui		Your pet lives on while the app is closed	关掉应用后，宠物的时间仍在走
+ui		Your pet's time stops while the app is closed	关掉应用后，宠物的时间会停下
+ui		Scanlines: on	扫描线：开
+ui		Scanlines: off	扫描线：关
+ui		Getting started steps	入门步骤
+ui		Getting started: {title}	入门：{title}
+ui		Hide for this machine (menu brings it back)	这台机器不再显示（菜单里可以再打开）
+ui		Quit to library	回到游戏库
+ui		Achievements ({a} / {b})	成就（{a} / {b}）
+ui		RetroAchievements: sign in...	RetroAchievements：登录…
+ui		RetroAchievements: {name}...	RetroAchievements：{name}…
+ui		Start the game from the machine list	请从机器列表启动游戏
+ui		Signed out	已退出登录
+ui		Sign out	退出登录
+ui		Power off and on: memory is cleared	关机再开机：内存已清空
+ui		Hard disk saved	硬盘已保存
+ui		Nothing to save yet	还没有可保存的内容
+ui		Hard disk loaded; the machine restarted	硬盘已加载，机器已重启
